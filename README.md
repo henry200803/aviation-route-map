@@ -1,8 +1,10 @@
+**简体中文**　|　[English](README.en.md)
+
 # AirAtlas 全球客运航线图
 
-[打开在线地图](https://henry200803.github.io/aviation-route-map/) · [下载静态网站](https://github.com/henry200803/aviation-route-map/releases/latest/download/AirAtlas-pages.zip) · [版本记录](https://github.com/henry200803/aviation-route-map/releases)
+[打开在线地图](https://henry200803.github.io/aviation-route-map/?lang=zh) · [下载静态网站](https://github.com/henry200803/aviation-route-map/releases/latest/download/AirAtlas-pages.zip) · [版本记录](https://github.com/henry200803/aviation-route-map/releases)
 
-[English](README.en.md) · [GitHub Pages 发布](docs/github-pages.md) · [数据覆盖](docs/coverage.json) · [批量导入](docs/ingestion.md) · [数据来源与许可](DATA_LICENSES.md)
+[GitHub Pages 发布](docs/github-pages.md) · [数据覆盖](docs/coverage.json) · [批量导入](docs/ingestion.md) · [数据来源与许可](DATA_LICENSES.md)
 
 在三维地球或二维地图上探索定期客运航线。搜一座机场看跑道与航点，选两个城市查班表，也可以按国家和地区比较周班次、离港时段和宽窄体构成。
 
@@ -70,7 +72,7 @@ npm run preview
 
 维护者持有有效的 Aviation Edge API 订阅，获许可在应用内展示数据。历史时刻、航迹和机型参考均随代码保存在同一个分支。MIT 许可仅覆盖项目代码。底层数据、地图素材和航司标志各有适用条款，详见[许可与署名](DATA_LICENSES.md)。
 
-执行 `npm run build:pages`、`npm run test:pages` 和 `npm run preview:pages` 可在本机预演 GitHub 项目子路径。将仓库的 **Settings → Pages → Source** 设为 **GitHub Actions** 后，在 **Actions** 中手动运行 **Publish AirAtlas to GitHub Pages**。每次只部署构建目录。详见[发布指南](docs/github-pages.md)。
+执行 `npm run build:pages`、`npm run test:pages` 和 `npm run preview:pages` 可在本机预演 GitHub 项目子路径。将仓库的 **Settings → Pages → Source** 设为 **GitHub Actions** 后，在 **Actions** 中手动运行 [Publish AirAtlas to GitHub Pages](.github/workflows/pages.yml)。每次只部署构建目录。详见[发布指南](docs/github-pages.md)。
 
 直接克隆默认分支即可获得同一套数据。原始 API 响应、规范化逐行记录、分段时刻、经停匹配、轨迹、机型参考和[逐文件校验清单](data/aviation-edge/manifest.json)均使用普通 Git 存储。gzip 为无损压缩，无需解密、Git LFS、另一个数据分支或额外下载。构建输出可离线再生。凭据、工具环境和重复的临时缓存不入库。
 
@@ -121,7 +123,7 @@ npm run data:verify
 
 - [历史 API 采集和复现](docs/history.md) · [历史记录清洗](docs/aviation-edge-normalize.md) · [货机筛查](docs/cargo-cn.md)
 - [机场目录与跑道](docs/airport-sources.md) · [机场设施](docs/airport-details.md) · [投影与坐标](docs/coordinates.md)
-- [在售航网](docs/network.md) · [多周估计](docs/estimates.md) · [经停完整性](docs/connection-audit.md) · [实飞轨迹](docs/tracks.md)
+- [在售航网](docs/network.md) · [多周估计](docs/estimates.md) · [实飞样本筛选](docs/observations.md) · [经停完整性](docs/connection-audit.md) · [实飞轨迹](docs/tracks.md)
 - [上海与伊朗](docs/schedules-sh-iran.md) · [北京、广州与伊朗](docs/schedules-cn-iran.md) · [桂林航空](docs/schedules-gt.md) · [澳大利亚与土耳其](docs/schedules-au-tr.md) · [悉尼与墨尔本](docs/schedules-au-qf.md) · [航司图标](docs/carriers.md)
 - [OAG WDF](docs/wdf.md) · [历史数据平台比较](docs/historical-providers.md) · [商业接入条件](docs/data-procurement.zh-CN.md)
 - [架构](docs/architecture.md) · [贡献指南](CONTRIBUTING.md) · [安全说明](SECURITY.md)
@@ -131,3 +133,7 @@ npm run data:verify
 > 本项目完全由 **GPT 6.3 Astra** 在 **Persistent** 模式下构建。
 >
 > —— 项目维护者
+
+---
+
+**简体中文**　|　[English](README.en.md)

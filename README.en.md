@@ -1,8 +1,10 @@
-# AirAtlas
+[简体中文](README.md)　|　**English**
+
+# AirAtlas · Global passenger routes
 
 [Explore the map in English](https://henry200803.github.io/aviation-route-map/?lang=en) · [Download the static site](https://github.com/henry200803/aviation-route-map/releases/latest/download/AirAtlas-pages.zip) · [Release notes](https://github.com/henry200803/aviation-route-map/releases)
 
-[简体中文](README.md) · [GitHub Pages](docs/github-pages.md#english) · [Coverage report](docs/coverage.json) · [Ingestion](docs/ingestion.md) · [Data licenses](DATA_LICENSES.md)
+[GitHub Pages](docs/github-pages.md#english) · [Coverage report](docs/coverage.json) · [Ingestion](docs/ingestion.md) · [Data licenses](DATA_LICENSES.md)
 
 A bilingual atlas of scheduled passenger routes. Explore airports on a globe or a flat map, inspect runways and approaches, and compare airport, city and country pairs by departure day, scheduled hour and aircraft category.
 
@@ -31,62 +33,107 @@ Select any screenshot to open its route. On the map, focus the empty search box 
 <details>
 <summary>More views · Pudong’s network and an hourly departure grid</summary>
 
-[![Shanghai Pudong and its route network](docs/images/atlas.png)](https://henry200803.github.io/aviation-route-map/?lang=en#airport%3APVG)
-[![Daily departures for Sydney to Melbourne](docs/images/departures.png)](https://henry200803.github.io/aviation-route-map/?lang=en#airport%3ASYD%3Eairport%3AMEL)
+[![Shanghai Pudong and its route network](docs/images/atlas-en.png)](https://henry200803.github.io/aviation-route-map/?lang=en#airport%3APVG)
+[![Friday departures for Sydney to Melbourne](docs/images/departures-en.png)](https://henry200803.github.io/aviation-route-map/?lang=en#airport%3ASYD%3Eairport%3AMEL)
 
 </details>
 
-## Run
+## Run locally
 
-Use Node.js 22.12+ or 24 LTS with npm. Install once, then use the included snapshots locally.
+Use Node.js 22.12+ or 24 LTS with npm. Run these commands in the repository root.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Follow the local address shown by Vite, usually [http://127.0.0.1:5173](http://127.0.0.1:5173). No API key is needed to run the atlas. `npm run build` writes a relative-path static build to `dist/`. Run `npm run preview` to check it over HTTP.
-
-The maintainer holds an active Aviation Edge API subscription and is licensed to display data in this application. The default branch includes historical schedules, track samples and equipment references. The MIT license applies to the project code. See [data rights](DATA_LICENSES.md) for third-party material.
-
-The same Git tree carries the unencrypted raw responses, normalized rows, weekly tables, stopover matches and aircraft references. Gzip files are ordinary compressed streams. No LFS, additional branch or separate data download is needed. Validate the [inventory](data/aviation-edge/manifest.json) with `npm run data:archive`. After staging changes, `npm run check:git` checks Git blobs, including compressed files, for credentials, completeness and size. Both commands use Python 3.11+. Repository visibility does not confer rights to reuse or redistribute third-party datasets.
-
-## Explore
-
-Use `Ctrl K`, `⌘ K` or `/` to focus the search bar. Try `PVG-LAX`, `ZSPDKLAX`, `Shanghai to Los Angeles`, `CN-US` or `澳洲土耳其`. Select an airport, then open the location menu to choose an entire city or another airport. Close the inspector to see the global airport view. Drag or pan with the arrow keys, zoom with pinch, wheel or plus/minus, and use Home to reset the view.
-
-- **Daily departures** opens a seven-day grid. Select a weekday for every scheduled departure or a cell to inspect one hour. The analysis view also filters by operator and aircraft category.
-- **Include stops** adds documented same-number through services. A flight such as MU745 can be viewed as PVG–AKL–EZE or as individual bookable sectors. A single departure is never counted twice at the origin.
-- **Compare** accepts up to eight directional airport, city and country pairs. A return direction has its own schedule.
-- **Airport info** distinguishes documented facilities, secondary reference codes, airport-specific FAA classifications and ICAO regional plans. Track samples carry a date and show gaps as dashed segments. Moving symbols are illustrative.
-- On phones, drag the bottom handle or tap a tab to expand the inspector.
-
-## Interpreting results
-
-The 18 December 2026 market snapshot includes 51,175 directional nonstop pairs, including some future or resuming flights. Airport and city totals use 18–24 December. The reviewed 14–20 December timetables are separate from historical weeks of 7–13 December and 21–27 September. Overview prioritizes the reviewed schedules and fills missing operators from December history. September schedules can fill remaining routes. Where no schedule is available it uses recurring observations or DOT records. Observed has separate December and September weeks. Only confirmed movements, qualifying traces and operated DOT records count. See [evidence and deduplication](docs/operating-evidence.md#english). Search by service number to put the corresponding flight first.
-
-Indonesian aerodrome classifications are attributed to **Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI**. [Separate terms](https://hubud.kemenhub.go.id/syarat-ketentuan) cover research, education, journalism and personal use. Paid commercialization needs written authorization.
-
-A dash indicates missing evidence. `≥` marks partial coverage and `≈` includes estimates. Incompletely observed operations cannot prove a suspension. Aircraft inferred from other dates are labeled. Scheduled hours never use actual liftoff timestamps. Some operations can be missed or misclassified. Use airline and current aeronautical publications for operational decisions.
-
-## Development
-
-Use `npm run build:pages`, `npm run test:pages` and `npm run preview:pages` to validate static hosting under a project subdirectory. The [manual deployment workflow](.github/workflows/pages.yml) publishes only the built files. See [hosting instructions](docs/github-pages.md#english).
+Open the local URL printed by Vite, usually [http://127.0.0.1:5173/](http://127.0.0.1:5173/). The site and its build process use local snapshots. Neither needs an API key. Internet access is needed for the first dependency installation and for deliberate data updates.
 
 ```sh
-npm run data:build
-npm test
-npm run typecheck
 npm run build
-npm run test:browser
+npm run preview
 ```
 
-Browser checks require a local Chrome installation. For the Python checks, use a Python 3.11+ virtual environment with `python -m pip install -r scripts/observations/requirements.txt`. Run `npm run data:verify` and `npm run data:check`. `npm run data:audit` regenerates the machine-readable coverage report and gap lists.
+The static site in `dist/` uses relative paths and includes historical timetables and airline logos for display. Serve the directory over HTTP. Browsers may block data requests from `file://` URLs.
 
-See [architecture](docs/architecture.md), [historical data](docs/history.md), [bulk adapters](docs/ingestion.md), [WDF](docs/wdf.md), [observation filters](docs/observations.md), [through-service audit](docs/connection-audit.md), [airport data](docs/airport-details.md), [reference sources](DATA_LICENSES.md), [contributing](CONTRIBUTING.md) and [security](SECURITY.md).
+## Explore the map
+
+- **Search** in Chinese or English using aliases, IATA or ICAO codes, country codes and directional routes. Try `中美`, `上海洛杉矶`, `ZSPD-KLAX` or `New York to London`. Press `Ctrl K`, `⌘ K` or `/` to focus the search box. Use the arrow keys to select a result and Enter to open it.
+- **Flight numbers** such as `MU745` and `LA8085` also search the local historical timetables. Try `PVG-AKL-EZE` to specify a stop. Selecting a flight places it first in the results.
+- **Airports and cities** can be changed from the location menu at the top left of the panel. Choose all of Shanghai, Pudong (PVG) or Hongqiao (SHA). Close the panel to see airports worldwide. Zoom in to reveal smaller airports.
+- **Airport info** includes the aerodrome reference code, runway layout, identifiers, length, width, approach categories and aircraft evidence. Select the diagram for details. Codes and approach types marked as planned come from ICAO regional plans. Historical and secondary sources carry separate labels.
+- **Daily departures** shows the timing of each flight. Search for `SYD-MEL`, open the grid and select a weekday for the full day or one cell for a specific hour. **Analysis** filters by weekday, hour, operating airline and aircraft category.
+- **Stops and tracks** can be explored with `PVG-EZE`. Look up MU745 via AKL as one through journey or as individual bookable legs. Each departure counts once at its origin. Dated tracks use solid lines between observations and dashed lines across gaps. Standard curves and moving aircraft illustrate the route.
+- **Observed** shows evidence of operations. Search for `Shanghai to Beijing` and select an observation week to see the four airport pairs. Try `Shanghai to Iran` for independently reviewed Mahan Air services.
+- **Compare** accepts up to eight origin and destination pairs. Add a pair directly from a route panel or in the comparison view. Use the reverse arrow to compare the two directions. Each direction has its own count.
+- **Touch and keyboard** controls include dragging with one finger, pinching to zoom and pulling the bottom panel up or down. Use the arrow keys to pan, plus or minus to zoom and Home to reset the map.
+
+## Full repository and GitHub Pages
+
+The maintainer holds an active Aviation Edge API subscription and is licensed to display data in this application. The same branch includes the code, historical timetables, tracks and aircraft references. The MIT license covers the project code. Underlying data, map imagery and airline logos have their own terms. See [licenses and attribution](DATA_LICENSES.md).
+
+Run `npm run build:pages`, `npm run test:pages` and `npm run preview:pages` to test the site at a GitHub project subpath locally. Under **Settings → Pages → Source**, select **GitHub Actions**. Open **Actions** and run [Publish AirAtlas to GitHub Pages](.github/workflows/pages.yml) manually. Each deployment publishes only the build directory. See the [deployment guide](docs/github-pages.md#english).
+
+Clone the default branch for the full dataset. Git stores raw API responses, normalized rows, sector schedules, matched through services, tracks, aircraft references and a [per-file checksum inventory](data/aviation-edge/manifest.json). Gzip provides lossless compression. No decryption, Git LFS, extra branch or separate download is necessary. Once dependencies are installed, you can rebuild the site offline. Credentials, development environments and duplicate caches stay outside the repository.
+
+Use Python 3.11+ and `npm run data:archive` to verify the archive. Before committing, run `git add` followed by `npm run check:git` to scan the staged content and individual file sizes. A public repository does not change ownership of third-party material. Display rights and redistribution rights apply separately.
+
+## Why do flight counts differ between views?
+
+| View | How AirAtlas counts flights |
+| --- | --- |
+| Overview | Starts with the reviewed schedule and fills missing operators from historical timetables. Recurring patterns across multiple weeks can fill remaining gaps. Use mixed dates for exploration only. |
+| Timetable | Covers scheduled local departure dates from 14–20 December 2026. Some routes have partial airline coverage. Cancellations and equipment changes can occur. |
+| History | Switch between 7–13 December and 21–27 September 2026. Each direction uses scheduled dates at the origin and shows the original times. Records distinguish confirmed arrivals, confirmed departures and schedule-only entries. |
+| Observed | Choose 7–13 December or 21–27 September. Departures and landings count as operating evidence. September also includes ADS-B and US DOT records. A schedule alone does not qualify. See [evidence and deduplication](docs/operating-evidence.md#english). |
+
+Weekly airport and city departure totals use published inventory for 18–24 December. The base network covers 51,175 directional nonstop airport pairs, including new and resuming services. Independently checked through services and timetables can add routes. **A listed route may have no departures in a selected week.** A dash (`—`) means unverified, `≥` marks partial coverage and `≈` includes estimates. Missing data stays unknown. **Data & methodology** gives the definitions, date windows and downloadable gap reports.
+
+A complete reviewed timetable takes priority. If only some airlines are covered, Overview can add missing operators from the December archive. When newer records are unavailable, dated September schedules may appear. Counts for the same service in the same direction are never added across weeks. Historical equipment can come from a same-day track or the same flight number on another date. Equipment inferred across weeks or within a season is for reference only and never determines scheduled times. Unknown aircraft remain a separate category. Hourly charts use only available scheduled departure times.
+
+Download the observation coverage table in **Data & methodology** to check evidence for each direction in both historical weeks. Routes outside the listings that still need independent verification stay on a separate [review list](data/aviation-edge/unlisted-audit.csv) until confirmed as scheduled passenger service.
+
+Airport profiles distinguish [sample aircraft, archived material and references](docs/airport-samples.md). Aeronautical information has effective dates and operational limits. Do not use this atlas for navigation. Confirm travel plans with the airline. Indonesian aerodrome classifications are attributed to **Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI**. The [separate terms](https://hubud.kemenhub.go.id/syarat-ketentuan) require attribution for research, education, journalism or personal use. Paid commercial use needs written permission.
+
+## Data updates and tests
+
+| Command | Purpose |
+| --- | --- |
+| `npm run data:build` | Build offline from committed snapshots and list coverage gaps by airport and country |
+| `npm run data:audit` | Rebuild the data and update the [coverage report](docs/coverage.json) |
+| `npm run data:check` | Validate schedules, airport references, sources and duplicates within each week using Python 3.11+ |
+| `npm test` | Run Vitest tests for flight counts, search, maps and real data samples |
+| `npm run typecheck` | Run strict TypeScript checks |
+| `npm run test:browser` | After building, run desktop, tablet and phone viewport tests in a local Chrome installation |
+| `npm run data:verify` | Run offline data checks in a virtual environment with the Python dependencies installed |
+| `npm run data:archive` | Verify SHA-256 hashes for raw responses, tracks, equipment references and processed outputs |
+| `npm run docs:check` | After building, check local links in both languages and compare the published coverage report |
+| `npm run check:git` | Check the staged files for credentials, missing files and file size, including compressed payloads |
+
+```sh
+python -m venv .venv
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
+# On macOS or Linux use source .venv/bin/activate
+python -m pip install -r scripts/observations/requirements.txt
+npm run data:verify
+```
+
+Convert new data into [structured flight rows](schemas/flight-row.schema.json) or the [weekly timetable format](schemas/schedule.schema.json). The [common importer](docs/ingestion.md) accepts CSV, NDJSON, JSON and gzip. It handles origin calendars, effective dates, codeshares, duplicates, stopover legs and conflicting fields. The current edition covers scheduled passenger flights. The service type field allows cargo to be added separately.
+
+- [Collecting and reproducing historical API data](docs/history.md) · [Normalization](docs/aviation-edge-normalize.md) · [Freighter screening](docs/cargo-cn.md)
+- [Airport directory and runways](docs/airport-sources.md) · [Airport facilities](docs/airport-details.md) · [Projections and coordinates](docs/coordinates.md)
+- [Published network](docs/network.md) · [Multiweek estimates](docs/estimates.md) · [Observation filters](docs/observations.md) · [Through-service audit](docs/connection-audit.md) · [Recorded tracks](docs/tracks.md)
+- [Shanghai–Iran](docs/schedules-sh-iran.md) · [Beijing and Guangzhou–Iran](docs/schedules-cn-iran.md) · [Air Guilin](docs/schedules-gt.md) · [Australia–Türkiye](docs/schedules-au-tr.md) · [Sydney–Melbourne](docs/schedules-au-qf.md) · [Airline logos](docs/carriers.md)
+- [OAG WDF](docs/wdf.md) · [Historical data providers](docs/historical-providers.md) · [Commercial data access](docs/data-procurement.zh-CN.md)
+- [Architecture](docs/architecture.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
 ## Project credit
 
 > This project was built entirely by **GPT 6.3 Astra** in **Persistent** mode.
 >
 > — Project maintainer
+
+---
+
+[简体中文](README.md)　|　**English**
