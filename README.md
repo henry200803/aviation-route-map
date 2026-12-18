@@ -4,11 +4,37 @@
 
 [English](README.en.md) · [GitHub Pages 发布](docs/github-pages.md) · [数据覆盖](docs/coverage.json) · [批量导入](docs/ingestion.md) · [数据来源与许可](DATA_LICENSES.md)
 
-在同一张地图上，从一座机场的跑道看到两个国家之间的定期客运航线。可以拖动三维地球、切换二维投影和卫星云图，按机场、城市或国家和地区比较周班次、离港时段和宽窄体构成。
+在三维地球或二维地图上探索定期客运航线。搜一座机场看跑道与航点，选两个城市查班表，也可以按国家和地区比较周班次、离港时段和宽窄体构成。
 
-> **含数据的完整仓库**。维护者持有有效的 Aviation Edge API 订阅，获许可在应用内展示数据。历史时刻、航迹和机型参考均随代码保存在同一个分支。MIT 许可仅覆盖项目代码。底层数据、地图素材和航司标志各有适用条款，详见[许可与署名](DATA_LICENSES.md)。
+**试一条航线**　[上海 → 墨尔本](https://henry200803.github.io/aviation-route-map/?lang=zh#city%3ACN-SHA%3Ecity%3AAU-MEL)　·　[京沪实飞](https://henry200803.github.io/aviation-route-map/?lang=zh&view=observed&week=2026-12-07#city%3ACN-SHA%3Ecity%3ACN-BJS)　·　[上海 → 奥克兰 → 布宜诺斯艾利斯](https://henry200803.github.io/aviation-route-map/?lang=zh&map=2d&layer=satellite#airport%3APVG%3Eairport%3AEZE)
 
-![AirAtlas 上海浦东国际机场航线与三维地球](docs/images/atlas.png)
+## 上海 → 墨尔本 · 哪几天有晚班机？
+
+搜索 `上海墨尔本`，打开 **每日起飞时刻表**，点星期或小时查看航班。2026 年 12 月 14–20 日，东航和吉祥航空从浦东共计划出发 **24 班**，均为宽体机。东航 MU737 每晚 20:30 起飞，次日 10:00 到达，两地均用当地时间。
+
+[![打开上海至墨尔本的三维地图，查看 24 班计划和每班机型](docs/images/shanghai-melbourne.png)](https://henry200803.github.io/aviation-route-map/?lang=zh#city%3ACN-SHA%3Ecity%3AAU-MEL)
+
+## 京沪 · 四个机场对各飞了多少班？
+
+选择上海和北京两座城市，点 **实飞样本**。2026 年 12 月 7–13 日，上海飞往北京的样本中有 **476 班**确认落地。虹桥飞首都 250 班、飞大兴 87 班，浦东飞首都 70 班、飞大兴 69 班。点任一机场对可单独查看，也可以[反向查北京 → 上海](https://henry200803.github.io/aviation-route-map/?lang=zh&view=observed&week=2026-12-07#city%3ACN-BJS%3Ecity%3ACN-SHA)。
+
+[![打开京沪实飞样本，比较虹桥、浦东至首都、大兴的四组航班](docs/images/shanghai-beijing.png)](https://henry200803.github.io/aviation-route-map/?lang=zh&view=observed&week=2026-12-07#city%3ACN-SHA%3Ecity%3ACN-BJS)
+
+## 上海 → 奥克兰 → 布宜诺斯艾利斯 · 一次经停怎么算？
+
+搜索 `MU745` 或 `PVG-AKL-EZE`。东航在 2026 年 12 月 14–20 日计划于周一、三、四、六从浦东出发，机型为 **B77W**。地图分两段画出航线，全程按一次出发统计。单独查[奥克兰 → 布宜诺斯艾利斯](https://henry200803.github.io/aviation-route-map/?lang=zh#airport%3AAKL%3Eairport%3AEZE)，也会看到这班飞机。点 **查看实飞轨迹** 可以对照 12 月 14 日的航迹记录。
+
+[![打开 MU745 的二维卫星云图，查看 PVG 至 AKL 和 AKL 至 EZE 两个航段](docs/images/mu745.png)](https://henry200803.github.io/aviation-route-map/?lang=zh&map=2d&layer=satellite#airport%3APVG%3Eairport%3AEZE)
+
+点上面的截图即可进入对应视图。面板里的 **复制链接** 会保留语言、地图投影、图层、经停开关和所选时刻表或样本周。
+
+<details>
+<summary>更多截图 · 浦东航线网络和悉尼至墨尔本的逐小时班表</summary>
+
+[![上海浦东国际机场航线与三维地球](docs/images/atlas.png)](https://henry200803.github.io/aviation-route-map/?lang=zh#airport%3APVG)
+[![悉尼至墨尔本的周五起飞时刻和逐小时分布](docs/images/departures.png)](https://henry200803.github.io/aviation-route-map/?lang=zh#airport%3ASYD%3Eairport%3AMEL)
+
+</details>
 
 ## 启动
 
@@ -42,19 +68,13 @@ npm run preview
 
 ## 完整仓库和 GitHub
 
+维护者持有有效的 Aviation Edge API 订阅，获许可在应用内展示数据。历史时刻、航迹和机型参考均随代码保存在同一个分支。MIT 许可仅覆盖项目代码。底层数据、地图素材和航司标志各有适用条款，详见[许可与署名](DATA_LICENSES.md)。
+
 执行 `npm run build:pages`、`npm run test:pages` 和 `npm run preview:pages` 可在本机预演 GitHub 项目子路径。将仓库的 **Settings → Pages → Source** 设为 **GitHub Actions** 后，在 **Actions** 中手动运行 **Publish AirAtlas to GitHub Pages**。每次只部署构建目录。详见[发布指南](docs/github-pages.md)。
 
 直接克隆默认分支即可获得同一套数据。原始 API 响应、规范化逐行记录、分段时刻、经停匹配、轨迹、机型参考和[逐文件校验清单](data/aviation-edge/manifest.json)均使用普通 Git 存储。gzip 为无损压缩，无需解密、Git LFS、另一个数据分支或额外下载。构建输出可离线再生。凭据、工具环境和重复的临时缓存不入库。
 
 在 Python 3.11+ 下执行 `npm run data:archive` 可核对文件内容。提交前运行 `git add` 后执行 `npm run check:git` 检查暂存内容和单文件大小。仓库可见性不改变各项数据的权利归属。应用展示许可与底层数据的再分发许可分别适用。
-
-<details>
-<summary>查看上海至北京实飞样本、悉尼至墨尔本每日时刻表示例</summary>
-
-![四组京沪机场对的离港和落地证据](docs/images/shanghai-beijing.png)
-![悉尼至墨尔本的周五起飞时刻和逐小时分布](docs/images/departures.png)
-
-</details>
 
 ## 为什么不同页的班次数不一样
 
@@ -105,3 +125,9 @@ npm run data:verify
 - [上海与伊朗](docs/schedules-sh-iran.md) · [北京、广州与伊朗](docs/schedules-cn-iran.md) · [桂林航空](docs/schedules-gt.md) · [澳大利亚与土耳其](docs/schedules-au-tr.md) · [悉尼与墨尔本](docs/schedules-au-qf.md) · [航司图标](docs/carriers.md)
 - [OAG WDF](docs/wdf.md) · [历史数据平台比较](docs/historical-providers.md) · [商业接入条件](docs/data-procurement.zh-CN.md)
 - [架构](docs/architecture.md) · [贡献指南](CONTRIBUTING.md) · [安全说明](SECURITY.md)
+
+## 项目署名
+
+> 本项目完全由 **GPT 6.3 Astra** 在 **Persistent** 模式下构建。
+>
+> —— 项目维护者

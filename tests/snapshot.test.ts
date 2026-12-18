@@ -4,6 +4,7 @@ import { gunzipSync } from 'node:zlib'
 import { Catalog } from '../src/domain/catalog'
 import { report } from '../src/domain/metrics'
 import { groupServices } from '../src/domain/services'
+import { mapLink, readMapView } from '../src/domain/mapLink'
 import { observedRoute } from '../src/data/load'
 import type { AtlasData, Place } from '../src/domain/types'
 
@@ -11,6 +12,46 @@ const data = JSON.parse(gunzipSync(readFileSync('public/data/packs/atlas.bin')).
 const catalog = new Catalog(data)
 const count = (from: Place, to: Place, stops = true) =>
   report(catalog.query({ from, to }, stops), 'reference', stops)
+
+describe('shared map views', () => {
+  it('round-trips language, date, period, stops and map style on a project site', () => {
+    const hash = '#city%3ACN-SHA%3Ecity%3ACN-BJS'
+    for (const period of [
+      'reference',
+      'schedule',
+      'archive',
+      'activity',
+      'prior',
+      'observed',
+    ] as const) {
+      const view = { lang: 'en', period, stops: false, projection: 'flat', layer: 'satellite' } as const
+      const url = new URL(mapLink('https://example.org/atlas/?extra=drop#world', hash, view, data))
+      expect(url.pathname).toBe('/atlas/')
+      expect(url.searchParams.has('extra')).toBe(false)
+      expect(url.hash).toBe(hash)
+      expect(readMapView(url.search, data, 'zh')).toEqual(view)
+    }
+  })
+  it('does not silently switch an unavailable dated sample to another observed week', () => {
+    const invalid = '?view=observed&week=2000-01-03&lang=invalid&map=unknown&layer=invalid'
+    expect(readMapView(invalid, data, 'en')).toEqual({
+      lang: 'en',
+      period: 'reference',
+      projection: 'globe',
+      layer: 'atlas',
+      stops: true,
+    })
+  })
+  it('matches the Shanghai to Melbourne example by departure day and aircraft class', () => {
+    const result = count(
+      catalog.city(catalog.airports.get('PVG')!),
+      catalog.city(catalog.airports.get('MEL')!),
+    )
+    expect(result.count).toBe(24)
+    expect(result.body.wide).toBe(24)
+    expect(result.days).toEqual([3, 4, 3, 4, 3, 4, 3])
+  })
+})
 
 describe('real data snapshot regressions', () => {
   it('supports the three independently published Iran markets in both directions', () => {

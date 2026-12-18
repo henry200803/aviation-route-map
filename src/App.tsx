@@ -29,6 +29,7 @@ import {
 } from './data/load'
 import { attachEstimates, attachTraffic, attachPrior } from './data/estimates'
 import { keyOf, type Catalog } from './domain/catalog'
+import { mapLink, readMapView } from './domain/mapLink'
 import type {
   AirportDetails,
   Carrier,
@@ -309,20 +310,29 @@ function MapLegend({ scene }: { scene: Scene }) {
 export default function App({ initial }: { initial: Catalog }) {
   const [catalog, changeEdition] = useState(initial)
   const local = catalog !== initial
-  const [lang, language] = useState<Lang>(() => (read<Lang>('lang', 'zh') === 'en' ? 'en' : 'zh'))
+  const [linked] = useState(() =>
+    readMapView(location.search, initial.data, read<Lang>('lang', 'zh') === 'en' ? 'en' : 'zh'),
+  )
+  const [lang, language] = useState<Lang>(linked.lang)
   const t = useCallback((zh: string, en: string) => (lang === 'zh' ? zh : en), [lang])
   const [selection, select] = useState<Selection | undefined>(() => initialSelection(catalog))
   const [modal, setModal] = useState<'data' | 'compare' | null>(null)
-  const [layer, setLayer] = useState<Layer>('atlas')
-  const [projection, change] = useState<Projection>('globe')
-  const [period, setPeriod] = useState<Period>(initial.data.estimates ? 'reference' : 'schedule')
+  const [layer, setLayer] = useState<Layer>(linked.layer)
+  const [projection, change] = useState<Projection>(linked.projection)
+  const [period, setPeriod] = useState<Period>(() =>
+    linked.period === 'prior' || linked.period === 'observed'
+      ? initial.data.estimates
+        ? 'reference'
+        : 'schedule'
+      : linked.period,
+  )
   const [aux, setAux] = useState(0)
   const [version, setVersion] = useState(0)
   const [loadingObservations, loading] = useState(false)
   const [loadingHistory, historyBusy] = useState(Boolean(initial.data.estimates))
   const periodRequest = useRef(0)
   const [snap, setSnap] = useState<Snap>('normal')
-  const [stops, setStops] = useState(true)
+  const [stops, setStops] = useState(linked.stops)
   const [immersive, immersion] = useState(false)
   const [fullscreen, setFullscreen] = useState(false)
   const [recent, setRecent] = useState<string[]>(() => read('recent', []))
@@ -383,8 +393,12 @@ export default function App({ initial }: { initial: Catalog }) {
   useEffect(() => {
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en'
     document.title = t('AirAtlas · 全球客运航线图', 'AirAtlas · Global passenger routes')
-    save('lang', lang)
   }, [lang, t])
+  const toggleLang = () => {
+    const next = lang === 'zh' ? 'en' : 'zh'
+    save('lang', next)
+    language(next)
+  }
   useEffect(() => {
     const change = () => setAux((n) => n + 1)
     const failed = () => notify('部分数据加载失败 · A data source could not be loaded')
@@ -481,11 +495,20 @@ export default function App({ initial }: { initial: Catalog }) {
       setPeriod(p)
     }
   }
+  useEffect(() => {
+    // Older weeks have separate on-demand packs. Use the same request guard as the switcher.
+    if (linked.period === 'prior' || linked.period === 'observed') void choosePeriod(linked.period)
+  }, [linked])
   async function share() {
     try {
-      const url = new URL(location.href)
-      url.hash = hashOf(selection)
-      await navigator.clipboard.writeText(url.href)
+      const url = mapLink(
+        location.href,
+        hashOf(selection),
+        { lang, period, layer, projection, stops },
+        catalog.data,
+      )
+      history.replaceState(null, '', url)
+      await navigator.clipboard.writeText(url)
       notify(t('航线链接已复制', 'Map link copied'))
     } catch {
       notify(t('链接在地址栏，可直接复制', 'Copy the link from your address bar'))
@@ -594,7 +617,7 @@ export default function App({ initial }: { initial: Catalog }) {
         data-layer={layer}
         data-projection={projection}
       >
-        <Header recent={recent} toggleLang={() => language(lang === 'zh' ? 'en' : 'zh')} />
+        <Header recent={recent} toggleLang={toggleLang} />
         <main className="stage">
           <MapCanvas ref={controls} scene={scene} onPick={pick} />
           {selection ? (
