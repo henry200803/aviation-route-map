@@ -447,6 +447,11 @@
   .result-main strong {
     font-size: 13px;
   }
+  .result-main span {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.45;
+  }
   .search-dropdown li > svg:last-child {
     display: none;
   }

@@ -26,7 +26,7 @@ Search for `MU745` or `PVG-AKL-EZE`. China Eastern scheduled a **B77W** from Pud
 
 [![Open MU745 on a flat satellite map with separate PVG–AKL and AKL–EZE legs](docs/images/mu745-en.png)](https://henry200803.github.io/aviation-route-map/?lang=en&map=2d&layer=satellite#airport%3APVG%3Eairport%3AEZE)
 
-Select any screenshot to open its route. **Copy link** preserves the language, projection, map layer, stop setting and selected schedule or observation week.
+Select any screenshot to open its route. On the map, focus the empty search box to see all three routes in the suggestions. The second line distinguishes cities that share a name, such as Melbourne in Australia (MEL) and the United States (MLB). **Copy link** preserves the language, projection, map layer, stop setting and selected schedule or observation week.
 
 <details>
 <summary>More views · Pudong’s network and an hourly departure grid</summary>

@@ -12,8 +12,8 @@ import {
 } from 'lucide-react'
 import { createSearch } from '../domain/search'
 import { serviceSearch } from '../domain/serviceSearch'
-import { countryOf, keyOf, nameOf, shortName } from '../domain/catalog'
-import type { Selection } from '../domain/types'
+import { cityOf, countryOf, keyOf, nameOf, shortName } from '../domain/catalog'
+import type { Place, Selection } from '../domain/types'
 import { useAtlas, useOutside } from './common'
 
 export function SearchBox({ recent }: { recent: string[] }) {
@@ -25,11 +25,14 @@ export function SearchBox({ recent }: { recent: string[] }) {
   const ref = useOutside<HTMLDivElement>(() => show(false), visible)
   const search = useMemo(() => createSearch(catalog.all), [catalog])
   const services = useMemo(() => serviceSearch(catalog), [catalog])
+  const shanghai = catalog.places.get('city:CN-SHA')!
   const sample: Selection[] = [
-    { from: catalog.places.get('city:CN-SHA')! },
+    { from: shanghai, to: catalog.places.get('city:AU-MEL')! },
+    { from: shanghai, to: catalog.places.get('city:CN-BJS')! },
+    catalog.pair('PVG', 'EZE'),
+    { from: shanghai },
     catalog.pair('PVG', 'LAX'),
     { from: catalog.country('CN'), to: catalog.country('US') },
-    catalog.pair('PVG', 'EZE'),
     { from: catalog.airport('LHR') },
   ]
   const saved = recent.map((k) => catalog.resolve(k)).filter((x): x is Selection => !!x)
@@ -39,6 +42,28 @@ export function SearchBox({ recent }: { recent: string[] }) {
       ? matches
       : search(value, 12, mode)
     : [...new Map([...saved.slice(0, 4), ...sample].map((x) => [keyOf(x), x])).values()]
+  const endpoint = (place: Place) => {
+    if (place.kind === 'country') return place.code
+    const region = countryOf(place.country, lang)
+    if (place.kind === 'airport') return region + ' · ' + t('机场', 'Airport')
+    const code = place.code || place.airports[0].iata
+    return region + ' · ' + code + t(' 全市', ' city')
+  }
+  const routeDescription = (a: Place, b: Place) => {
+    if (a.kind === 'airport' && b.kind === 'airport') {
+      const flights = catalog.legs.get(a.code + b.code)?.schedule?.flights
+      const service = flights?.[0]
+      if (service?.via?.length && flights?.every((f) => f.number === service.number)) {
+        const stops = service.via.map((iata) => cityOf(catalog.airports.get(iata)!, lang))
+        return [
+          service.number,
+          [a.code, ...service.via, b.code].join(' → '),
+          t('经', 'via ') + stops.join(' / '),
+        ].join(' · ')
+      }
+    }
+    return endpoint(a) + ' → ' + endpoint(b)
+  }
   const choose = (s: Selection) => {
     const match = matches.find((item) => item === s)
     if (match?.historical) choosePeriod(match.historical)
@@ -213,7 +238,7 @@ export function SearchBox({ recent }: { recent: string[] }) {
                       {matches.length
                         ? matches[i].number + ' · ' + [a.code, ...matches[i].via, b?.code].join(' → ')
                         : b
-                          ? label(a) + ' → ' + label(b)
+                          ? routeDescription(a, b)
                           : a.kind === 'airport'
                             ? a.airports[0].iata +
                               ' · ' +
@@ -227,7 +252,13 @@ export function SearchBox({ recent }: { recent: string[] }) {
                               : a.code + ' · ' + nameOf(a, lang === 'zh' ? 'en' : 'zh')}
                     </span>
                   </div>
-                  <span className="result-type">{b ? t('航线', 'Route') : label(a)}</span>
+                  <span className="result-type">
+                    {!b
+                      ? label(a)
+                      : matches.length || catalog.query(s).length
+                        ? t('航线', 'Route')
+                        : t('查询', 'Look up')}
+                  </span>
                   <ArrowUpRight size={15} />
                 </li>
               )

@@ -26,7 +26,7 @@
 
 [![打开 MU745 的二维卫星云图，查看 PVG 至 AKL 和 AKL 至 EZE 两个航段](docs/images/mu745.png)](https://henry200803.github.io/aviation-route-map/?lang=zh&map=2d&layer=satellite#airport%3APVG%3Eairport%3AEZE)
 
-点上面的截图即可进入对应视图。面板里的 **复制链接** 会保留语言、地图投影、图层、经停开关和所选时刻表或样本周。
+点上面的截图即可进入对应视图。在网站上点空白搜索框，也能从推荐列表打开这三条航线。遇到重名城市，可以看第二行的国家和代码，例如澳大利亚的 MEL 和美国的 MLB。面板里的 **复制链接** 会保留语言、地图投影、图层、经停开关和所选时刻表或样本周。
 
 <details>
 <summary>更多截图 · 浦东航线网络和悉尼至墨尔本的逐小时班表</summary>
