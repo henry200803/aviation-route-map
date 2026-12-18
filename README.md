@@ -1,5 +1,7 @@
 # AirAtlas 全球客运航线图
 
+[打开在线地图](https://henry200803.github.io/aviation-route-map/) · [下载静态网站](https://github.com/henry200803/aviation-route-map/releases/latest/download/AirAtlas-pages.zip) · [版本记录](https://github.com/henry200803/aviation-route-map/releases)
+
 [English](README.en.md) · [GitHub Pages 发布](docs/github-pages.md) · [数据覆盖](docs/coverage.json) · [批量导入](docs/ingestion.md) · [数据来源与许可](DATA_LICENSES.md)
 
 在同一张地图上，从一座机场的跑道看到两个国家之间的定期客运航线。可以拖动三维地球、切换二维投影和卫星云图，按机场、城市或国家和地区比较周班次、离港时段和宽窄体构成。
@@ -44,7 +46,7 @@ npm run preview
 
 直接克隆默认分支即可获得同一套数据。原始 API 响应、规范化逐行记录、分段时刻、经停匹配、轨迹、机型参考和[逐文件校验清单](data/aviation-edge/manifest.json)均使用普通 Git 存储。gzip 为无损压缩，无需解密、Git LFS、另一个数据分支或额外下载。构建输出可离线再生。凭据、工具环境和重复的临时缓存不入库。
 
-在 Python 3.11+ 下执行 `npm run data:archive` 可核对文件内容。提交前运行 `git add` 后执行 `npm run check:git` 检查暂存内容和单文件大小。保持 GitHub 仓库仅向有权使用这些数据的人员开放。公开发布含完整原始响应的 Git 历史需要相应的再分发权。应用展示许可与底层数据的再分发许可分别适用。
+在 Python 3.11+ 下执行 `npm run data:archive` 可核对文件内容。提交前运行 `git add` 后执行 `npm run check:git` 检查暂存内容和单文件大小。仓库可见性不改变各项数据的权利归属。应用展示许可与底层数据的再分发许可分别适用。
 
 <details>
 <summary>查看上海至北京实飞样本、悉尼至墨尔本每日时刻表示例</summary>

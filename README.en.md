@@ -1,5 +1,7 @@
 # AirAtlas
 
+[Explore the map](https://henry200803.github.io/aviation-route-map/) · [Download the static site](https://github.com/henry200803/aviation-route-map/releases/latest/download/AirAtlas-pages.zip) · [Release notes](https://github.com/henry200803/aviation-route-map/releases)
+
 [简体中文](README.md) · [GitHub Pages](docs/github-pages.md#english) · [Coverage report](docs/coverage.json) · [Ingestion](docs/ingestion.md) · [Data licenses](DATA_LICENSES.md)
 
 A bilingual atlas of scheduled passenger routes. Explore airports on a globe or a flat map, inspect runways and approaches, and compare airport, city and country pairs by departure day, scheduled hour and aircraft category.
@@ -19,7 +21,7 @@ npm run dev
 
 Follow the local address shown by Vite, usually [http://127.0.0.1:5173](http://127.0.0.1:5173). No API key is needed to run the atlas. `npm run build` writes a relative-path static build to `dist/`. Run `npm run preview` to check it over HTTP.
 
-The same Git tree carries the unencrypted raw responses, normalized rows, weekly tables, stopover matches and aircraft references. Gzip files are ordinary compressed streams. No LFS, additional branch or separate data download is needed. Validate the [inventory](data/aviation-edge/manifest.json) with `npm run data:archive`. After staging changes, `npm run check:git` checks Git blobs, including compressed files, for credentials, completeness and size. Both commands use Python 3.11+. Limit GitHub access to authorized recipients. Public downloads of the underlying dataset require redistribution rights beyond the in-app display license.
+The same Git tree carries the unencrypted raw responses, normalized rows, weekly tables, stopover matches and aircraft references. Gzip files are ordinary compressed streams. No LFS, additional branch or separate data download is needed. Validate the [inventory](data/aviation-edge/manifest.json) with `npm run data:archive`. After staging changes, `npm run check:git` checks Git blobs, including compressed files, for credentials, completeness and size. Both commands use Python 3.11+. Repository visibility does not confer rights to reuse or redistribute third-party datasets.
 
 ## Explore
 

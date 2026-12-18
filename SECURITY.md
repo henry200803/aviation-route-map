@@ -2,7 +2,7 @@
 
 Keep `AVIATION_EDGE_API_KEY` in an environment variable or in the untracked `.env.local`. Never prefix a credential with `VITE_`, paste it into an issue, print a request URL or pass it as a command-line argument. Revoke and replace a disclosed key with the provider. The website never needs the credential.
 
-The development server binds to the loopback interface. Keep the local evaluation checkout, its history and its build output private. Do not use a public tunnel or upload the working tree to a static host without first reviewing [data licenses](DATA_LICENSES.md).
+The development server binds to the loopback interface. The Pages workflow publishes only the checked `dist/` directory. Keep credentials, local configuration, temporary files and diagnostic logs out of commits and releases. Review [data licenses](DATA_LICENSES.md) before redistribution.
 
 Report reproducible defects through a private maintainer channel, using synthetic values and the smallest failing input. Avoid real credentials, raw commercial responses or aircraft identifiers.
 

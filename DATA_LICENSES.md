@@ -1,8 +1,8 @@
 # Data and artwork notices · 数据与图形许可
 
-本地测试仓库包含不同许可的数据。MIT 仅适用于本项目自行编写的软件代码。复制或发布前，分别检查文件、派生数据、构建输出和 Git 历史。已删除工作树文件也可能仍在历史中。
+仓库包含不同许可的数据。MIT 仅适用于本项目自行编写的软件代码。复制或发布前，分别检查文件、派生数据、构建输出和 Git 历史。已删除工作树文件也可能仍在历史中。
 
-This local checkout combines separately licensed collections. The [MIT license](LICENSE) covers project code. It grants no additional rights over external datasets, brands, imagery or reports. Review commit history as well as the current tree and build output before distributing anything.
+This repository combines separately licensed collections. The [MIT license](LICENSE) covers project code. It grants no additional rights over external datasets, brands, imagery or reports. Review commit history as well as the current tree and build output before distributing anything.
 
 ## Subscription and display rights · 订阅与展示许可
 
@@ -14,7 +14,7 @@ The project maintainer confirms an active Aviation Edge API subscription. The li
 
 - `data/aviation-edge/` contains original historical responses, optional aircraft references, sampled tracks, compiled tables and summaries from [Aviation Edge](https://aviation-edge.com/). API terms [sections 4 and 8](https://aviation-edge.com/api-terms-of-service/) permit certain uses and displays while the relevant subscription is active. They restrict redistribution, creating a substantially equivalent service and continued use after subscription expiry. Confirm any exceptional rights in writing. The key is separate and never belongs in Git.
 - `data/carrier-icons/` holds locally cached original brand files from the [documented carrier and airport sources](docs/carriers.md). See [the index](scripts/carriers/catalog.csv) for each source URL and file digest. Trademarks and copyright belong to their owners. Inclusion identifies the operating airline and implies no endorsement. Review brand permissions before distributing images.
-- `public/data/packs/` and `dist/` can include local material. Git ignores both directories. Generated files delivered to browsers are downloadable. Treat this checkout as private, including all historical revisions.
+- `public/data/packs/` and `dist/` are regenerated from the snapshots. Git ignores both directories. Files served to browsers are downloadable. The terms for each source still apply to the generated data.
 - The reviewed timetable collections under `data/verified/` combine published flight facts, open government feeds and independently checked routes. Each file includes its own source links. A commercial timetable provider's complete publication is not licensed by this repository.
 
 ## Open sources · 开放数据来源
