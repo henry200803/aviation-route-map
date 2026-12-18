@@ -1,0 +1,47 @@
+{
+  "admin_0_countries": {
+    "version": "5.1.1",
+    "group": "cultural",
+    "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  },
+  "populated_places": {
+    "version": "5.1.2",
+    "group": "cultural",
+    "sha256": "cd149186f03d2603e0410da399b980a4357d0ac32d3a2305a49ed3dffcc41d7b"
+  },
+  "geography_marine_polys": {
+    "version": "5.1.0",
+    "group": "physical",
+    "sha256": "bbc3da5d37af620f9dcc7645f7586436cde867dbfbf4cf5f2cf14f686d311e00"
+  },
+  "land": {
+    "version": "5.1.1",
+    "group": "physical",
+    "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc"
+  },
+  "lakes": {
+    "version": "5.0.0",
+    "group": "physical",
+    "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a"
+  },
+  "rivers_lake_centerlines": {
+    "version": "5.0.0",
+    "group": "physical",
+    "sha256": "ded71b01870855ccfe19b51f2ec14c9bb48fae23c0e9f3c11974d426433b5c38"
+  },
+  "admin_0_boundary_lines_land": {
+    "version": "5.1.0",
+    "group": "cultural",
+    "sha256": "4776d3cd8ba873bcac461ba55c662ab8e22aa89dd4dc09ac35b2edef36da2d83"
+  },
+  "admin_0_boundary_lines_maritime_indicator": {
+    "version": "5.1.0",
+    "group": "cultural",
+    "sha256": "42867d95abb2086e515968b6615c85e004c9d2aac6df9469d9bb8e615383c19e"
+  },
+  "admin_1_states_provinces_lines": {
+    "version": "5.1.0",
+    "group": "cultural",
+    "sha256": "ed6e8c03f594628b499aaa64e16bcfc17ad6101c50456e6e413456f2149ae1f7"
+  }
+}

@@ -1,0 +1,8 @@
+iata,ends,lonA,latA,lonB,latB,trueBearing,source
+BSL,07/25,7.5169222,47.58795,7.541,47.59175,76.90,https://www.sia.aviation-civile.gouv.fr/media/dvd/eAIP_26_NOV_2026/FRANCE/AIRAC-2026-11-26/html/eAIP/FR-AD-2.LFSB-fr-FR.html
+DXB,12L/30R,55.3466,25.2667444,55.383475,25.2462972,121,https://www.gcaa.gov.ae/en/ais/AIPHtmlFiles/AIP/Current/AIRACs/2026-P12/html/eAIP/AD-2.OMDB-en-GB.html
+DXB,12R/30L,55.3583111,25.2561944,55.3960028,25.2352944,121,https://www.gcaa.gov.ae/en/ais/AIPHtmlFiles/AIP/Current/AIRACs/2026-P12/html/eAIP/AD-2.OMDB-en-GB.html
+NCE,04L/22R,7.2040417,43.6518083,7.2270611,43.6685444,44.95,https://www.sia.aviation-civile.gouv.fr/media/dvd/eAIP_26_NOV_2026/FRANCE/AIRAC-2026-11-26/html/eAIP/FR-AD-2.LFMN-fr-FR.html
+SHA,18L/36R,121.3354641,31.2131135,121.3371157,31.1825842,177.34,https://www.openstreetmap.org/way/16714125
+SHA,18R/36L,121.3316265,31.2129628,121.3332449,31.1833933,177.33,https://www.openstreetmap.org/way/1477848219
+SHJ,12/30,55.5015917,25.3402583,55.5356472,25.3206361,122.37,https://www.gcaa.gov.ae/en/ais/AIPHtmlFiles/AIP/Current/AIRACs/2026-P12/html/eAIP/AD-2.OMSJ-en-GB.html

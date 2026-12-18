@@ -1,0 +1,497 @@
+{
+  "AMS": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=36"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "09",
+        "category": "NPA"
+      },
+      {
+        "end": "27",
+        "category": "PA3"
+      },
+      {
+        "end": "36C",
+        "category": "PA3"
+      },
+      {
+        "end": "18C",
+        "category": "PA3"
+      },
+      {
+        "end": "36R",
+        "category": "PA3"
+      },
+      {
+        "end": "18R",
+        "category": "PA3"
+      },
+      {
+        "end": "06",
+        "category": "PA3"
+      },
+      {
+        "end": "24",
+        "category": "NPA"
+      },
+      {
+        "end": "04",
+        "category": "NPA"
+      },
+      {
+        "end": "22",
+        "category": "PA1"
+      }
+    ],
+    "plannedRunwayReferences": [
+      {
+        "ends": "09/27",
+        "grade": "4E"
+      },
+      {
+        "ends": "18C/36C",
+        "grade": "4E"
+      },
+      {
+        "ends": "18L/36R",
+        "grade": "4E"
+      },
+      {
+        "ends": "18R/36L",
+        "grade": "4F"
+      },
+      {
+        "ends": "06/24",
+        "grade": "4E"
+      },
+      {
+        "ends": "04/22",
+        "grade": "4D"
+      }
+    ]
+  },
+  "ATH": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=30"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedGrade": "4E",
+    "plannedApproaches": [
+      {
+        "end": "03R",
+        "category": "PA2"
+      },
+      {
+        "end": "21L",
+        "category": "PA2"
+      },
+      {
+        "end": "03L",
+        "category": "PA2"
+      },
+      {
+        "end": "21R",
+        "category": "PA2"
+      }
+    ]
+  },
+  "BCN": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=44"
+      },
+      {
+        "title": "ENAIRE AIP Spain AD 2-LEBL, effective 26 November 2026",
+        "url": "https://aip.enaire.es/AIP/contenido_AMDT/LE_Amdt_A_2026_11_AD_2_LEBL_en.html"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "02",
+        "category": "PA1"
+      },
+      {
+        "end": "20",
+        "category": "NINST"
+      }
+    ],
+    "approaches": [
+      {
+        "end": "02",
+        "category": "CAT I"
+      },
+      {
+        "end": "06L",
+        "category": "CAT III"
+      },
+      {
+        "end": "24R",
+        "category": "CAT III"
+      },
+      {
+        "end": "06R",
+        "category": "CAT III"
+      },
+      {
+        "end": "24L",
+        "category": "CAT III"
+      }
+    ],
+    "plannedRunwayReferences": [
+      {
+        "ends": "06R/24L",
+        "grade": "4E"
+      },
+      {
+        "ends": "06L/24R",
+        "grade": "4E"
+      },
+      {
+        "ends": "02/20",
+        "grade": "4D"
+      }
+    ]
+  },
+  "CPH": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=23"
+      },
+      {
+        "title": "Copenhagen Airport operational information",
+        "url": "https://www.cph.dk/cph-business/aviation/operations"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "04R",
+        "category": "PA1"
+      },
+      {
+        "end": "22L",
+        "category": "PA3"
+      },
+      {
+        "end": "04L",
+        "category": "PA2"
+      },
+      {
+        "end": "22R",
+        "category": "PA1"
+      },
+      {
+        "end": "12",
+        "category": "PA1"
+      },
+      {
+        "end": "30",
+        "category": "PA1"
+      }
+    ],
+    "approaches": [
+      {
+        "end": "22L",
+        "category": "CAT III"
+      },
+      {
+        "end": "04L",
+        "category": "CAT II"
+      }
+    ],
+    "plannedRunwayReferences": [
+      {
+        "ends": "04R/22L",
+        "grade": "4E"
+      },
+      {
+        "ends": "04L/22R",
+        "grade": "4E"
+      },
+      {
+        "ends": "12/30",
+        "grade": "4D"
+      }
+    ]
+  },
+  "FCO": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=34"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "16R",
+        "category": "PA3"
+      },
+      {
+        "end": "34L",
+        "category": "PA1"
+      },
+      {
+        "end": "16L",
+        "category": "PA3"
+      },
+      {
+        "end": "34R",
+        "category": "PA1"
+      },
+      {
+        "end": "07",
+        "category": "NPA"
+      },
+      {
+        "end": "25",
+        "category": "PA1"
+      }
+    ],
+    "plannedRunwayReferences": [
+      {
+        "ends": "16R/34L",
+        "grade": "4E"
+      },
+      {
+        "ends": "07/25",
+        "grade": "4E"
+      }
+    ]
+  },
+  "FRA": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=28"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "07L",
+        "category": "PA3"
+      },
+      {
+        "end": "25R",
+        "category": "PA3"
+      },
+      {
+        "end": "07C",
+        "category": "PA3"
+      },
+      {
+        "end": "25C",
+        "category": "PA3"
+      },
+      {
+        "end": "07R",
+        "category": "PA3"
+      },
+      {
+        "end": "25L",
+        "category": "PA3"
+      }
+    ]
+  },
+  "KOK": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=24"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedRunwayReferences": [
+      {
+        "ends": "01/19",
+        "grade": "4C"
+      },
+      {
+        "ends": "11/29",
+        "grade": "2B"
+      }
+    ]
+  },
+  "LEJ": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=29"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedRunwayReferences": [
+      {
+        "ends": "08L/26R",
+        "grade": "4E"
+      },
+      {
+        "ends": "08R/26L",
+        "grade": "4F"
+      }
+    ]
+  },
+  "ORY": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=26"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedGrade": "4E",
+    "plannedApproaches": [
+      {
+        "end": "06",
+        "category": "PA3"
+      },
+      {
+        "end": "24",
+        "category": "PA1"
+      },
+      {
+        "end": "08",
+        "category": "NPA"
+      },
+      {
+        "end": "26",
+        "category": "PA3"
+      },
+      {
+        "end": "02",
+        "category": "PA1"
+      },
+      {
+        "end": "20",
+        "category": "NPA"
+      }
+    ]
+  },
+  "OSL": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=37"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedGrade": "4E",
+    "plannedApproaches": [
+      {
+        "end": "01L",
+        "category": "PA3"
+      },
+      {
+        "end": "19R",
+        "category": "PA3"
+      },
+      {
+        "end": "01R",
+        "category": "PA3"
+      },
+      {
+        "end": "19L",
+        "category": "PA3"
+      }
+    ]
+  },
+  "PMO": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=33"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedRunwayReferences": [
+      {
+        "ends": "07/25",
+        "grade": "4E"
+      },
+      {
+        "ends": "02/20",
+        "grade": "4D"
+      }
+    ]
+  },
+  "POR": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=24"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedRunwayReferences": [
+      {
+        "ends": "12/30",
+        "grade": "4C"
+      },
+      {
+        "ends": "17/35",
+        "grade": "2B"
+      }
+    ]
+  },
+  "ZRH": {
+    "system": "ICAO EUR eANP planning requirement",
+    "sources": [
+      {
+        "title": "ICAO EUR eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf#page=49"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "16",
+        "category": "PA3"
+      },
+      {
+        "end": "34",
+        "category": "PA1"
+      },
+      {
+        "end": "14",
+        "category": "PA3"
+      },
+      {
+        "end": "32",
+        "category": "NINST"
+      },
+      {
+        "end": "10",
+        "category": "NINST"
+      },
+      {
+        "end": "28",
+        "category": "NPA"
+      }
+    ]
+  }
+}

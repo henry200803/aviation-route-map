@@ -1,0 +1,467 @@
+{
+  "files": {
+    "84e8fc4ec33f": {
+      "release": "v2026.12.13-planes-readsb-staging-0",
+      "offset": 969172992,
+      "length": 6491,
+      "sha256": "84e8fc4ec33feb083352b8e7f91dccbe019d62d600dd3047c2383fa3093ad215"
+    },
+    "a2a8c927cd0b": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 1734671872,
+      "length": 43064,
+      "sha256": "a2a8c927cd0bfd2ec9c243dfbf9c08863ad2e0fd6da37aba5607bfd168e2dee2"
+    },
+    "b195894854d2": {
+      "release": "v2026.12.15-planes-readsb-prod-0",
+      "offset": 1845828096,
+      "length": 45205,
+      "sha256": "b195894854d2919b3d2a3e2eb07f253e2d5cd7d0f72b32673476295bcb1f78a3"
+    },
+    "1479b1b4b0b0": {
+      "release": "v2026.12.16-planes-readsb-staging-0",
+      "offset": 1496659456,
+      "length": 11984,
+      "sha256": "1479b1b4b0b0a90bf0a3f5db60fd958cbab0c40c90a1046084271d2a330af3ca"
+    },
+    "4a2384b55257": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 1177384960,
+      "length": 45867,
+      "sha256": "4a2384b55257cd343a90c70bb56c35de272f66dabd6cf2357cd5875186502319"
+    },
+    "b7b43f7127f6": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 848829952,
+      "length": 40463,
+      "sha256": "b7b43f7127f68d4aa6b6016b5214414d621c421d0cd3a6b5566da25c19d4ccdd"
+    },
+    "6b1b10551408": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 1448355328,
+      "length": 30057,
+      "sha256": "6b1b105514080015e4078ad0905539a803a5e1d9506b8f08a4ad4cfc8d47a8e2"
+    },
+    "368923ed92b2": {
+      "release": "v2026.12.15-planes-readsb-prod-0",
+      "offset": 1566487040,
+      "length": 32728,
+      "sha256": "368923ed92b2ce0d25abce11b4c3a5950a1b7b6e57ef1d3d113fa972c7533e41"
+    },
+    "31bea8193d7b": {
+      "release": "v2026.12.15-planes-readsb-prod-0",
+      "offset": 2661735424,
+      "length": 17873,
+      "sha256": "31bea8193d7b63ec34559855c34810d3153f37cbc888bc453dbb63f13b14928e"
+    },
+    "aa21a7ab07e7": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 1450238976,
+      "length": 53526,
+      "sha256": "aa21a7ab07e7def82d6fcb97ab079a1db094adf439048025fdda2ae3d73f1146"
+    },
+    "47f48eb02f24": {
+      "release": "v2026.12.15-planes-readsb-prod-0",
+      "offset": 1554167808,
+      "length": 48985,
+      "sha256": "47f48eb02f245179b56ed9cbdb599c0696e9d3523195fbcd4e5eaf992a54a02f"
+    },
+    "2866db285bdc": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 343941120,
+      "length": 48660,
+      "sha256": "2866db285bdcb2d88c67ab3fe0cfb3733c9b6bc236c9011fde53ff8a2c483e6e"
+    },
+    "cdfab94ace6e": {
+      "release": "v2026.12.15-planes-readsb-prod-0",
+      "offset": 3202441728,
+      "length": 19145,
+      "sha256": "cdfab94ace6eb3362dc78260e0559753507c2fbdeef14761fb8844c0402bafe3"
+    },
+    "f8a49f0e3f64": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 1643039232,
+      "length": 37145,
+      "sha256": "f8a49f0e3f64267953b17e56afd3ce489d6b5890064ceadc1035bd44265eeb76"
+    },
+    "d5ec6fb69eb6": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 1923158016,
+      "length": 18241,
+      "sha256": "d5ec6fb69eb6a29005d81a7f0276016c8da40de1b4ddfdbb9bced908d19ba57a"
+    },
+    "5c1e7dd47552": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 757502976,
+      "length": 13248,
+      "sha256": "5c1e7dd4755222a8ed3cfd78c726b5009d313eefed6a818fa658527090a1ae64"
+    },
+    "3fdaf4ce92f8": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 149363712,
+      "length": 48953,
+      "sha256": "3fdaf4ce92f8591bc19325ba3b8f72aaf7a89c7e5a0e2860d7fdc7e094e38f96"
+    },
+    "300ce27137ac": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 228166144,
+      "length": 34319,
+      "sha256": "300ce27137ac37e93510c4cf187edcfce5e88f530f1fe8f1c4216b7e35516734"
+    },
+    "753b24c37ea9": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 2272699392,
+      "length": 29753,
+      "sha256": "753b24c37ea94ec806c36d725f42d4d9d12ce0c46ac94f5cb3eb4cba3877dc2b"
+    },
+    "49228bc83619": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 2465834496,
+      "length": 54413,
+      "sha256": "49228bc83619d284ed9cb0c05df7ab9f572578d2792907225801f4e545337573"
+    },
+    "21b0084afae8": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 2165950976,
+      "length": 50635,
+      "sha256": "21b0084afae84999c9a131d22e30b223722473e81500c590c3a2284b110ab5a1"
+    },
+    "f3b6287aa053": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 1889342976,
+      "length": 53694,
+      "sha256": "f3b6287aa0536d97d70154c25f84410aba1165b430f3d3a8b4d65c2afb914d21"
+    },
+    "6f0a1ecd8318": {
+      "release": "v2026.12.14-planes-readsb-staging-0",
+      "offset": 254758400,
+      "length": 102355,
+      "sha256": "6f0a1ecd83182e82ed7cebb953b907f669a64df3e1e3f3fa1aa2a8e12f60550f"
+    }
+  },
+  "flights": [
+    {
+      "number": "MU745",
+      "callsign": "CES745",
+      "date": "2026-12-14",
+      "from": "PVG",
+      "to": "AKL",
+      "after": "2026-12-13T17:50Z",
+      "before": "2026-12-14T05:40Z",
+      "files": [
+        "84e8fc4ec33f",
+        "a2a8c927cd0b"
+      ]
+    },
+    {
+      "number": "MU745",
+      "callsign": "CES745",
+      "date": "2026-12-14",
+      "from": "AKL",
+      "to": "EZE",
+      "after": "2026-12-14T08:00Z",
+      "before": "2026-12-14T21:00Z",
+      "files": [
+        "a2a8c927cd0b"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42f9fe4a"
+    },
+    {
+      "number": "MU746",
+      "callsign": "CES746",
+      "date": "2026-12-15",
+      "from": "EZE",
+      "to": "AKL",
+      "after": "2026-12-15T05:00Z",
+      "before": "2026-12-15T19:00Z",
+      "files": [
+        "b195894854d2"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42fcdfe3"
+    },
+    {
+      "number": "MU746",
+      "callsign": "CES746",
+      "date": "2026-12-16",
+      "from": "AKL",
+      "to": "PVG",
+      "after": "2026-12-15T21:20Z",
+      "before": "2026-12-16T10:00Z",
+      "files": [
+        "b195894854d2",
+        "1479b1b4b0b0"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42ff71b1"
+    },
+    {
+      "number": "MU583",
+      "callsign": "CES583",
+      "date": "2026-12-14",
+      "from": "PVG",
+      "to": "LAX",
+      "after": "2026-12-14T05:00Z",
+      "before": "2026-12-14T16:40Z",
+      "files": [
+        "4a2384b55257"
+      ]
+    },
+    {
+      "number": "DL38",
+      "callsign": "DAL38",
+      "date": "2026-12-14",
+      "from": "PVG",
+      "to": "LAX",
+      "after": "2026-12-14T11:00Z",
+      "before": "2026-12-14T23:00Z",
+      "files": [
+        "b7b43f7127f6"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42fa379c"
+    },
+    {
+      "number": "UA199",
+      "callsign": "UAL199",
+      "date": "2026-12-14",
+      "from": "PVG",
+      "to": "LAX",
+      "after": "2026-12-14T13:30Z",
+      "before": "2026-12-15T01:50Z",
+      "files": [
+        "6b1b10551408",
+        "368923ed92b2"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42fac1fe"
+    },
+    {
+      "number": "MU586",
+      "callsign": "CES586",
+      "date": "2026-12-14",
+      "from": "LAX",
+      "to": "PVG",
+      "after": "2026-12-14T19:00Z",
+      "before": "2026-12-15T10:00Z",
+      "files": [
+        "4a2384b55257",
+        "31bea8193d7b"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42fb9b5e"
+    },
+    {
+      "number": "UA198",
+      "callsign": "UAL198",
+      "date": "2026-12-14",
+      "from": "LAX",
+      "to": "PVG",
+      "after": "2026-12-14T20:30Z",
+      "before": "2026-12-15T11:30Z",
+      "files": [
+        "aa21a7ab07e7",
+        "47f48eb02f24"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42fbd8fe"
+    },
+    {
+      "number": "MU589",
+      "callsign": "CES589",
+      "date": "2026-12-14",
+      "from": "PVG",
+      "to": "SFO",
+      "after": "2026-12-14T06:00Z",
+      "before": "2026-12-14T17:30Z",
+      "files": [
+        "2866db285bdc"
+      ]
+    },
+    {
+      "number": "MU590",
+      "callsign": "CES590",
+      "date": "2026-12-14",
+      "from": "SFO",
+      "to": "PVG",
+      "after": "2026-12-14T19:30Z",
+      "before": "2026-12-15T10:00Z",
+      "files": [
+        "2866db285bdc",
+        "cdfab94ace6e"
+      ]
+    },
+    {
+      "number": "UA858",
+      "callsign": "UAL858",
+      "date": "2026-12-14",
+      "from": "PVG",
+      "to": "SFO",
+      "after": "2026-12-14T05:00Z",
+      "before": "2026-12-14T16:30Z",
+      "files": [
+        "f8a49f0e3f64"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42f99c8b"
+    },
+    {
+      "number": "MU5101",
+      "callsign": "CES5101",
+      "date": "2026-12-14",
+      "from": "SHA",
+      "to": "PEK",
+      "after": "2026-12-14T00:00Z",
+      "before": "2026-12-14T03:45Z",
+      "files": [
+        "d5ec6fb69eb6"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42f90d33"
+    },
+    {
+      "number": "MU5103",
+      "callsign": "CES5103",
+      "date": "2026-12-14",
+      "from": "SHA",
+      "to": "PEK",
+      "after": "2026-12-14T01:00Z",
+      "before": "2026-12-14T04:00Z",
+      "files": [
+        "5c1e7dd47552"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42f92fdb"
+    },
+    {
+      "number": "MU5115",
+      "callsign": "CES5115",
+      "date": "2026-12-14",
+      "from": "SHA",
+      "to": "PEK",
+      "after": "2026-12-14T07:00Z",
+      "before": "2026-12-14T10:00Z",
+      "files": [
+        "d5ec6fb69eb6"
+      ]
+    },
+    {
+      "number": "MU5123",
+      "callsign": "CES5123",
+      "date": "2026-12-14",
+      "from": "SHA",
+      "to": "PEK",
+      "after": "2026-12-14T11:00Z",
+      "before": "2026-12-14T14:00Z",
+      "files": [
+        "3fdaf4ce92f8"
+      ]
+    },
+    {
+      "number": "MU595",
+      "callsign": "CES595",
+      "date": "2026-12-14",
+      "from": "PVG",
+      "to": "HKG",
+      "after": "2026-12-14T00:00Z",
+      "before": "2026-12-14T03:30Z",
+      "files": [
+        "300ce27137ac"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42f92136"
+    },
+    {
+      "number": "MU537",
+      "callsign": "CES537",
+      "date": "2026-12-14",
+      "from": "SHA",
+      "to": "HND",
+      "after": "2026-12-14T01:20Z",
+      "before": "2026-12-14T05:00Z",
+      "files": [
+        "3fdaf4ce92f8"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42f94762"
+    },
+    {
+      "number": "MU538",
+      "callsign": "CES538",
+      "date": "2026-12-14",
+      "from": "HND",
+      "to": "SHA",
+      "after": "2026-12-14T05:30Z",
+      "before": "2026-12-14T09:00Z",
+      "files": [
+        "3fdaf4ce92f8"
+      ]
+    },
+    {
+      "number": "SQ833",
+      "callsign": "SIA833",
+      "date": "2026-12-14",
+      "from": "PVG",
+      "to": "SIN",
+      "after": "2026-12-14T08:00Z",
+      "before": "2026-12-14T14:30Z",
+      "files": [
+        "753b24c37ea9"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42f9f8eb"
+    },
+    {
+      "number": "MU551",
+      "callsign": "CES551",
+      "date": "2026-12-14",
+      "from": "PVG",
+      "to": "LHR",
+      "after": "2026-12-14T04:30Z",
+      "before": "2026-12-14T17:30Z",
+      "files": [
+        "49228bc83619"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42f9952c"
+    },
+    {
+      "number": "LH729",
+      "callsign": "DLH729",
+      "date": "2026-12-14",
+      "from": "PVG",
+      "to": "FRA",
+      "after": "2026-12-14T03:30Z",
+      "before": "2026-12-14T18:00Z",
+      "files": [
+        "21b0084afae8"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42f98ccd"
+    },
+    {
+      "number": "BA117",
+      "callsign": "BAW17R",
+      "date": "2026-12-14",
+      "from": "LHR",
+      "to": "JFK",
+      "after": "2026-12-14T08:20Z",
+      "before": "2026-12-14T17:00Z",
+      "files": [
+        "f3b6287aa053"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42fa026b"
+    },
+    {
+      "number": "EK1",
+      "callsign": "UAE1",
+      "date": "2026-12-14",
+      "from": "DXB",
+      "to": "LHR",
+      "after": "2026-12-14T04:00Z",
+      "before": "2026-12-14T12:00Z",
+      "files": [
+        "6f0a1ecd8318"
+      ],
+      "crosscheck": "https://www.flightradar24.com/data/playback/42f983a7"
+    },
+    {
+      "number": "EK2",
+      "callsign": "UAE2",
+      "date": "2026-12-14",
+      "from": "LHR",
+      "to": "DXB",
+      "after": "2026-12-14T13:30Z",
+      "before": "2026-12-14T21:00Z",
+      "files": [
+        "6f0a1ecd8318"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "YEG": {
+    "plannedGrade": "4E",
+    "system": "ICAO APAC eANP",
+    "plannedApproaches": [
+      {
+        "end": "02",
+        "category": "PA1"
+      },
+      {
+        "end": "12",
+        "category": "PA1"
+      },
+      {
+        "end": "20",
+        "category": "NPA"
+      },
+      {
+        "end": "30",
+        "category": "PA1"
+      }
+    ],
+    "note": "Edmonton’s two runway pairs are listed as 4E in the ICAO Asia–Pacific plan.",
+    "noteZh": "ICAO 亚太区规划中，埃德蒙顿两条跑道均列为 4E。",
+    "sources": [
+      {
+        "title": "ICAO · APAC ANP Vol. II · AOP II-1 · 2026-10-26 · p. II-7",
+        "url": "https://www.icao.int/sites/default/files/APAC/APAC-ANP/APAC-new-eANP-Vol-II_October-2026.pdf#page=17"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YHM": {
+    "approaches": [
+      {
+        "end": "12",
+        "category": "CAT II"
+      }
+    ],
+    "note": "The November 2026 NOTAM documents a CAT II procedure for 12. Temporary authorizations can change.",
+    "noteZh": "2026 年 11 月的航行通告确认 12 跑道端有 II 类进近程序，具体运行许可可能变化。",
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "CYHM D5265/26 · archived NOTAM via NOTAC",
+        "url": "https://notac.aero/notams/2f24614e-8e6b-48f1-90a4-61d105510d34/"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YHZ": {
+    "approaches": [
+      {
+        "end": "23",
+        "category": "CAT II"
+      }
+    ],
+    "note": "The Canadian safety investigation also documents CAT I for runway 14 at the time of the 2020 occurrence.",
+    "noteZh": "加拿大运输安全委员会的调查还记录了 2020 年事发时 14 跑道端的 I 类进近。",
+    "sources": [
+      {
+        "title": "Halifax International Airport Authority · Airfield infrastructure",
+        "url": "https://halifaxstanfield.ca/business/business-opportunities/cargo/"
+      },
+      {
+        "title": "Transportation Safety Board of Canada · A20A0001 · §1.8",
+        "url": "https://www.tsb.gc.ca/eng/rapports-reports/aviation/2020/a20a0001/a20a0001.html"
+      },
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YMX": {
+    "archivedApproaches": [
+      {
+        "end": "06",
+        "category": "CAT II"
+      }
+    ],
+    "note": "December 2026 notices documented changes to CAT II availability at 06. Only the 2025 archived category is displayed.",
+    "noteZh": "2026 年 12 月的通告记录了 06 跑道端 II 类运行许可的变化。此处仅展示 2025 年存档类别。",
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      },
+      {
+        "title": "CYMX E7963/26 · archived NOTAM via NOTAC",
+        "url": "https://notac.aero/notams/9be63d24-a654-43ae-911f-68544a406ff9/"
+      },
+      {
+        "title": "CYMX E7969/26 · archived NOTAM via NOTAC",
+        "url": "https://notac.aero/notams/05d77c3c-cb64-4a58-abd7-208cd796ea4a/"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YUL": {
+    "approaches": [
+      {
+        "end": "06L",
+        "category": "CAT II"
+      }
+    ],
+    "note": "NAV CANADA identifies 06L as the sole runway end supporting CAT II operations at Montréal–Trudeau.",
+    "noteZh": "NAV CANADA 指出，特鲁多机场仅 06L 跑道端支持 II 类运行。",
+    "sources": [
+      {
+        "title": "NAV CANADA · Aviation Meteorology Reference · Radiation fog",
+        "url": "https://avmet.navcanada.ca/en/radiation-fog.aspx"
+      },
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YVR": {
+    "plannedGrade": "4E",
+    "system": "ICAO APAC eANP",
+    "plannedApproaches": [
+      {
+        "end": "08L",
+        "category": "PA3"
+      },
+      {
+        "end": "08R",
+        "category": "PA2"
+      },
+      {
+        "end": "26L",
+        "category": "PA1"
+      },
+      {
+        "end": "26R",
+        "category": "PA3"
+      }
+    ],
+    "approaches": [
+      {
+        "end": "08L",
+        "category": "CAT III"
+      },
+      {
+        "end": "08R",
+        "category": "CAT III"
+      },
+      {
+        "end": "26L",
+        "category": "CAT III"
+      },
+      {
+        "end": "26R",
+        "category": "CAT III"
+      }
+    ],
+    "note": "The airport confirmed CAT III restoration on the north runway. Published CAT III procedures on the south runway differ from its regional planning entries. Temporary restrictions can apply.",
+    "noteZh": "机场确认北跑道已恢复 III 类保障。南跑道公布的 III 类进近与区域规划表不同，运行仍受临时限制影响。",
+    "sources": [
+      {
+        "title": "Vancouver Airport Authority · North Runway News · October 2025",
+        "url": "https://news.yvr.ca/north-runway-news---october-2025/"
+      },
+      {
+        "title": "Vancouver Airport Authority · Airside Traffic Directives · April 2026 · p. 40",
+        "url": "https://cm.yvr.ca/-/media/yvr/documents/airside-vehicles/2026/2026-airside-traffic-directives---april.pdf#page=40"
+      },
+      {
+        "title": "CYVR C5655/26 · archived NOTAM via NOTAC",
+        "url": "https://notac.aero/notams/0b315d95-4bf4-4ee9-b480-7c562f6dccb3/"
+      },
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "ICAO · APAC ANP Vol. II · AOP II-1 · 2026-10-26 · p. II-7",
+        "url": "https://www.icao.int/sites/default/files/APAC/APAC-ANP/APAC-new-eANP-Vol-II_October-2026.pdf#page=17"
+      },
+      {
+        "title": "Vancouver Airport Authority · Runway identifiers",
+        "url": "https://news.yvr.ca/yvr-planespotting-guide/"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YWG": {
+    "approaches": [
+      {
+        "end": "13",
+        "category": "CAT I"
+      },
+      {
+        "end": "31",
+        "category": "CAT I"
+      },
+      {
+        "end": "36",
+        "category": "CAT II"
+      }
+    ],
+    "note": "The airport lists CAT I ILS on 13/31. The master plan and FAA record identify 36 as the CAT II end of 18/36.",
+    "noteZh": "机场公布 13/31 跑道配有 I 类仪表着陆系统。机场总体规划和 FAA 记录明确 18/36 的 II 类方向为 36。",
+    "sources": [
+      {
+        "title": "Winnipeg Airports Authority · Runway infrastructure",
+        "url": "https://www.ywg.ca/en/corporate/partner-with-us/air-network/"
+      },
+      {
+        "title": "Winnipeg Airports Authority · Master Plan · Runway 36",
+        "url": "https://www.ywg.ca/assets/pages/YWGMasterPlan0615.pdf#page=36"
+      },
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YXX": {
+    "plannedGrade": "4E",
+    "system": "ICAO APAC eANP",
+    "plannedApproaches": [
+      {
+        "end": "07",
+        "category": "PA1"
+      }
+    ],
+    "note": "Only the 07/25 pair is listed in the regional plan. The type given for 25 is unclear.",
+    "noteZh": "区域规划仅列 07/25 跑道。25 跑道端的类型记法不明确，未填入。",
+    "sources": [
+      {
+        "title": "ICAO · APAC ANP Vol. II · AOP II-1 · 2026-10-26 · p. II-7",
+        "url": "https://www.icao.int/sites/default/files/APAC/APAC-ANP/APAC-new-eANP-Vol-II_October-2026.pdf#page=17"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YYC": {
+    "approaches": [
+      {
+        "end": "17L",
+        "category": "CAT III"
+      },
+      {
+        "end": "35R",
+        "category": "CAT III"
+      }
+    ],
+    "note": "The airport authority identifies a CAT III ILS on 17L/35R. The regional plan still lists 16/34 and 10/28, so its old designators were excluded.",
+    "noteZh": "机场管理局明确列出 17L/35R 的 III 类仪表着陆系统。区域规划仍采用 16/34 和 10/28 的旧编号，未作映射。",
+    "sources": [
+      {
+        "title": "Calgary Airport Authority · Runway 17L/35R · 2020 · p. 16",
+        "url": "https://www-prd-cdn.calgary.ca/content/dam/www/cs/iis/documents/pwis/2020/2020-partneringwithindustrypresentation-calgaryairport.pdf#page=16"
+      },
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "Calgary Airports · Current runway designations",
+        "url": "https://www.yyc.com/en-us/about-us/facts-figures"
+      },
+      {
+        "title": "ICAO · APAC ANP Vol. II · AOP II-1 · 2026-10-26 · p. II-7",
+        "url": "https://www.icao.int/sites/default/files/APAC/APAC-ANP/APAC-new-eANP-Vol-II_October-2026.pdf#page=17"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YYJ": {
+    "plannedGrade": "4D",
+    "system": "ICAO APAC eANP",
+    "plannedApproaches": [
+      {
+        "end": "09",
+        "category": "PA1"
+      },
+      {
+        "end": "27",
+        "category": "PA1"
+      }
+    ],
+    "note": "The regional plan lists 09/27. Its reference code is specific to that runway.",
+    "noteZh": "区域规划列明 09/27 跑道的基准代码，仅适用于该跑道。",
+    "sources": [
+      {
+        "title": "ICAO · APAC ANP Vol. II · AOP II-1 · 2026-10-26 · p. II-7",
+        "url": "https://www.icao.int/sites/default/files/APAC/APAC-ANP/APAC-new-eANP-Vol-II_October-2026.pdf#page=17"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YYT": {
+    "approaches": [
+      {
+        "end": "10",
+        "category": "CAT III"
+      },
+      {
+        "end": "28",
+        "category": "CAT III"
+      }
+    ],
+    "note": "The airport authority records the CAT III runway’s change of designation from 11/29 to 10/28 in August 2023.",
+    "noteZh": "机场管理局记录，这条 III 类跑道的编号在 2023 年 8 月由 11/29 改为 10/28。",
+    "sources": [
+      {
+        "title": "St. John’s International Airport Authority · 2023 Annual Report · runway redesignation",
+        "url": "https://stjohnsairport.com/wp-content/uploads/2024/05/SJIAA-2023-Annual-Report.pdf#page=27"
+      },
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YYZ": {
+    "approaches": [
+      {
+        "end": "05",
+        "category": "CAT III"
+      },
+      {
+        "end": "06L",
+        "category": "CAT III"
+      }
+    ],
+    "note": "The CAT III entries identify published approach categories. The airport’s low-visibility plan also lists 33R for departures only under those conditions.",
+    "noteZh": "III 类标注表示公布的进近类别。机场低能见度运行计划还列有 33R，该方向在相应条件下仅用于起飞。",
+    "sources": [
+      {
+        "title": "NAV CANADA · Aviation Meteorology Reference · Radiation fog",
+        "url": "https://avmet.navcanada.ca/en/radiation-fog.aspx"
+      },
+      {
+        "title": "GTAA · Pearson directive G02-2024-D-004 · IS2 / IS5",
+        "url": "https://cdn.torontopearson.com/-/media/project/pearson/content/airport-employees/airport-bulletins/directives/2024/g02-2024-d-004.pdf?hash=CB70E4577EBEAC3AFCF1B423E34AC811&rev=30ca4e90e2504feda3fb0a7b6f421bd0#page=2"
+      },
+      {
+        "title": "NAV CANADA · CAP GEN · CYYZ chart example · p. 83",
+        "url": "https://www.navcanada.ca/en/capgen-en-20261029.pdf#page=83"
+      },
+      {
+        "title": "CYYZ D5431/26 · archived NOTAM via NOTAC",
+        "url": "https://notac.aero/notams/fc094af0-17d8-421a-9b9b-3a2bb5c9479b/"
+      },
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "Transport Canada · AC 302-015 · TP 312, 5th edition",
+        "url": "https://tc.canada.ca/en/aviation/reference-centre/advisory-circulars/advisory-circular-ac-no-302-015"
+      }
+    ],
+    "verified": "2026-12-18"
+  }
+}

@@ -1,0 +1,39 @@
+name: Validate atlas
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: '1'
+      PYTHONTZPATH: ''
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: npm ci
+      - run: python -m pip install -r scripts/observations/requirements.txt
+      - run: npm run format:check
+      - run: npm run data:check
+      - run: npm run check:git
+      - run: npm run data:archive
+      - run: npm run data:verify
+      - run: npm run build:pages
+      - run: npm run docs:check
+      - run: npm test
+      - run: node --experimental-strip-types scripts/coordinates/projection.mjs
+      - run: npm run test:pages

@@ -1,0 +1,16 @@
+# 欧洲机场补充 / European airport supplement
+
+核查日期 / Checked: 2026-12-18. The regional source is [ICAO EUR eANP Volume II, October 2026](https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/EUR%20Documents/_eANP%20EUR%20Doc7754/Doc-7754-EUR-eANP-Vol-II_October-2026.pdf), listed by ICAO as incorporating amendments approved through 26 October 2026. This is a version date, not a guarantee of present operational conditions or a published expiration date. ICAO describes Table AOP II-1 as operational requirements for planning. `plannedGrade` and `plannedApproaches` capture requirements, not verified current facilities or an assertion of future construction. PA1/2/3 are precision categories I/II/III; NPA and NINST mean non-precision and non-instrument. AIP/NOTAM should be consulted for actual operations.
+
+ICAO 资料为 2026 年 10 月版本，列入截至 2026-10-26 批准的修订；这是版本信息，不是现状保证，也没有给出统一截止日期。`plannedGrade`、`plannedApproaches` 表示规划要求，并非现状或明确未来建设计划。实时运行请查 AIP 与 NOTAM。
+
+- AMS has differing runway RCs (4D, 4E and 4F); FCO has 4E and an incomplete 4; CPH and BCN have 4E and 4D. A single airport-wide planned grade is not inferred. AMS 18L/36L are marked unavailable for landing except emergencies and excluded. / AMS、FCO、CPH、BCN 原表含不同或不完整的跑道代码，未推断统一机场等级；AMS 18L/36L 备注仅紧急情况下可落地，已排除。
+- ORY spans PDF pages 26–27. The T/O qualifier on ORY and ZRH is takeoff information, not an approach category; it is omitted. FRA 18 is T/O only and excluded. ZRH 14 carries an authority activation condition in the source. / ORY 跨页；ORY、ZRH 的 T/O 是起飞信息，不作为进近类别；FRA 18 仅供起飞，已排除；ZRH 14 的启用需遵循原表备注。
+- BCN `approaches` use the [Spanish AIP AD 2-LEBL](https://aip.enaire.es/AIP/contenido_AMDT/LE_Amdt_A_2026_11_AD_2_LEBL_en.html), effective 26 November 2026; no expiry is stated in the referenced amendment. ICAO's PA-2/3 wording is not converted into a single planned category. CPH `approaches` are directly identified by [Copenhagen Airport](https://www.cph.dk/cph-business/aviation/operations), retrieved 2026-12-18, with no stated effective or expiry date; only directions explicitly identified are included. / BCN 现行进近类别来自 2026-11-26 生效的西班牙 AIP，未标统一截止日期；原表 PA-2/3 不被转换成单一规划等级。CPH 现状进近资料来自机场官网，核查于 2026-12-18，网页未说明生效或截止日期；仅列出明确给出方向的项目。
+- LIS already has planning approach data in `grades-europe.json`; it is not duplicated here. / LIS 原数据已含规划进近，不在本补充重复。
+
+These lists are selective: omitted directions are unknown or outside the supplement, not proof of absence. / 列表为择取结果，未列方向不代表不存在。
+
+`plannedRunwayReferences` 是按原表逐跑道提取的规划参考代码；跑道编号必须与本地机场数据完全匹配（方向顺序可不同，记录采用本地顺序），不是机场整体等级或现状。此次逐页核对 AMS、BCN、CPH、FCO，以及 KOK、POR、LEJ、PMO，共 22 条跑道记录；FCO 的 16L/34R 原表仅写“4”，缺字母，故不列入。AMS 的 18L/36R 与 18R/36L 在规划表中分别为 4E 和 4F；原表对 18L 和 36L 的着陆有限制，跑道参考代码不代表允许着陆。其他混合等级机场中，原表与本地编号不一致的跑道未配对。
+
+`plannedRunwayReferences` gives runway-level planning reference codes from the ICAO table, not an airport-wide code or current operational status. Entries match runway identifiers in the local airport data and use its ordering. We checked 22 runways at AMS, BCN, CPH, FCO, KOK, POR, LEJ and PMO against the source pages. FCO 16L/34R is omitted because the table gives only “4” without a letter. At AMS the ICAO table specifies restrictions on landing on 18L and 36L; a reference code does not authorize landing. Other mixed-code runway identifiers that do not match the local data were not paired.

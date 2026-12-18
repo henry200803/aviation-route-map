@@ -1,0 +1,1511 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "cnus-mu588": {
+      "title": "FlightStats · MU588 · 16 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/588?date=16&flightId=1425337648&month=12&year=2026"
+    },
+    "cnus-ua771": {
+      "title": "FlightStats · UA771 · 17 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/UA/771?date=17&flightId=1425523745&month=12&year=2026"
+    },
+    "cnus-ua772": {
+      "title": "DirectFlights · PEK–LAX",
+      "url": "https://www.directflights.com/PEK-LAX"
+    },
+    "cnus-aa-people": {
+      "title": "American · DFW–PVG",
+      "url": "https://www.aa.com/en-us/flights-from-dallas-to-shanghai"
+    },
+    "cnus-sfo": {
+      "title": "San Francisco International Airport · Asia",
+      "url": "https://www.flysfo.com/nonstop/where-we-fly-asia"
+    },
+    "cnus-iad": {
+      "title": "Dulles International Airport · PEK",
+      "url": "https://www.flydulles.com/nonstop-flight-beijing-china"
+    },
+    "cnus-hu26": {
+      "title": "Hainan Airlines · W26/27",
+      "url": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=VN&LANGUAGE=CN&PAGE=FLIN&SITE=CBHZCBHZ"
+    },
+    "cnus-mf26": {
+      "title": "AeroRoutes · MF849 / MF850 · W26/27",
+      "url": "https://www.aeroroutes.com/eng/260917-mfnw26jfk"
+    },
+    "cnus-mf829": {
+      "title": "FlightStats · MF829 · 17 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MF/829?date=17&flightId=1425496665&month=12&year=2026"
+    },
+    "cnus-mf830": {
+      "title": "FlightStats · MF830 · 17 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MF/830?date=17&flightId=1425496634&month=12&year=2026"
+    },
+    "cnus-ca769": {
+      "title": "Flightradar24 · CA769",
+      "url": "https://www.flightradar24.com/data/flights/ca769"
+    },
+    "cnus-ca770": {
+      "title": "Flightradar24 · CA770",
+      "url": "https://www.flightradar24.com/data/flights/ca770"
+    },
+    "cnus-cz26": {
+      "title": "Xinhui Times · DOT filings · W26/27",
+      "url": "https://xt214.com/五十班里没有一班从东岸起飞/"
+    },
+    "cnus-dl26": {
+      "title": "Delta · Dec 2026 · pp. 4, 9",
+      "url": "https://www.deltacargo.com/content/dam/cargo/images/pdf/December2026InternationalFlightSchedule.pdf"
+    },
+    "cnus-dl26net": {
+      "title": "Delta · PVG · A350-900",
+      "url": "https://news.delta.com/delta-to-increase-pvg-lax-service-frequency-SC"
+    },
+    "cnus-aa127": {
+      "title": "American · DFW–PVG · Dec 2026 · p. 2",
+      "url": "https://www.aacargo.com/downloads/schedule/USOutboundDec2026.pdf"
+    },
+    "cnus-aa128": {
+      "title": "American · PVG–DFW · Dec 2026 · p. 4",
+      "url": "https://www.aacargo.com/downloads/schedule/USInboundDec_2026.pdf"
+    },
+    "cnus-sc26": {
+      "title": "Sichuan Airlines · W26/27",
+      "url": "https://www.sichuanair.com/flight-schedule/1.html"
+    },
+    "cnus-ca77w": {
+      "title": "AeroLOPA · Air China · B77W",
+      "url": "https://www.aerolopa.com/routes/ca/boeing-777-300er"
+    },
+    "cnus-ca748": {
+      "title": "AeroLOPA · Air China · B748",
+      "url": "https://www.aerolopa.com/routes/ca/boeing-747-8"
+    },
+    "cnus-ua772type": {
+      "title": "AeroLOPA · United · B772",
+      "url": "https://www.aerolopa.com/routes/ua/boeing-777-200"
+    },
+    "cnus-via26": {
+      "title": "AirTicketNA · W26/27 · 3U3838 / MF850",
+      "url": "https://piao.tips/news_combination_in_the_week/"
+    },
+    "cnus-pvg-lax": {
+      "title": "Aviability · PVG–LAX",
+      "url": "https://aviability.com/en/route/pvg-shanghai-pudong/lax-los-angeles/available-flights"
+    },
+    "cnus-pvg-lax19": {
+      "title": "DirectFlights · PVG–LAX",
+      "url": "https://www.directflights.com/PVG-LAX"
+    },
+    "cnus-mf850": {
+      "title": "FlightStats · MF850 · 18 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MF/850?date=18&flightId=1425666970&month=12&year=2026"
+    },
+    "cnus-mu587": {
+      "title": "FlightStats · MU587 · 15 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/587?date=15&flightId=1425172920&month=12&year=2026"
+    },
+    "cnus-ua198": {
+      "title": "FlightStats · UA198 · 17 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/UA/198?date=17&flightId=1425519887&month=12&year=2026"
+    },
+    "cnus-hu730": {
+      "title": "FlightStats · HU730 · 16 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/HU/730?date=16&flightId=1425322648&month=12&year=2026"
+    },
+    "cnus-hu729": {
+      "title": "Plane Finder · HU729",
+      "url": "https://planefinder.net/data/flight/HU729"
+    },
+    "cnus-hu446": {
+      "title": "FlightInformation · HU446",
+      "url": "https://www.flightinformation.com/HU446-SEA-CKG"
+    },
+    "cnus-cz658": {
+      "title": "FlightStats · CZ658 · 15 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/CZ/658?date=15&flightId=1425140979&month=12&year=2026"
+    },
+    "cnus-sc3838": {
+      "title": "FlightStats · 3U3838 · 20 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/3U/3838?date=20&flightId=1425969680&month=12&year=2026"
+    },
+    "cnus-mu586": {
+      "title": "FlightStats · MU586",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/586"
+    },
+    "cnus-fi-mu583": {
+      "title": "Flight.info · MU583",
+      "url": "https://www.flight.info/MU583"
+    },
+    "cnus-fi-ua199": {
+      "title": "Flight.info · UA199",
+      "url": "https://www.flight.info/UA199"
+    },
+    "cnus-fi-mu586": {
+      "title": "Flight.info · MU586",
+      "url": "https://www.flight.info/MU586"
+    },
+    "cnus-fi-ua198": {
+      "title": "Flight.info · UA198",
+      "url": "https://www.flight.info/UA198"
+    },
+    "cnus-fi-ua858": {
+      "title": "Flight.info · UA858",
+      "url": "https://www.flight.info/UA858"
+    },
+    "cnus-fi-mu589": {
+      "title": "Flight.info · MU589",
+      "url": "https://www.flight.info/MU589"
+    },
+    "cnus-fi-mu590": {
+      "title": "Flight.info · MU590",
+      "url": "https://www.flight.info/MU590"
+    },
+    "cnus-fi-ua857": {
+      "title": "Flight.info · UA857",
+      "url": "https://www.flight.info/UA857"
+    },
+    "cnus-fi-mu587": {
+      "title": "Flight.info · MU587",
+      "url": "https://www.flight.info/MU587"
+    },
+    "cnus-fi-mu588": {
+      "title": "Flight.info · MU588",
+      "url": "https://www.flight.info/MU588"
+    },
+    "cnus-fi-ua772": {
+      "title": "Flight.info · UA772",
+      "url": "https://www.flight.info/UA772"
+    },
+    "cnus-fi-ca987": {
+      "title": "Flight.info · CA987",
+      "url": "https://www.flight.info/CA987"
+    },
+    "cnus-fi-ca983": {
+      "title": "Flight.info · CA983",
+      "url": "https://www.flight.info/CA983"
+    },
+    "cnus-fi-ca988": {
+      "title": "Flight.info · CA988",
+      "url": "https://www.flight.info/CA988"
+    },
+    "cnus-fi-ca984": {
+      "title": "Flight.info · CA984",
+      "url": "https://www.flight.info/CA984"
+    },
+    "cnus-fi-ua771": {
+      "title": "Flight.info · UA771",
+      "url": "https://www.flight.info/UA771"
+    },
+    "cnus-fi-ca985": {
+      "title": "Flight.info · CA985",
+      "url": "https://www.flight.info/CA985"
+    },
+    "cnus-fi-ua889": {
+      "title": "Flight.info · UA889",
+      "url": "https://www.flight.info/UA889"
+    },
+    "cnus-fi-ua888": {
+      "title": "Flight.info · UA888",
+      "url": "https://www.flight.info/UA888"
+    },
+    "cnus-fi-ca986": {
+      "title": "Flight.info · CA986",
+      "url": "https://www.flight.info/CA986"
+    },
+    "cnus-fi-ca981": {
+      "title": "Flight.info · CA981",
+      "url": "https://www.flight.info/CA981"
+    },
+    "cnus-fi-ca982": {
+      "title": "Flight.info · CA982",
+      "url": "https://www.flight.info/CA982"
+    },
+    "cnus-fi-ca817": {
+      "title": "Flight.info · CA817",
+      "url": "https://www.flight.info/CA817"
+    },
+    "cnus-fi-ca818": {
+      "title": "Flight.info · CA818",
+      "url": "https://www.flight.info/CA818"
+    },
+    "cnus-fi-hu495": {
+      "title": "Flight.info · HU495",
+      "url": "https://www.flight.info/HU495"
+    },
+    "cnus-fi-hu496": {
+      "title": "Flight.info · HU496",
+      "url": "https://www.flight.info/HU496"
+    },
+    "cnus-fi-hu729": {
+      "title": "Flight.info · HU729",
+      "url": "https://www.flight.info/HU729"
+    },
+    "cnus-fi-hu730": {
+      "title": "Flight.info · HU730",
+      "url": "https://www.flight.info/HU730"
+    },
+    "cnus-fi-cz327": {
+      "title": "Flight.info · CZ327",
+      "url": "https://www.flight.info/CZ327"
+    },
+    "cnus-fi-cz328": {
+      "title": "Flight.info · CZ328",
+      "url": "https://www.flight.info/CZ328"
+    },
+    "cnus-fi-cz657": {
+      "title": "Flight.info · CZ657",
+      "url": "https://www.flight.info/CZ657"
+    },
+    "cnus-fi-cz658": {
+      "title": "Flight.info · CZ658",
+      "url": "https://www.flight.info/CZ658"
+    },
+    "cnus-fi-cz699": {
+      "title": "Flight.info · CZ699",
+      "url": "https://www.flight.info/CZ699"
+    },
+    "cnus-fi-cz600": {
+      "title": "Flight.info · CZ600",
+      "url": "https://www.flight.info/CZ600"
+    },
+    "cnus-fi-cz659": {
+      "title": "Flight.info · CZ659",
+      "url": "https://www.flight.info/CZ659"
+    },
+    "cnus-fi-cz660": {
+      "title": "Flight.info · CZ660",
+      "url": "https://www.flight.info/CZ660"
+    },
+    "cnus-fi-3u3837": {
+      "title": "Flight.info · 3U3837",
+      "url": "https://www.flight.info/3U3837"
+    },
+    "cnus-fi-3u3838": {
+      "title": "Flight.info · 3U3838",
+      "url": "https://www.flight.info/3U3838"
+    },
+    "cnus-fi-mf829": {
+      "title": "Flight.info · MF829",
+      "url": "https://www.flight.info/MF829"
+    },
+    "cnus-fi-mf830": {
+      "title": "Flight.info · MF830",
+      "url": "https://www.flight.info/MF830"
+    },
+    "cnus-fi-mf849": {
+      "title": "Flight.info · MF849",
+      "url": "https://www.flight.info/MF849"
+    },
+    "cnus-fi-mf850": {
+      "title": "Flight.info · MF850",
+      "url": "https://www.flight.info/MF850"
+    },
+    "cnus-fi-ca769": {
+      "title": "Flight.info · CA769",
+      "url": "https://www.flight.info/CA769"
+    },
+    "cnus-fi-ca770": {
+      "title": "Flight.info · CA770",
+      "url": "https://www.flight.info/CA770"
+    },
+    "cnus-fi-hu445": {
+      "title": "Flight.info · HU445",
+      "url": "https://www.flight.info/HU445"
+    }
+  },
+  "routes": [
+    {
+      "from": "PVG",
+      "to": "LAX",
+      "complete": true,
+      "sources": [
+        "cnus-fi-mu583",
+        "cnus-pvg-lax",
+        "cnus-pvg-lax19",
+        "cnus-dl26",
+        "cnus-dl26net",
+        "cnus-fi-ua199"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU583",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "13:10",
+          "arrives": "09:05",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-fi-mu583",
+            "cnus-pvg-lax",
+            "cnus-pvg-lax19"
+          ]
+        },
+        {
+          "airline": "DL",
+          "number": "DL38",
+          "days": "14567",
+          "type": "A359",
+          "departs": "19:20",
+          "arrives": "15:00",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-dl26",
+            "cnus-dl26net",
+            "cnus-pvg-lax",
+            "cnus-pvg-lax19"
+          ]
+        },
+        {
+          "airline": "UA",
+          "number": "UA199",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "20:55",
+          "arrives": "16:35",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-fi-ua199",
+            "cnus-pvg-lax",
+            "cnus-pvg-lax19"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "LAX",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "cnus-dl26",
+        "cnus-dl26net",
+        "cnus-fi-mu586",
+        "cnus-mu586",
+        "cnus-fi-ua198",
+        "cnus-ua198"
+      ],
+      "flights": [
+        {
+          "airline": "DL",
+          "number": "DL39",
+          "days": "34567",
+          "type": "A359",
+          "departs": "11:00",
+          "arrives": "17:20",
+          "arrivalDay": 1,
+          "sources": [
+            "cnus-dl26",
+            "cnus-dl26net"
+          ]
+        },
+        {
+          "airline": "MU",
+          "number": "MU586",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "11:30",
+          "arrives": "17:45",
+          "arrivalDay": 1,
+          "sources": [
+            "cnus-fi-mu586",
+            "cnus-mu586"
+          ]
+        },
+        {
+          "airline": "UA",
+          "number": "UA198",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "12:45",
+          "arrives": "18:55",
+          "arrivalDay": 1,
+          "sources": [
+            "cnus-fi-ua198",
+            "cnus-ua198"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "SFO",
+      "complete": true,
+      "sources": [
+        "cnus-sfo",
+        "cnus-fi-ua858",
+        "cnus-fi-mu589"
+      ],
+      "flights": [
+        {
+          "airline": "UA",
+          "number": "UA858",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "13:10",
+          "arrives": "08:25",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-ua858"
+          ]
+        },
+        {
+          "airline": "MU",
+          "number": "MU589",
+          "days": "1",
+          "type": "B77W",
+          "departs": "14:15",
+          "arrives": "09:00",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-mu589"
+          ]
+        },
+        {
+          "airline": "MU",
+          "number": "MU589",
+          "days": "46",
+          "type": "B77W",
+          "departs": "14:05",
+          "arrives": "09:00",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-mu589"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SFO",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "cnus-sfo",
+        "cnus-fi-mu590",
+        "cnus-fi-ua857"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU590",
+          "days": "146",
+          "type": "B77W",
+          "departs": "12:00",
+          "arrives": "17:35",
+          "arrivalDay": 1,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-mu590"
+          ]
+        },
+        {
+          "airline": "UA",
+          "number": "UA857",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "12:55",
+          "arrives": "18:45",
+          "arrivalDay": 1,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-ua857"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "JFK",
+      "complete": true,
+      "sources": [
+        "cnus-fi-mu587",
+        "cnus-mu587"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU587",
+          "days": "27",
+          "type": "B77W",
+          "departs": "11:30",
+          "arrives": "13:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "JFK",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "cnus-fi-mu588",
+        "cnus-mu588"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU588",
+          "days": "13",
+          "type": "B77W",
+          "departs": "15:25",
+          "arrives": "19:15",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "DFW",
+      "complete": true,
+      "sources": [
+        "cnus-aa128",
+        "cnus-aa-people"
+      ],
+      "flights": [
+        {
+          "airline": "AA",
+          "number": "AA128",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "18:50",
+          "arrives": "18:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "DFW",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "cnus-aa127",
+        "cnus-aa-people"
+      ],
+      "flights": [
+        {
+          "airline": "AA",
+          "number": "AA127",
+          "days": "123",
+          "type": "B789",
+          "departs": "10:40",
+          "arrives": "16:50",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "AA",
+          "number": "AA127",
+          "days": "4567",
+          "type": "B789",
+          "departs": "10:45",
+          "arrives": "16:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "SEA",
+      "complete": true,
+      "sources": [
+        "cnus-dl26",
+        "cnus-dl26net"
+      ],
+      "flights": [
+        {
+          "airline": "DL",
+          "number": "DL280",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "17:25",
+          "arrives": "12:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SEA",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "cnus-dl26",
+        "cnus-dl26net"
+      ],
+      "flights": [
+        {
+          "airline": "DL",
+          "number": "DL281",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "14:45",
+          "arrives": "19:55",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "DTW",
+      "complete": true,
+      "sources": [
+        "cnus-dl26",
+        "cnus-dl26net"
+      ],
+      "flights": [
+        {
+          "airline": "DL",
+          "number": "DL388",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "10:00",
+          "arrives": "10:33",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "DTW",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "cnus-dl26",
+        "cnus-dl26net"
+      ],
+      "flights": [
+        {
+          "airline": "DL",
+          "number": "DL389",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "10:05",
+          "arrives": "15:15",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "LAX",
+      "complete": true,
+      "sources": [
+        "cnus-fi-ua772",
+        "cnus-ua772",
+        "cnus-fi-ca987",
+        "cnus-ca77w",
+        "cnus-fi-ca983"
+      ],
+      "flights": [
+        {
+          "airline": "UA",
+          "number": "UA772",
+          "days": "146",
+          "type": "B789",
+          "departs": "11:40",
+          "arrives": "07:55",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-fi-ua772",
+            "cnus-ua772"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA987",
+          "days": "7",
+          "type": "B77W",
+          "departs": "13:25",
+          "arrives": "10:00",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-fi-ca987",
+            "cnus-ca77w"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA983",
+          "days": "1",
+          "type": "B77W",
+          "departs": "21:55",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-fi-ca983",
+            "cnus-ca77w"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA983",
+          "days": "45",
+          "type": "B77W",
+          "departs": "22:00",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-fi-ca983",
+            "cnus-ca77w"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "LAX",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "cnus-fi-ca988",
+        "cnus-ca77w",
+        "cnus-fi-ca984",
+        "cnus-fi-ua771",
+        "cnus-ua771"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA988",
+          "days": "7",
+          "type": "B77W",
+          "departs": "13:20",
+          "arrives": "18:30",
+          "arrivalDay": 1,
+          "sources": [
+            "cnus-fi-ca988",
+            "cnus-ca77w"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA984",
+          "days": "145",
+          "type": "B77W",
+          "departs": "22:25",
+          "arrives": "05:35",
+          "arrivalDay": 2,
+          "sources": [
+            "cnus-fi-ca984",
+            "cnus-ca77w"
+          ]
+        },
+        {
+          "airline": "UA",
+          "number": "UA771",
+          "days": "246",
+          "type": "B789",
+          "departs": "23:35",
+          "arrives": "06:35",
+          "arrivalDay": 2,
+          "sources": [
+            "cnus-fi-ua771",
+            "cnus-ua771"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "SFO",
+      "complete": true,
+      "sources": [
+        "cnus-sfo",
+        "cnus-fi-ca985",
+        "cnus-ca77w",
+        "cnus-fi-ua889",
+        "cnus-ua772type"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA985",
+          "days": "3",
+          "type": "B77W",
+          "departs": "12:55",
+          "arrives": "09:30",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-ca985",
+            "cnus-ca77w"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA985",
+          "days": "6",
+          "type": "B77W",
+          "departs": "13:00",
+          "arrives": "09:30",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-ca985",
+            "cnus-ca77w"
+          ]
+        },
+        {
+          "airline": "UA",
+          "number": "UA889",
+          "days": "1234567",
+          "type": "B772",
+          "departs": "19:20",
+          "arrives": "14:50",
+          "arrivalDay": 0,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-ua889",
+            "cnus-ua772type"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SFO",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "cnus-sfo",
+        "cnus-fi-ua888",
+        "cnus-ua772type",
+        "cnus-fi-ca986",
+        "cnus-ca77w"
+      ],
+      "flights": [
+        {
+          "airline": "UA",
+          "number": "UA888",
+          "days": "123",
+          "type": "B772",
+          "departs": "10:45",
+          "arrives": "17:25",
+          "arrivalDay": 1,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-ua888",
+            "cnus-ua772type"
+          ]
+        },
+        {
+          "airline": "UA",
+          "number": "UA888",
+          "days": "4567",
+          "type": "B772",
+          "departs": "11:00",
+          "arrives": "17:25",
+          "arrivalDay": 1,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-ua888",
+            "cnus-ua772type"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA986",
+          "days": "3",
+          "type": "B77W",
+          "departs": "12:00",
+          "arrives": "18:15",
+          "arrivalDay": 1,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-ca986",
+            "cnus-ca77w"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA986",
+          "days": "6",
+          "type": "B77W",
+          "departs": "12:00",
+          "arrives": "18:00",
+          "arrivalDay": 1,
+          "sources": [
+            "cnus-sfo",
+            "cnus-fi-ca986",
+            "cnus-ca77w"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "JFK",
+      "complete": true,
+      "sources": [
+        "cnus-fi-ca981",
+        "cnus-ca748"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA981",
+          "days": "17",
+          "type": "B748",
+          "departs": "19:45",
+          "arrives": "22:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA981",
+          "days": "34",
+          "type": "B748",
+          "departs": "20:35",
+          "arrives": "23:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA981",
+          "days": "6",
+          "type": "B748",
+          "departs": "20:00",
+          "arrives": "22:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "JFK",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "cnus-fi-ca982",
+        "cnus-ca748"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA982",
+          "days": "127",
+          "type": "B748",
+          "departs": "01:05",
+          "arrives": "06:50",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CA",
+          "number": "CA982",
+          "days": "45",
+          "type": "B748",
+          "departs": "01:55",
+          "arrives": "07:40",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "IAD",
+      "complete": true,
+      "sources": [
+        "cnus-iad",
+        "cnus-fi-ca817",
+        "cnus-ca748"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA817",
+          "days": "25",
+          "type": "B748",
+          "departs": "16:55",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "IAD",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "cnus-iad",
+        "cnus-fi-ca818",
+        "cnus-ca748"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA818",
+          "days": "25",
+          "type": "B748",
+          "departs": "22:00",
+          "arrives": "03:55",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "SEA",
+      "complete": true,
+      "sources": [
+        "cnus-hu26",
+        "cnus-fi-hu495"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU495",
+          "days": "26",
+          "type": "B789",
+          "departs": "13:40",
+          "arrives": "08:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SEA",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "cnus-hu26",
+        "cnus-fi-hu496"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU496",
+          "days": "26",
+          "type": "B789",
+          "departs": "10:20",
+          "arrives": "15:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "BOS",
+      "complete": true,
+      "sources": [
+        "cnus-hu26",
+        "cnus-fi-hu729",
+        "cnus-hu729"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU729",
+          "days": "357",
+          "type": "B789",
+          "departs": "19:25",
+          "arrives": "21:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "BOS",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "cnus-hu26",
+        "cnus-fi-hu730",
+        "cnus-hu730"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU730",
+          "days": "357",
+          "type": "B789",
+          "departs": "22:55",
+          "arrives": "04:30",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "LAX",
+      "complete": true,
+      "sources": [
+        "cnus-fi-cz327",
+        "cnus-cz26"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ327",
+          "days": "13567",
+          "type": "B77W",
+          "departs": "21:35",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "LAX",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "cnus-fi-cz328",
+        "cnus-cz26"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ328",
+          "days": "1567",
+          "type": "B77W",
+          "departs": "22:00",
+          "arrives": "05:45",
+          "arrivalDay": 2
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ328",
+          "days": "3",
+          "type": "B77W",
+          "departs": "22:00",
+          "arrives": "05:40",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "SFO",
+      "complete": true,
+      "sources": [
+        "cnus-sfo",
+        "cnus-fi-cz657",
+        "cnus-cz26"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ657",
+          "days": "26",
+          "type": "B77W",
+          "departs": "23:25",
+          "arrives": "19:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SFO",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "cnus-sfo",
+        "cnus-fi-cz658",
+        "cnus-cz658",
+        "cnus-cz26"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ658",
+          "days": "26",
+          "type": "B77W",
+          "departs": "23:35",
+          "arrives": "06:45",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "JFK",
+      "complete": true,
+      "sources": [
+        "cnus-fi-cz699",
+        "cnus-cz26"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ699",
+          "days": "4",
+          "type": "B77W",
+          "departs": "19:05",
+          "arrives": "22:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "JFK",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "cnus-fi-cz600",
+        "cnus-cz26"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ600",
+          "days": "6",
+          "type": "B77W",
+          "departs": "00:10",
+          "arrives": "05:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "WUH",
+      "to": "SFO",
+      "complete": true,
+      "sources": [
+        "cnus-sfo",
+        "cnus-fi-cz659",
+        "cnus-cz26"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ659",
+          "days": "14",
+          "type": "B77W",
+          "departs": "23:35",
+          "arrives": "19:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SFO",
+      "to": "WUH",
+      "complete": true,
+      "sources": [
+        "cnus-sfo",
+        "cnus-fi-cz660",
+        "cnus-cz26"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ660",
+          "days": "14",
+          "type": "B77W",
+          "departs": "23:35",
+          "arrives": "06:20",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "TFU",
+      "to": "LAX",
+      "complete": true,
+      "sources": [
+        "cnus-sc26",
+        "cnus-fi-3u3837"
+      ],
+      "flights": [
+        {
+          "airline": "3U",
+          "number": "3U3837",
+          "days": "257",
+          "type": "A359",
+          "departs": "22:05",
+          "arrives": "19:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "LAX",
+      "to": "TFU",
+      "complete": true,
+      "sources": [
+        "cnus-sc26",
+        "cnus-fi-3u3838",
+        "cnus-via26",
+        "cnus-sc3838"
+      ],
+      "flights": [
+        {
+          "airline": "3U",
+          "number": "3U3838",
+          "days": "257",
+          "type": "A359",
+          "departs": "21:30",
+          "arrives": "08:10",
+          "arrivalDay": 2,
+          "via": [
+            "HGH"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "XMN",
+      "to": "LAX",
+      "complete": true,
+      "sources": [
+        "cnus-fi-mf829",
+        "cnus-mf829"
+      ],
+      "flights": [
+        {
+          "airline": "MF",
+          "number": "MF829",
+          "days": "247",
+          "type": "B789",
+          "departs": "22:55",
+          "arrives": "19:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "LAX",
+      "to": "XMN",
+      "complete": true,
+      "sources": [
+        "cnus-fi-mf830",
+        "cnus-mf830"
+      ],
+      "flights": [
+        {
+          "airline": "MF",
+          "number": "MF830",
+          "days": "247",
+          "type": "B789",
+          "departs": "22:55",
+          "arrives": "06:00",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "FOC",
+      "to": "JFK",
+      "complete": true,
+      "sources": [
+        "cnus-mf26",
+        "cnus-fi-mf849"
+      ],
+      "flights": [
+        {
+          "airline": "MF",
+          "number": "MF849",
+          "days": "15",
+          "type": "B789",
+          "departs": "09:20",
+          "arrives": "10:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "JFK",
+      "to": "FOC",
+      "complete": true,
+      "sources": [
+        "cnus-mf26",
+        "cnus-fi-mf850",
+        "cnus-mf850",
+        "cnus-via26"
+      ],
+      "flights": [
+        {
+          "airline": "MF",
+          "number": "MF850",
+          "days": "15",
+          "type": "B789",
+          "departs": "12:55",
+          "arrives": "22:00",
+          "arrivalDay": 1,
+          "via": [
+            "NRT"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SZX",
+      "to": "LAX",
+      "complete": true,
+      "sources": [
+        "cnus-fi-ca769",
+        "cnus-ca77w",
+        "cnus-ca769"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA769",
+          "days": "2",
+          "type": "B77W",
+          "departs": "20:30",
+          "arrives": "18:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "LAX",
+      "to": "SZX",
+      "complete": true,
+      "sources": [
+        "cnus-fi-ca770",
+        "cnus-ca77w",
+        "cnus-ca770"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA770",
+          "days": "2",
+          "type": "B77W",
+          "departs": "20:55",
+          "arrives": "04:30",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "CKG",
+      "to": "SEA",
+      "complete": true,
+      "sources": [
+        "cnus-hu26",
+        "cnus-fi-hu445"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU445",
+          "days": "4",
+          "type": "B789",
+          "departs": "12:20",
+          "arrives": "08:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SEA",
+      "to": "CKG",
+      "complete": true,
+      "sources": [
+        "cnus-hu26",
+        "cnus-hu446"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU446",
+          "days": "4",
+          "type": "B789",
+          "departs": "10:05",
+          "arrives": "17:05",
+          "arrivalDay": 1
+        }
+      ]
+    }
+  ]
+}

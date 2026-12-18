@@ -1,0 +1,5572 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "6066": {
+      "title": "民用航空局 2026 · 國內定期航線月份班表",
+      "url": "https://data.gov.tw/dataset/6066"
+    },
+    "9973": {
+      "title": "民用航空局 2026 · 國際及兩岸定期班表",
+      "url": "https://data.gov.tw/dataset/9973"
+    },
+    "AE": {
+      "title": "China Airlines · AE operation",
+      "url": "https://www.flightstats.com/v2/flight-tracker/AE/1857"
+    },
+    "AE791": {
+      "title": "AE791 · 2026/12",
+      "url": "https://flyteam.jp/flightnumber/AE791"
+    },
+    "AE792": {
+      "title": "AE792 · 2026/12",
+      "url": "https://flyteam.jp/flightnumber/AE792"
+    },
+    "B7": {
+      "title": "EVA Air · B7 operation",
+      "url": "https://www.flightstats.com/v2/flight-details/B7/502"
+    },
+    "KHH": {
+      "title": "高雄國際航空站 · 定期班表",
+      "url": "https://www.kia.gov.tw/FLIPLAN.html"
+    },
+    "KHH-PVG": {
+      "title": "KHH-PVG · 2026/12",
+      "url": "https://flyteam.jp/en/airline_route/khh_pvg/flight_schedule/2026/12"
+    },
+    "KNH10": {
+      "title": "金門航空站 · KNH-CYI",
+      "url": "https://www.kma.gov.tw/FlyInfo/FixedDetails.aspx?id=10&menuid=7"
+    },
+    "KNH11": {
+      "title": "金門航空站 · RMQ-KNH",
+      "url": "https://www.kma.gov.tw/FlyInfo/FixedDetails.aspx?id=11&menuid=7"
+    },
+    "KNH12": {
+      "title": "金門航空站 · KNH-RMQ",
+      "url": "https://www.kma.gov.tw/FlyInfo/FixedDetails.aspx?id=12&menuid=7"
+    },
+    "KNH13": {
+      "title": "金門航空站 · KHH-KNH",
+      "url": "https://www.kma.gov.tw/FlyInfo/FixedDetails.aspx?id=13&menuid=7"
+    },
+    "KNH14": {
+      "title": "金門航空站 · KNH-KHH",
+      "url": "https://www.kma.gov.tw/FlyInfo/FixedDetails.aspx?id=14&menuid=7"
+    },
+    "KNH15": {
+      "title": "金門航空站 · TSA-KNH",
+      "url": "https://www.kma.gov.tw/FlyInfo/FixedDetails.aspx?id=15&menuid=7"
+    },
+    "KNH16": {
+      "title": "金門航空站 · KNH-TSA",
+      "url": "https://www.kma.gov.tw/FlyInfo/FixedDetails.aspx?id=16&menuid=7"
+    },
+    "KNH7": {
+      "title": "金門航空站 · TNN-KNH",
+      "url": "https://www.kma.gov.tw/FlyInfo/FixedDetails.aspx?id=7&menuid=7"
+    },
+    "KNH8": {
+      "title": "金門航空站 · KNH-TNN",
+      "url": "https://www.kma.gov.tw/FlyInfo/FixedDetails.aspx?id=8&menuid=7"
+    },
+    "KNH9": {
+      "title": "金門航空站 · CYI-KNH",
+      "url": "https://www.kma.gov.tw/FlyInfo/FixedDetails.aspx?id=9&menuid=7"
+    },
+    "MZG": {
+      "title": "澎湖機場 · 2026/12",
+      "url": "https://www.mkport.gov.tw/UploadFile/20261109155525.pdf"
+    },
+    "PVG-check": {
+      "title": "TPE → PVG · 2026/12/18",
+      "url": "https://www.airportia.com/route/taipei-shanghai-flights-tpe-pvg/"
+    },
+    "PVG-week": {
+      "title": "Direct Flights · TPE → PVG",
+      "url": "https://www.directflights.com/TPE-PVG"
+    },
+    "RMQ-KNH": {
+      "title": "RMQ-KNH · 2026/12",
+      "url": "https://flyteam.jp/en/airline_route/rmq_knh/flight_schedule/2026/12"
+    },
+    "TPE-PVG": {
+      "title": "Taipei Taoyuan → Pudong · 2026/12",
+      "url": "https://flyteam.jp/en/airline_route/tpe_pvg/flight_schedule/2026/12"
+    },
+    "TSA-CTU": {
+      "title": "TSA-CTU · 2026/12",
+      "url": "https://flyteam.jp/en/airline_route/tsa_ctu/flight_schedule/2026/12"
+    },
+    "TSA-MZG": {
+      "title": "TSA-MZG · 2026/12",
+      "url": "https://flyteam.jp/en/airline_route/tsa_mzg/flight_schedule/2026/12"
+    },
+    "TSA-PVG": {
+      "title": "TSA-PVG · 2026/12",
+      "url": "https://flyteam.jp/en/airline_route/tsa_pvg/flight_schedule/2026/12"
+    },
+    "TSA-SHA": {
+      "title": "TSA-SHA · 2026/12",
+      "url": "https://flyteam.jp/en/airline_route/tsa_sha/flight_schedule/2026/12"
+    },
+    "license": {
+      "title": "Open Government Data License 1.0",
+      "url": "https://data.gov.tw/license"
+    }
+  },
+  "routes": [
+    {
+      "from": "CMJ",
+      "to": "KHH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "DA",
+          "arrives": "09:50",
+          "departs": "09:10",
+          "number": "DA7002",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "5"
+        },
+        {
+          "airline": "DA",
+          "arrives": "12:20",
+          "departs": "11:40",
+          "number": "DA7010",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "123467"
+        },
+        {
+          "airline": "DA",
+          "arrives": "16:55",
+          "departs": "16:15",
+          "number": "DA7012",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "CMJ",
+      "to": "MZG",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG"
+      ],
+      "flights": [
+        {
+          "airline": "DA",
+          "arrives": "14:45",
+          "departs": "14:25",
+          "number": "DA7016",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "CYI",
+      "to": "KNH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KNH9"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "13:40",
+          "departs": "12:45",
+          "number": "B78901",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "CYI",
+      "to": "MZG",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "17:00",
+          "departs": "16:25",
+          "number": "B78661",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "GNI",
+      "to": "TTT",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "DA",
+          "arrives": "08:55",
+          "departs": "08:35",
+          "number": "DA7302",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "13:00",
+          "departs": "12:40",
+          "number": "DA7304",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "15:30",
+          "departs": "15:10",
+          "number": "DA7310",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "15"
+        },
+        {
+          "airline": "DA",
+          "arrives": "17:05",
+          "departs": "16:45",
+          "number": "DA7312",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "HUN",
+      "to": "KHH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "21:35",
+          "departs": "20:30",
+          "number": "AE7932",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "12356"
+        }
+      ]
+    },
+    {
+      "from": "HUN",
+      "to": "RMQ",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "20:40",
+          "departs": "19:40",
+          "number": "AE732",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "357"
+        }
+      ]
+    },
+    {
+      "from": "HUN",
+      "to": "TSA",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "21:00",
+          "departs": "20:20",
+          "number": "B78978",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "57"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "BKK",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "17:35",
+          "departs": "14:45",
+          "number": "CI839",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "TG",
+          "arrives": "19:45",
+          "departs": "17:15",
+          "number": "TG631",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "CJU",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "TW",
+          "arrives": "17:05",
+          "departs": "13:40",
+          "number": "TW690",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "2467"
+        },
+        {
+          "airline": "IT",
+          "arrives": "19:30",
+          "departs": "16:00",
+          "number": "IT670",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "1357"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "CKG",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "19:00",
+          "departs": "15:40",
+          "number": "CI593",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "3"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "CMJ",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "DA",
+          "arrives": "08:40",
+          "departs": "08:00",
+          "number": "DA7001",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "5"
+        },
+        {
+          "airline": "DA",
+          "arrives": "11:10",
+          "departs": "10:30",
+          "number": "DA7009",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "123467"
+        },
+        {
+          "airline": "DA",
+          "arrives": "13:50",
+          "departs": "13:10",
+          "number": "DA7011",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "CTS",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "12:55",
+          "departs": "08:00",
+          "number": "IT260",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "26"
+        },
+        {
+          "airline": "IT",
+          "arrives": "12:55",
+          "departs": "08:15",
+          "number": "IT260",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "15"
+        },
+        {
+          "airline": "SL",
+          "arrives": "13:10",
+          "departs": "08:15",
+          "number": "SL392",
+          "type": "B739",
+          "arrivalDay": 0,
+          "days": "135"
+        },
+        {
+          "airline": "IT",
+          "arrives": "13:40",
+          "departs": "08:45",
+          "number": "IT260",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "4"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "DAD",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "19:00",
+          "departs": "17:20",
+          "number": "IT585",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "246"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "DMK",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "FD",
+          "arrives": "20:35",
+          "departs": "18:00",
+          "number": "FD235",
+          "type": "A20N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "SL",
+          "arrives": "21:30",
+          "departs": "19:05",
+          "number": "SL393",
+          "type": "B739",
+          "arrivalDay": 0,
+          "days": "135"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "FOC",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "MF",
+          "arrives": "21:25",
+          "departs": "19:50",
+          "number": "MF8680",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "5"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "FUK",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "10:40",
+          "departs": "07:15",
+          "number": "CI138",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "245"
+        },
+        {
+          "airline": "IT",
+          "arrives": "17:55",
+          "departs": "14:25",
+          "number": "IT270",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "3"
+        },
+        {
+          "airline": "IT",
+          "arrives": "18:55",
+          "departs": "15:25",
+          "number": "IT270",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "25"
+        },
+        {
+          "airline": "BR",
+          "arrives": "18:55",
+          "departs": "15:30",
+          "number": "BR120",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "13467"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "GMP",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "11:00",
+          "departs": "07:15",
+          "number": "CI184",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "246"
+        },
+        {
+          "airline": "TW",
+          "arrives": "17:55",
+          "departs": "14:05",
+          "number": "TW652",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "1357"
+        },
+        {
+          "airline": "7C",
+          "arrives": "17:55",
+          "departs": "14:15",
+          "number": "7C6122",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "246"
+        },
+        {
+          "airline": "IT",
+          "arrives": "19:45",
+          "departs": "15:55",
+          "number": "IT662",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "1456"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "HAN",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "VN",
+          "arrives": "10:30",
+          "departs": "08:40",
+          "number": "VN587",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "VN",
+          "arrives": "13:55",
+          "departs": "12:05",
+          "number": "VN585",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "246"
+        },
+        {
+          "airline": "VJ",
+          "arrives": "18:05",
+          "departs": "16:15",
+          "number": "VJ947",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "VJ",
+          "arrives": "20:40",
+          "departs": "18:50",
+          "number": "VJ1949",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1357"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "HKG",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CX",
+          "arrives": "08:35",
+          "departs": "06:55",
+          "number": "CX449",
+          "type": "B77W",
+          "arrivalDay": 0,
+          "days": "123"
+        },
+        {
+          "airline": "CX",
+          "arrives": "08:55",
+          "departs": "07:15",
+          "number": "CX449",
+          "type": "B77W",
+          "arrivalDay": 0,
+          "days": "567"
+        },
+        {
+          "airline": "CX",
+          "arrives": "09:15",
+          "departs": "07:35",
+          "number": "CX449",
+          "type": "B77W",
+          "arrivalDay": 0,
+          "days": "4"
+        },
+        {
+          "airline": "CI",
+          "arrives": "09:30",
+          "departs": "07:50",
+          "number": "CI933",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "2357"
+        },
+        {
+          "airline": "BR",
+          "arrives": "10:55",
+          "departs": "09:15",
+          "number": "BR845",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "UO",
+          "arrives": "11:50",
+          "departs": "10:10",
+          "number": "UO131",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CX",
+          "arrives": "13:15",
+          "departs": "11:25",
+          "number": "CX431",
+          "type": "B77W",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CX",
+          "arrives": "15:00",
+          "departs": "13:15",
+          "number": "CX423",
+          "type": "B77W",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "UO",
+          "arrives": "16:35",
+          "departs": "14:55",
+          "number": "UO133",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "BR",
+          "arrives": "18:25",
+          "departs": "16:40",
+          "number": "BR849",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "134567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "19:45",
+          "departs": "18:00",
+          "number": "CI935",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "123567"
+        },
+        {
+          "airline": "CX",
+          "arrives": "21:10",
+          "departs": "19:25",
+          "number": "CX459",
+          "type": "B77W",
+          "arrivalDay": 0,
+          "days": "234567"
+        },
+        {
+          "airline": "UO",
+          "arrives": "22:40",
+          "departs": "21:00",
+          "number": "UO135",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "13567"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "HUN",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "19:55",
+          "departs": "18:50",
+          "number": "AE7931",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "12356"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "ICN",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "arrives": "10:45",
+          "departs": "06:50",
+          "number": "BR146",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "2356"
+        },
+        {
+          "airline": "CI",
+          "arrives": "10:55",
+          "departs": "06:55",
+          "number": "CI164",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "5"
+        },
+        {
+          "airline": "CI",
+          "arrives": "10:55",
+          "departs": "07:15",
+          "number": "CI164",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "137"
+        },
+        {
+          "airline": "BR",
+          "arrives": "19:40",
+          "departs": "15:45",
+          "number": "BR172",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "147"
+        },
+        {
+          "airline": "TW",
+          "arrives": "20:45",
+          "departs": "17:00",
+          "number": "TW672",
+          "type": "B38M",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "ISG",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "10:10",
+          "departs": "08:30",
+          "number": "IT762",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "3"
+        },
+        {
+          "airline": "IT",
+          "arrives": "11:25",
+          "departs": "09:30",
+          "number": "IT762",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "7"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "KIX",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "10:40",
+          "departs": "06:55",
+          "number": "IT284",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "10:45",
+          "departs": "07:00",
+          "number": "CI166",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "135"
+        },
+        {
+          "airline": "BR",
+          "arrives": "10:55",
+          "departs": "07:05",
+          "number": "BR182",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AK",
+          "arrives": "13:10",
+          "departs": "09:00",
+          "number": "AK170",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "MM",
+          "arrives": "18:05",
+          "departs": "14:20",
+          "number": "MM032",
+          "type": "A20N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "BR",
+          "arrives": "19:15",
+          "departs": "15:25",
+          "number": "BR148",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "2356"
+        },
+        {
+          "airline": "CI",
+          "arrives": "19:10",
+          "departs": "15:25",
+          "number": "CI176",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "KMJ",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "10:45",
+          "departs": "07:25",
+          "number": "CI198",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "3"
+        },
+        {
+          "airline": "CI",
+          "arrives": "10:45",
+          "departs": "07:30",
+          "number": "CI198",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "16"
+        },
+        {
+          "airline": "IT",
+          "arrives": "11:50",
+          "departs": "08:45",
+          "number": "IT766",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "25"
+        },
+        {
+          "airline": "CI",
+          "arrives": "12:25",
+          "departs": "09:10",
+          "number": "CI198",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "7"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "KMQ",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "12:05",
+          "departs": "08:05",
+          "number": "IT294",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "4"
+        },
+        {
+          "airline": "IT",
+          "arrives": "12:15",
+          "departs": "08:15",
+          "number": "IT294",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "7"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "KNH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KHH",
+        "KNH13"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "08:05",
+          "departs": "07:00",
+          "number": "B78911",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "08:25",
+          "departs": "07:20",
+          "number": "AE301",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "14567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "09:05",
+          "departs": "08:00",
+          "number": "B78915",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "11:25",
+          "departs": "10:20",
+          "number": "AE303",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "11:25",
+          "departs": "10:20",
+          "number": "B78917",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "13:15",
+          "departs": "12:10",
+          "number": "B79227",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "14:35",
+          "departs": "13:30",
+          "number": "AE307",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "15:25",
+          "departs": "14:20",
+          "number": "B78921",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "123567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "17:35",
+          "departs": "16:30",
+          "number": "B78925",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "18:20",
+          "departs": "17:15",
+          "number": "AE309",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "18:45",
+          "departs": "17:40",
+          "number": "B78927",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "KUL",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "AK",
+          "arrives": "21:55",
+          "departs": "17:30",
+          "number": "AK171",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "LZN",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "13:10",
+          "departs": "11:30",
+          "number": "AE7925",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "15"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "MFM",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "arrives": "10:30",
+          "departs": "08:45",
+          "number": "BR829",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "147"
+        },
+        {
+          "airline": "NX",
+          "arrives": "10:25",
+          "departs": "09:00",
+          "number": "NX657",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "NX",
+          "arrives": "12:10",
+          "departs": "10:50",
+          "number": "NX665",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "6"
+        },
+        {
+          "airline": "NX",
+          "arrives": "16:15",
+          "departs": "14:40",
+          "number": "NX667",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "2367"
+        },
+        {
+          "airline": "BR",
+          "arrives": "18:40",
+          "departs": "16:55",
+          "number": "BR833",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "2356"
+        },
+        {
+          "airline": "NX",
+          "arrives": "20:30",
+          "departs": "19:05",
+          "number": "NX659",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "14"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "MNL",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "09:20",
+          "departs": "07:30",
+          "number": "CI711",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "2357"
+        },
+        {
+          "airline": "Z2",
+          "arrives": "20:25",
+          "departs": "18:35",
+          "number": "Z2133",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "5J",
+          "arrives": "22:00",
+          "departs": "20:00",
+          "number": "5J345",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "MZG",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "08:00",
+          "departs": "07:20",
+          "number": "B78689",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "123456"
+        },
+        {
+          "airline": "AE",
+          "arrives": "08:20",
+          "departs": "07:35",
+          "number": "AE331",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1245"
+        },
+        {
+          "airline": "B7",
+          "arrives": "09:10",
+          "departs": "08:30",
+          "number": "B78691",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "57"
+        },
+        {
+          "airline": "AE",
+          "arrives": "09:30",
+          "departs": "08:45",
+          "number": "AE333",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "10:35",
+          "departs": "09:55",
+          "number": "B78695",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "11:20",
+          "departs": "10:35",
+          "number": "AE335",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "12:20",
+          "departs": "11:40",
+          "number": "B78697",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "13567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "13:05",
+          "departs": "12:25",
+          "number": "B78701",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "14:25",
+          "departs": "13:40",
+          "number": "AE339",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "14:30",
+          "departs": "13:50",
+          "number": "B78707",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "15:30",
+          "departs": "14:45",
+          "number": "AE341",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "23467"
+        },
+        {
+          "airline": "B7",
+          "arrives": "16:05",
+          "departs": "15:25",
+          "number": "B78709",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "16:55",
+          "departs": "16:10",
+          "number": "AE343",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "17:55",
+          "departs": "17:10",
+          "number": "AE345",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "18:40",
+          "departs": "18:00",
+          "number": "B78715",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "NGB",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "9C",
+          "arrives": "14:00",
+          "departs": "12:00",
+          "number": "9C8686",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "15"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "NGO",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "18:50",
+          "departs": "14:50",
+          "number": "IT268",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "136"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "NKG",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "arrives": "14:00",
+          "departs": "11:40",
+          "number": "MU2946",
+          "type": "A20N",
+          "arrivalDay": 0,
+          "days": "357"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "NRT",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "11:10",
+          "departs": "06:50",
+          "number": "CI102",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "4"
+        },
+        {
+          "airline": "BR",
+          "arrives": "11:25",
+          "departs": "07:00",
+          "number": "BR108",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "12:20",
+          "departs": "08:00",
+          "number": "CI102",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "123567"
+        },
+        {
+          "airline": "IT",
+          "arrives": "12:10",
+          "departs": "08:00",
+          "number": "IT280",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "123457"
+        },
+        {
+          "airline": "FD",
+          "arrives": "12:30",
+          "departs": "08:05",
+          "number": "FD234",
+          "type": "A20N",
+          "arrivalDay": 0,
+          "days": "14567"
+        },
+        {
+          "airline": "FD",
+          "arrives": "12:30",
+          "departs": "08:15",
+          "number": "FD234",
+          "type": "A20N",
+          "arrivalDay": 0,
+          "days": "23"
+        },
+        {
+          "airline": "IT",
+          "arrives": "12:10",
+          "departs": "08:15",
+          "number": "IT280",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "6"
+        },
+        {
+          "airline": "UA",
+          "arrives": "15:55",
+          "departs": "11:30",
+          "number": "UA838",
+          "type": "B38M",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "17:25",
+          "departs": "13:05",
+          "number": "CI126",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1357"
+        },
+        {
+          "airline": "GK",
+          "arrives": "18:30",
+          "departs": "14:00",
+          "number": "GK018",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "12346"
+        },
+        {
+          "airline": "CI",
+          "arrives": "18:30",
+          "departs": "14:15",
+          "number": "CI126",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "246"
+        },
+        {
+          "airline": "GK",
+          "arrives": "19:40",
+          "departs": "15:10",
+          "number": "GK018",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "57"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "OKA",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "12:30",
+          "departs": "09:45",
+          "number": "IT288",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "GK",
+          "arrives": "17:15",
+          "departs": "14:35",
+          "number": "GK098",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "357"
+        },
+        {
+          "airline": "CI",
+          "arrives": "18:30",
+          "departs": "15:40",
+          "number": "CI132",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "4"
+        },
+        {
+          "airline": "CI",
+          "arrives": "18:30",
+          "departs": "15:50",
+          "number": "CI132",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "123567"
+        },
+        {
+          "airline": "IT",
+          "arrives": "19:55",
+          "departs": "17:30",
+          "number": "IT728",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "24"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "OKJ",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "16:30",
+          "departs": "12:40",
+          "number": "IT262",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "135"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "PUS",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "BX",
+          "arrives": "18:25",
+          "departs": "15:00",
+          "number": "BX586",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "7C",
+          "arrives": "20:35",
+          "departs": "17:05",
+          "number": "7C6256",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH-PVG",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "09:30",
+          "departs": "07:10",
+          "number": "CI581",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "26"
+        },
+        {
+          "airline": "HO",
+          "arrives": "14:30",
+          "departs": "12:15",
+          "number": "HO1312",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "7"
+        },
+        {
+          "airline": "HO",
+          "arrives": "14:55",
+          "departs": "12:40",
+          "number": "HO1312",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "3"
+        },
+        {
+          "airline": "HO",
+          "arrives": "14:55",
+          "departs": "12:40",
+          "number": "HO1312",
+          "type": "A20N",
+          "arrivalDay": 0,
+          "days": "6"
+        },
+        {
+          "airline": "CI",
+          "arrives": "19:00",
+          "departs": "16:40",
+          "number": "CI583",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "14"
+        },
+        {
+          "airline": "CI",
+          "arrives": "19:00",
+          "departs": "16:40",
+          "number": "CI583",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "7"
+        },
+        {
+          "airline": "BR",
+          "arrives": "19:05",
+          "departs": "16:50",
+          "number": "BR706",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "12457"
+        },
+        {
+          "airline": "9C",
+          "arrives": "20:35",
+          "departs": "18:15",
+          "number": "9C8878",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "357"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "SDJ",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "17:55",
+          "departs": "13:25",
+          "number": "IT772",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "136"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "SGN",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "VN",
+          "arrives": "09:35",
+          "departs": "07:30",
+          "number": "VN581",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "VJ",
+          "arrives": "14:55",
+          "departs": "12:45",
+          "number": "VJ885",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "VN",
+          "arrives": "15:20",
+          "departs": "13:15",
+          "number": "VN583",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1357"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "SIN",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "17:35",
+          "departs": "13:05",
+          "number": "CI757",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "246"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "SZX",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "10:15",
+          "departs": "08:35",
+          "number": "CI585",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "47"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "WOT",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "DA",
+          "arrives": "08:45",
+          "departs": "08:00",
+          "number": "DA7019",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1"
+        },
+        {
+          "airline": "DA",
+          "arrives": "11:05",
+          "departs": "10:20",
+          "number": "DA7005",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "5"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "WUH",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "arrives": "14:15",
+          "departs": "11:35",
+          "number": "CZ3094",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "247"
+        },
+        {
+          "airline": "MU",
+          "arrives": "14:50",
+          "departs": "11:50",
+          "number": "MU2562",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "57"
+        }
+      ]
+    },
+    {
+      "from": "KHH",
+      "to": "XMN",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "KHH",
+        "AE"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "08:45",
+          "departs": "07:15",
+          "number": "AE967",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "146"
+        },
+        {
+          "airline": "MF",
+          "arrives": "21:50",
+          "departs": "20:25",
+          "number": "MF8666",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "7"
+        }
+      ]
+    },
+    {
+      "from": "KNH",
+      "to": "CYI",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KNH10"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "12:00",
+          "departs": "11:05",
+          "number": "B78902",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KNH",
+      "to": "KHH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KHH",
+        "KNH14"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "09:40",
+          "departs": "08:40",
+          "number": "B78912",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "10:00",
+          "departs": "09:00",
+          "number": "AE302",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "14567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "11:30",
+          "departs": "10:30",
+          "number": "B78916",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "13:05",
+          "departs": "12:05",
+          "number": "AE304",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "13:15",
+          "departs": "12:15",
+          "number": "B78918",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "14:50",
+          "departs": "13:50",
+          "number": "B79228",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "15:55",
+          "departs": "14:55",
+          "number": "B78926",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "16:10",
+          "departs": "15:10",
+          "number": "AE308",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "17:00",
+          "departs": "16:00",
+          "number": "B78922",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "123567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "20:15",
+          "departs": "19:15",
+          "number": "AE310",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "20:25",
+          "departs": "19:25",
+          "number": "B78928",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KNH",
+      "to": "MZG",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "11:55",
+          "departs": "11:10",
+          "number": "B78996",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "2"
+        }
+      ]
+    },
+    {
+      "from": "KNH",
+      "to": "RMQ",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KNH12",
+        "AE"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "09:50",
+          "departs": "08:50",
+          "number": "B78952",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "10:10",
+          "departs": "09:10",
+          "number": "AE762",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "10:45",
+          "departs": "09:45",
+          "number": "B78956",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "11:10",
+          "departs": "10:10",
+          "number": "AE772",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "13:00",
+          "departs": "12:00",
+          "number": "AE764",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "14:15",
+          "departs": "13:15",
+          "number": "B78958",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "14:30",
+          "departs": "13:30",
+          "number": "AE766",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "14567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "16:20",
+          "departs": "15:20",
+          "number": "AE768",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "17:05",
+          "departs": "16:05",
+          "number": "B78962",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "19:20",
+          "departs": "18:20",
+          "number": "B78960",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "19:40",
+          "departs": "18:45",
+          "number": "AE770",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "20:45",
+          "departs": "19:45",
+          "number": "B78966",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KNH",
+      "to": "TNN",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KNH8"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "12:15",
+          "departs": "11:20",
+          "number": "B78982",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "15:20",
+          "departs": "14:25",
+          "number": "B78986",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "124567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "18:30",
+          "departs": "17:35",
+          "number": "B78992",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KNH",
+      "to": "TSA",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KNH16",
+        "B7",
+        "AE"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "09:45",
+          "departs": "08:35",
+          "number": "AE1262",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1456"
+        },
+        {
+          "airline": "BR",
+          "arrives": "09:55",
+          "departs": "08:55",
+          "number": "B78802",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "11:15",
+          "departs": "10:05",
+          "number": "AE1264",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "11:50",
+          "departs": "10:50",
+          "number": "AE1276",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "6"
+        },
+        {
+          "airline": "AE",
+          "arrives": "13:25",
+          "departs": "12:15",
+          "number": "AE1266",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "BR",
+          "arrives": "13:40",
+          "departs": "12:40",
+          "number": "B78812",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "14:30",
+          "departs": "13:20",
+          "number": "AE2066",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "15:00",
+          "departs": "13:50",
+          "number": "AE1270",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "15:30",
+          "departs": "14:15",
+          "number": "B78816",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "15:55",
+          "departs": "14:55",
+          "number": "AE2070",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "25"
+        },
+        {
+          "airline": "B7",
+          "arrives": "16:55",
+          "departs": "15:40",
+          "number": "B78820",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "67"
+        },
+        {
+          "airline": "AE",
+          "arrives": "17:00",
+          "departs": "15:50",
+          "number": "AE1272",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "BR",
+          "arrives": "17:30",
+          "departs": "16:30",
+          "number": "B78822",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "17:50",
+          "departs": "16:40",
+          "number": "AE1274",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "BR",
+          "arrives": "18:25",
+          "departs": "17:25",
+          "number": "B79206",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "7"
+        },
+        {
+          "airline": "AE",
+          "arrives": "18:50",
+          "departs": "17:40",
+          "number": "AE2074",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "19:55",
+          "departs": "18:55",
+          "number": "AE1276",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "25"
+        },
+        {
+          "airline": "B7",
+          "arrives": "20:30",
+          "departs": "19:15",
+          "number": "B78830",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "167"
+        },
+        {
+          "airline": "AE",
+          "arrives": "20:40",
+          "departs": "19:30",
+          "number": "AE1278",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "23567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "21:00",
+          "departs": "20:00",
+          "number": "AE1276",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "147"
+        },
+        {
+          "airline": "BR",
+          "arrives": "21:15",
+          "departs": "20:15",
+          "number": "B78836",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "KYD",
+      "to": "TTT",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "DA",
+          "arrives": "09:40",
+          "departs": "09:10",
+          "number": "DA7502",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "10:55",
+          "departs": "10:25",
+          "number": "DA7504",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "11:40",
+          "departs": "11:10",
+          "number": "DA7506",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "13:55",
+          "departs": "13:25",
+          "number": "DA7508",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "15:00",
+          "departs": "14:30",
+          "number": "DA7510",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "17:00",
+          "departs": "16:30",
+          "number": "DA7512",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "LZN",
+      "to": "KHH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "15:35",
+          "departs": "13:55",
+          "number": "AE7926",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "15"
+        }
+      ]
+    },
+    {
+      "from": "LZN",
+      "to": "RMQ",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "13:50",
+          "departs": "12:45",
+          "number": "B78732",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "LZN",
+      "to": "TSA",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "08:50",
+          "departs": "08:00",
+          "number": "B78752",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "11:50",
+          "departs": "11:00",
+          "number": "B78756",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "13:10",
+          "departs": "12:20",
+          "number": "AE7902",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "14:45",
+          "departs": "13:55",
+          "number": "B78760",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "18:20",
+          "departs": "17:30",
+          "number": "B78776",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "MFK",
+      "to": "TSA",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "09:40",
+          "departs": "08:50",
+          "number": "B78782",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "12345"
+        },
+        {
+          "airline": "B7",
+          "arrives": "09:45",
+          "departs": "08:55",
+          "number": "B78782",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "67"
+        },
+        {
+          "airline": "B7",
+          "arrives": "17:35",
+          "departs": "16:45",
+          "number": "B78790",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "MZG",
+      "to": "CMJ",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG"
+      ],
+      "flights": [
+        {
+          "airline": "DA",
+          "arrives": "15:40",
+          "departs": "15:20",
+          "number": "DA7017",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "MZG",
+      "to": "CYI",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "15:45",
+          "departs": "15:10",
+          "number": "B78662",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "MZG",
+      "to": "KHH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "09:20",
+          "departs": "08:40",
+          "number": "B78690",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "123456"
+        },
+        {
+          "airline": "AE",
+          "arrives": "09:45",
+          "departs": "09:05",
+          "number": "AE332",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1245"
+        },
+        {
+          "airline": "B7",
+          "arrives": "10:30",
+          "departs": "09:50",
+          "number": "B78692",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "57"
+        },
+        {
+          "airline": "AE",
+          "arrives": "10:40",
+          "departs": "10:00",
+          "number": "AE334",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "11:50",
+          "departs": "11:10",
+          "number": "B78696",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "12:40",
+          "departs": "12:00",
+          "number": "AE336",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "13:40",
+          "departs": "13:00",
+          "number": "B78698",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "13567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "15:40",
+          "departs": "15:00",
+          "number": "AE340",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "16:40",
+          "departs": "16:00",
+          "number": "AE342",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "23467"
+        },
+        {
+          "airline": "B7",
+          "arrives": "17:00",
+          "departs": "16:20",
+          "number": "B78702",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "18:10",
+          "departs": "17:30",
+          "number": "AE344",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "18:20",
+          "departs": "17:40",
+          "number": "B78708",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "19:30",
+          "departs": "18:50",
+          "number": "AE346",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "19:50",
+          "departs": "19:10",
+          "number": "B78710",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "20:20",
+          "departs": "19:40",
+          "number": "B78716",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "MZG",
+      "to": "KNH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "10:35",
+          "departs": "09:50",
+          "number": "B78995",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "2"
+        }
+      ]
+    },
+    {
+      "from": "MZG",
+      "to": "RMQ",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG",
+        "AE792"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "09:40",
+          "departs": "09:00",
+          "number": "AE782",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "10:20",
+          "departs": "09:40",
+          "number": "B78636",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "14567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "12:35",
+          "departs": "11:55",
+          "number": "B78638",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "12:55",
+          "departs": "12:15",
+          "number": "AE786",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "15:30",
+          "departs": "14:50",
+          "number": "AE788",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "16:50",
+          "departs": "16:10",
+          "number": "B78640",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "18:15",
+          "departs": "17:35",
+          "number": "AE792",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "167"
+        },
+        {
+          "airline": "AE",
+          "arrives": "19:10",
+          "departs": "18:30",
+          "number": "AE792",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "45"
+        },
+        {
+          "airline": "B7",
+          "arrives": "20:00",
+          "departs": "19:20",
+          "number": "B78656",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "21:05",
+          "departs": "20:25",
+          "number": "AE798",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "MZG",
+      "to": "TNN",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "09:05",
+          "departs": "08:30",
+          "number": "B78676",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "14:20",
+          "departs": "13:45",
+          "number": "B78680",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "124567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "17:20",
+          "departs": "16:45",
+          "number": "B78682",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "MZG",
+      "to": "TSA",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG",
+        "B7"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "09:05",
+          "departs": "08:10",
+          "number": "AE362",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "09:40",
+          "departs": "08:45",
+          "number": "B78602",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "67"
+        },
+        {
+          "airline": "B7",
+          "arrives": "10:25",
+          "departs": "09:30",
+          "number": "B78608",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "134567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "10:40",
+          "departs": "09:45",
+          "number": "AE366",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "13:05",
+          "departs": "12:10",
+          "number": "B78610",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "67"
+        },
+        {
+          "airline": "B7",
+          "arrives": "13:35",
+          "departs": "12:40",
+          "number": "B78616",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "13:45",
+          "departs": "12:50",
+          "number": "AE368",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "16:15",
+          "departs": "15:20",
+          "number": "AE372",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "16:40",
+          "departs": "15:45",
+          "number": "B78612",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "17:45",
+          "departs": "16:50",
+          "number": "AE374",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "20:25",
+          "departs": "19:30",
+          "number": "B78618",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "21:15",
+          "departs": "20:20",
+          "number": "AE378",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "21:30",
+          "departs": "20:35",
+          "number": "B78628",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "24"
+        },
+        {
+          "airline": "BR",
+          "arrives": "21:45",
+          "departs": "20:55",
+          "number": "B79118",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "7"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "CJU",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "10:15",
+          "departs": "07:00",
+          "number": "IT632",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "36"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "CTS",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "arrives": "15:00",
+          "departs": "10:20",
+          "number": "JX318",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "HAN",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "VJ",
+          "arrives": "13:20",
+          "departs": "11:30",
+          "number": "VJ1935",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "2456"
+        },
+        {
+          "airline": "VJ",
+          "arrives": "19:50",
+          "departs": "18:00",
+          "number": "VJ949",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "HKG",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "UO",
+          "arrives": "12:00",
+          "departs": "10:10",
+          "number": "UO193",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "UO",
+          "arrives": "15:00",
+          "departs": "13:10",
+          "number": "UO173",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "UO",
+          "arrives": "20:40",
+          "departs": "18:50",
+          "number": "UO109",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "245"
+        },
+        {
+          "airline": "UO",
+          "arrives": "21:05",
+          "departs": "19:10",
+          "number": "UO109",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "136"
+        },
+        {
+          "airline": "UO",
+          "arrives": "21:15",
+          "departs": "19:20",
+          "number": "UO109",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "7"
+        },
+        {
+          "airline": "UO",
+          "arrives": "22:25",
+          "departs": "20:35",
+          "number": "UO183",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "HUN",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "19:00",
+          "departs": "18:00",
+          "number": "AE731",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "357"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "ICN",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "LJ",
+          "arrives": "14:40",
+          "departs": "11:00",
+          "number": "LJ186",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "TW",
+          "arrives": "21:10",
+          "departs": "17:30",
+          "number": "TW670",
+          "type": "B38M",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "KE",
+          "arrives": "21:35",
+          "departs": "17:50",
+          "number": "KE2032",
+          "type": "BCS3",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "LJ",
+          "arrives": "22:15",
+          "departs": "18:30",
+          "number": "LJ188",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "KMJ",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "arrives": "18:15",
+          "departs": "15:05",
+          "number": "JX316",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "KNH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "RMQ-KNH",
+        "KNH11",
+        "AE"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "08:05",
+          "departs": "07:00",
+          "number": "AE761",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "08:15",
+          "departs": "07:10",
+          "number": "B78951",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "08:55",
+          "departs": "07:50",
+          "number": "B78955",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "09:35",
+          "departs": "08:30",
+          "number": "AE771",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "11:20",
+          "departs": "10:15",
+          "number": "AE763",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1267"
+        },
+        {
+          "airline": "AE",
+          "arrives": "11:50",
+          "departs": "10:45",
+          "number": "AE763",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "345"
+        },
+        {
+          "airline": "B7",
+          "arrives": "12:30",
+          "departs": "11:25",
+          "number": "B78957",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "12:50",
+          "departs": "11:45",
+          "number": "AE765",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "14567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "14:15",
+          "departs": "13:10",
+          "number": "B78959",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "14:40",
+          "departs": "13:35",
+          "number": "AE767",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "15:30",
+          "departs": "14:25",
+          "number": "B78961",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "17:45",
+          "departs": "16:50",
+          "number": "AE769",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "18:30",
+          "departs": "17:25",
+          "number": "B78965",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "LZN",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "12:00",
+          "departs": "10:55",
+          "number": "B78731",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "MFM",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "arrives": "09:35",
+          "departs": "07:45",
+          "number": "JX329",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "15"
+        },
+        {
+          "airline": "NX",
+          "arrives": "10:10",
+          "departs": "08:25",
+          "number": "NX671",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "NX",
+          "arrives": "14:15",
+          "departs": "12:25",
+          "number": "NX673",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "23567"
+        },
+        {
+          "airline": "JX",
+          "arrives": "18:30",
+          "departs": "16:40",
+          "number": "JX331",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "3567"
+        },
+        {
+          "airline": "JX",
+          "arrives": "19:10",
+          "departs": "17:20",
+          "number": "JX331",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "124"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "MZG",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG",
+        "AE791"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "08:25",
+          "departs": "07:40",
+          "number": "AE781",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "09:05",
+          "departs": "08:20",
+          "number": "B78635",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "14567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "11:10",
+          "departs": "10:25",
+          "number": "B78637",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "11:30",
+          "departs": "10:45",
+          "number": "AE785",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "14:15",
+          "departs": "13:30",
+          "number": "AE787",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "15:35",
+          "departs": "14:50",
+          "number": "B78639",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "16:50",
+          "departs": "16:05",
+          "number": "AE791",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "167"
+        },
+        {
+          "airline": "AE",
+          "arrives": "17:45",
+          "departs": "17:00",
+          "number": "AE791",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "45"
+        },
+        {
+          "airline": "B7",
+          "arrives": "18:35",
+          "departs": "17:50",
+          "number": "B78655",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "19:45",
+          "departs": "19:00",
+          "number": "AE797",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "NGO",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "arrives": "10:40",
+          "departs": "07:05",
+          "number": "JX320",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "246"
+        },
+        {
+          "airline": "IT",
+          "arrives": "20:25",
+          "departs": "16:45",
+          "number": "IT778",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "135"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "NKG",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "arrives": "13:20",
+          "departs": "11:10",
+          "number": "MU2942",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "6"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "NRT",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "arrives": "13:25",
+          "departs": "09:15",
+          "number": "JX314",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "OKA",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "09:40",
+          "departs": "07:10",
+          "number": "IT792",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "15"
+        },
+        {
+          "airline": "CI",
+          "arrives": "12:15",
+          "departs": "09:45",
+          "number": "CI310",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "JX",
+          "arrives": "15:45",
+          "departs": "13:15",
+          "number": "JX302",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "123567"
+        },
+        {
+          "airline": "JX",
+          "arrives": "17:50",
+          "departs": "15:20",
+          "number": "JX302",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "4"
+        },
+        {
+          "airline": "JX",
+          "arrives": "19:30",
+          "departs": "17:00",
+          "number": "JX312",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "PUS",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "arrives": "11:15",
+          "departs": "08:00",
+          "number": "JX310",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "LJ",
+          "arrives": "19:35",
+          "departs": "16:15",
+          "number": "LJ586",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "12356"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "SGN",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "AE"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "10:20",
+          "departs": "07:55",
+          "number": "AE1857",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "VJ",
+          "arrives": "18:00",
+          "departs": "15:30",
+          "number": "VJ853",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1357"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "SHI",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "arrives": "09:40",
+          "departs": "07:25",
+          "number": "JX308",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "36"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "TAK",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "arrives": "12:20",
+          "departs": "08:50",
+          "number": "JX300",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "13457"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "TAO",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "SC",
+          "arrives": "13:50",
+          "departs": "11:20",
+          "number": "SC4634",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "4"
+        }
+      ]
+    },
+    {
+      "from": "RMQ",
+      "to": "TFU",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "GJ",
+          "arrives": "17:30",
+          "departs": "14:00",
+          "number": "GJ8302",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "26"
+        },
+        {
+          "airline": "MU",
+          "arrives": "22:30",
+          "departs": "19:10",
+          "number": "MU828",
+          "type": "A20N",
+          "arrivalDay": 0,
+          "days": "37"
+        }
+      ]
+    },
+    {
+      "from": "TNN",
+      "to": "HAN",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "VJ",
+          "arrives": "14:00",
+          "departs": "12:10",
+          "number": "VJ1943",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "2457"
+        }
+      ]
+    },
+    {
+      "from": "TNN",
+      "to": "KMJ",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "19:00",
+          "departs": "15:55",
+          "number": "IT794",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "25"
+        }
+      ]
+    },
+    {
+      "from": "TNN",
+      "to": "KNH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KNH7"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "10:30",
+          "departs": "09:40",
+          "number": "B78981",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "13:50",
+          "departs": "13:00",
+          "number": "B78985",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "124567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "16:50",
+          "departs": "16:00",
+          "number": "B78991",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "TNN",
+      "to": "MZG",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "MZG"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "07:50",
+          "departs": "07:20",
+          "number": "B78675",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "15:30",
+          "departs": "15:00",
+          "number": "B78681",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "124567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "18:35",
+          "departs": "18:05",
+          "number": "B78683",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "TNN",
+      "to": "OKA",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "IT",
+          "arrives": "17:50",
+          "departs": "15:20",
+          "number": "IT796",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "47"
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "TPE-PVG",
+        "PVG-week",
+        "PVG-check"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "10:50",
+          "departs": "08:45",
+          "number": "CI501",
+          "type": "A359",
+          "arrivalDay": 0,
+          "days": "123457"
+        },
+        {
+          "airline": "CI",
+          "arrives": "10:50",
+          "departs": "08:45",
+          "number": "CI501",
+          "type": "B77W",
+          "arrivalDay": 0,
+          "days": "6"
+        },
+        {
+          "airline": "BR",
+          "arrives": "12:05",
+          "departs": "09:50",
+          "number": "BR712",
+          "type": "B789",
+          "arrivalDay": 0,
+          "days": "12346"
+        },
+        {
+          "airline": "BR",
+          "arrives": "12:05",
+          "departs": "09:50",
+          "number": "BR712",
+          "type": "B77W",
+          "arrivalDay": 0,
+          "days": "57"
+        },
+        {
+          "airline": "CA",
+          "arrives": "12:50",
+          "departs": "10:50",
+          "number": "CA192",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "7"
+        },
+        {
+          "airline": "9C",
+          "arrives": "13:40",
+          "departs": "11:30",
+          "number": "9C8952",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "15"
+        },
+        {
+          "airline": "9C",
+          "arrives": "13:40",
+          "departs": "11:30",
+          "number": "9C8952",
+          "type": "A320",
+          "arrivalDay": 0,
+          "days": "247"
+        },
+        {
+          "airline": "BR",
+          "arrives": "14:35",
+          "departs": "12:35",
+          "number": "BR752",
+          "type": "B789",
+          "arrivalDay": 0,
+          "days": "5"
+        },
+        {
+          "airline": "HO",
+          "arrives": "14:50",
+          "departs": "12:50",
+          "number": "HO1310",
+          "type": "B789",
+          "arrivalDay": 0,
+          "days": "1"
+        },
+        {
+          "airline": "HO",
+          "arrives": "14:50",
+          "departs": "12:50",
+          "number": "HO1310",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "24"
+        },
+        {
+          "airline": "HO",
+          "arrives": "14:50",
+          "departs": "12:50",
+          "number": "HO1310",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "5"
+        },
+        {
+          "airline": "HO",
+          "arrives": "14:50",
+          "departs": "12:50",
+          "number": "HO1310",
+          "type": "A20N",
+          "arrivalDay": 0,
+          "days": "7"
+        },
+        {
+          "airline": "MU",
+          "arrives": "17:05",
+          "departs": "15:00",
+          "number": "MU5008",
+          "type": "A332",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CA",
+          "arrives": "17:10",
+          "departs": "15:05",
+          "number": "CA196",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "123456"
+        },
+        {
+          "airline": "BR",
+          "arrives": "18:25",
+          "departs": "16:30",
+          "number": "BR722",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "125"
+        },
+        {
+          "airline": "BR",
+          "arrives": "18:25",
+          "departs": "16:30",
+          "number": "BR722",
+          "type": "B78X",
+          "arrivalDay": 0,
+          "days": "3467"
+        },
+        {
+          "airline": "CI",
+          "arrives": "18:35",
+          "departs": "16:35",
+          "number": "CI503",
+          "type": "B77W",
+          "arrivalDay": 0,
+          "days": "123567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "18:35",
+          "departs": "16:35",
+          "number": "CI503",
+          "type": "A359",
+          "arrivalDay": 0,
+          "days": "4"
+        },
+        {
+          "airline": "CI",
+          "arrives": "19:35",
+          "departs": "17:35",
+          "number": "CI505",
+          "type": "A21N",
+          "arrivalDay": 0,
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "arrives": "19:50",
+          "departs": "17:50",
+          "number": "CA196",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "7"
+        },
+        {
+          "airline": "MU",
+          "arrives": "20:25",
+          "departs": "18:40",
+          "number": "MU5006",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "134567"
+        },
+        {
+          "airline": "CZ",
+          "arrives": "21:10",
+          "departs": "19:10",
+          "number": "CZ3096",
+          "type": "B77W",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "CKG",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "3U",
+          "arrives": "22:45",
+          "departs": "19:20",
+          "number": "3U8184",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "357"
+        },
+        {
+          "airline": "CA",
+          "arrives": "23:00",
+          "departs": "19:35",
+          "number": "CA470",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "4"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "CTU",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "TSA-CTU"
+      ],
+      "flights": [
+        {
+          "airline": "3U",
+          "arrives": "22:50",
+          "departs": "19:05",
+          "number": "3U8392",
+          "type": "A20N",
+          "arrivalDay": 0,
+          "days": "1357"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "FOC",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "AE"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "09:15",
+          "departs": "07:35",
+          "number": "AE211",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "235"
+        },
+        {
+          "airline": "MF",
+          "arrives": "22:25",
+          "departs": "20:45",
+          "number": "MF884",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "123467"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "GMP",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "arrives": "12:50",
+          "departs": "09:20",
+          "number": "BR156",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "56"
+        },
+        {
+          "airline": "CI",
+          "arrives": "12:45",
+          "departs": "09:20",
+          "number": "CI260",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "147"
+        },
+        {
+          "airline": "ZE",
+          "arrives": "17:30",
+          "departs": "13:50",
+          "number": "ZE888",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "24"
+        },
+        {
+          "airline": "TW",
+          "arrives": "17:30",
+          "departs": "14:05",
+          "number": "TW668",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "1357"
+        },
+        {
+          "airline": "ZE",
+          "arrives": "17:30",
+          "departs": "14:10",
+          "number": "ZE888",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "6"
+        },
+        {
+          "airline": "BR",
+          "arrives": "18:00",
+          "departs": "14:30",
+          "number": "BR156",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "2"
+        },
+        {
+          "airline": "BR",
+          "arrives": "19:15",
+          "departs": "15:45",
+          "number": "BR156",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "3"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "HND",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "arrives": "11:00",
+          "departs": "07:15",
+          "number": "BR192",
+          "type": "B78X",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "12:50",
+          "departs": "09:00",
+          "number": "CI220",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "JL",
+          "arrives": "13:00",
+          "departs": "09:10",
+          "number": "JL096",
+          "type": "B788",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "NH",
+          "arrives": "17:25",
+          "departs": "13:30",
+          "number": "NH852",
+          "type": "B788",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "JL",
+          "arrives": "19:25",
+          "departs": "15:35",
+          "number": "JL098",
+          "type": "B789",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "BR",
+          "arrives": "20:20",
+          "departs": "16:30",
+          "number": "BR190",
+          "type": "B78X",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "NH",
+          "arrives": "20:40",
+          "departs": "16:50",
+          "number": "NH854",
+          "type": "B788",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "22:15",
+          "departs": "18:25",
+          "number": "CI222",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "HUN",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "19:50",
+          "departs": "19:00",
+          "number": "B78977",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "57"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "KNH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KNH15",
+        "B7",
+        "AE"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "08:00",
+          "departs": "06:40",
+          "number": "AE1261",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1456"
+        },
+        {
+          "airline": "BR",
+          "arrives": "08:05",
+          "departs": "07:00",
+          "number": "B78801",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "09:30",
+          "departs": "08:10",
+          "number": "AE1263",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "09:55",
+          "departs": "08:50",
+          "number": "AE1275",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "6"
+        },
+        {
+          "airline": "B7",
+          "arrives": "10:20",
+          "departs": "09:00",
+          "number": "B78809",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "11:40",
+          "departs": "10:20",
+          "number": "AE1265",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "BR",
+          "arrives": "11:50",
+          "departs": "10:45",
+          "number": "B78811",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "12:30",
+          "departs": "11:10",
+          "number": "AE2065",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "13:10",
+          "departs": "11:50",
+          "number": "AE1269",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "14:05",
+          "departs": "13:00",
+          "number": "AE2069",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "25"
+        },
+        {
+          "airline": "B7",
+          "arrives": "15:05",
+          "departs": "13:45",
+          "number": "B78819",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "67"
+        },
+        {
+          "airline": "AE",
+          "arrives": "15:15",
+          "departs": "13:55",
+          "number": "AE1271",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "BR",
+          "arrives": "15:35",
+          "departs": "14:30",
+          "number": "B78821",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "16:00",
+          "departs": "14:40",
+          "number": "AE1273",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "BR",
+          "arrives": "16:35",
+          "departs": "15:30",
+          "number": "B79205",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "7"
+        },
+        {
+          "airline": "AE",
+          "arrives": "17:00",
+          "departs": "15:40",
+          "number": "AE2073",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "17:55",
+          "departs": "16:50",
+          "number": "AE1275",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "25"
+        },
+        {
+          "airline": "B7",
+          "arrives": "18:35",
+          "departs": "17:15",
+          "number": "B78829",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "167"
+        },
+        {
+          "airline": "AE",
+          "arrives": "18:50",
+          "departs": "17:30",
+          "number": "AE1277",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "23567"
+        },
+        {
+          "airline": "CI",
+          "arrives": "19:10",
+          "departs": "18:05",
+          "number": "AE1275",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "147"
+        },
+        {
+          "airline": "BR",
+          "arrives": "19:25",
+          "departs": "18:20",
+          "number": "B78835",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "LZN",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "07:25",
+          "departs": "06:30",
+          "number": "B78751",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "10:25",
+          "departs": "09:30",
+          "number": "B78755",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "11:25",
+          "departs": "10:30",
+          "number": "AE7901",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "13:20",
+          "departs": "12:25",
+          "number": "B78759",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "17:00",
+          "departs": "16:05",
+          "number": "B78775",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "MFK",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "B7",
+          "arrives": "08:20",
+          "departs": "07:25",
+          "number": "B78781",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "16:15",
+          "departs": "15:20",
+          "number": "B78789",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "MZG",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "TSA-MZG",
+        "MZG",
+        "B7"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "07:35",
+          "departs": "06:35",
+          "number": "AE361",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "08:10",
+          "departs": "07:10",
+          "number": "B78601",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "67"
+        },
+        {
+          "airline": "B7",
+          "arrives": "08:55",
+          "departs": "07:55",
+          "number": "B78607",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "09:15",
+          "departs": "08:15",
+          "number": "AE365",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "11:25",
+          "departs": "10:25",
+          "number": "B78609",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "67"
+        },
+        {
+          "airline": "AE",
+          "arrives": "11:55",
+          "departs": "10:55",
+          "number": "AE367",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "12:00",
+          "departs": "11:00",
+          "number": "B78615",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "134567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "14:45",
+          "departs": "13:45",
+          "number": "AE371",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "15:10",
+          "departs": "14:10",
+          "number": "B78617",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "16:10",
+          "departs": "15:10",
+          "number": "AE373",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "18:30",
+          "departs": "17:30",
+          "number": "B78619",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "19:40",
+          "departs": "18:40",
+          "number": "AE377",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "20:00",
+          "departs": "19:00",
+          "number": "B78627",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "24"
+        },
+        {
+          "airline": "BR",
+          "arrives": "20:05",
+          "departs": "19:15",
+          "number": "B79117",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "7"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "TSA-PVG",
+        "B7"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "arrives": "10:00",
+          "departs": "08:00",
+          "number": "B7502",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "247"
+        },
+        {
+          "airline": "FM",
+          "arrives": "13:55",
+          "departs": "12:20",
+          "number": "FM802",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "1357"
+        },
+        {
+          "airline": "FM",
+          "arrives": "14:15",
+          "departs": "12:20",
+          "number": "FM802",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "246"
+        },
+        {
+          "airline": "FM",
+          "arrives": "16:00",
+          "departs": "13:55",
+          "number": "FM820",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "16"
+        },
+        {
+          "airline": "FM",
+          "arrives": "15:45",
+          "departs": "13:55",
+          "number": "FM820",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "3"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "SHA",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "TSA-SHA"
+      ],
+      "flights": [
+        {
+          "airline": "FM",
+          "arrives": "13:20",
+          "departs": "11:30",
+          "number": "FM852",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "257"
+        },
+        {
+          "airline": "CI",
+          "arrives": "14:15",
+          "departs": "12:30",
+          "number": "CI201",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "123467"
+        },
+        {
+          "airline": "BR",
+          "arrives": "16:30",
+          "departs": "14:40",
+          "number": "BR772",
+          "type": "B78X",
+          "arrivalDay": 0,
+          "days": "134567"
+        },
+        {
+          "airline": "CA",
+          "arrives": "16:55",
+          "departs": "15:10",
+          "number": "CA198",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "2456"
+        },
+        {
+          "airline": "MU",
+          "arrives": "18:50",
+          "departs": "17:15",
+          "number": "MU5098",
+          "type": "A333",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "TTT",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "08:40",
+          "departs": "07:35",
+          "number": "AE391",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "11:20",
+          "departs": "10:15",
+          "number": "B78721",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "14:40",
+          "departs": "13:35",
+          "number": "B78725",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "18:00",
+          "departs": "16:55",
+          "number": "B78727",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "18:50",
+          "departs": "17:45",
+          "number": "AE395",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "19:50",
+          "departs": "18:45",
+          "number": "B78729",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "5"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "WUH",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "AE"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "arrives": "16:20",
+          "departs": "13:25",
+          "number": "AE217",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "36"
+        }
+      ]
+    },
+    {
+      "from": "TSA",
+      "to": "XMN",
+      "complete": true,
+      "sources": [
+        "9973",
+        "license",
+        "B7"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "arrives": "11:55",
+          "departs": "10:15",
+          "number": "B7511",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "13"
+        },
+        {
+          "airline": "BR",
+          "arrives": "18:40",
+          "departs": "17:00",
+          "number": "B7511",
+          "type": "A321",
+          "arrivalDay": 0,
+          "days": "5"
+        },
+        {
+          "airline": "MF",
+          "arrives": "21:25",
+          "departs": "19:45",
+          "number": "MF882",
+          "type": "B738",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "TTT",
+      "to": "GNI",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "DA",
+          "arrives": "08:10",
+          "departs": "07:50",
+          "number": "DA7301",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "12:15",
+          "departs": "11:55",
+          "number": "DA7303",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "14:45",
+          "departs": "14:25",
+          "number": "DA7309",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "15"
+        },
+        {
+          "airline": "DA",
+          "arrives": "16:20",
+          "departs": "16:00",
+          "number": "DA7311",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "TTT",
+      "to": "KYD",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "DA",
+          "arrives": "08:40",
+          "departs": "08:10",
+          "number": "DA7501",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "09:55",
+          "departs": "09:25",
+          "number": "DA7503",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "10:40",
+          "departs": "10:10",
+          "number": "DA7505",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "12:55",
+          "departs": "12:25",
+          "number": "DA7507",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "14:00",
+          "departs": "13:30",
+          "number": "DA7509",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "DA",
+          "arrives": "16:00",
+          "departs": "15:30",
+          "number": "DA7511",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "TTT",
+      "to": "TSA",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "AE",
+          "arrives": "10:15",
+          "departs": "09:15",
+          "number": "AE392",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "13:00",
+          "departs": "12:00",
+          "number": "B78722",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "16:20",
+          "departs": "15:20",
+          "number": "B78726",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "19:45",
+          "departs": "18:45",
+          "number": "B78728",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "AE",
+          "arrives": "20:40",
+          "departs": "19:40",
+          "number": "AE396",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "1234567"
+        },
+        {
+          "airline": "B7",
+          "arrives": "21:25",
+          "departs": "20:25",
+          "number": "B78730",
+          "type": "AT76",
+          "arrivalDay": 0,
+          "days": "5"
+        }
+      ]
+    },
+    {
+      "from": "WOT",
+      "to": "KHH",
+      "complete": false,
+      "sources": [
+        "6066",
+        "license",
+        "KHH"
+      ],
+      "flights": [
+        {
+          "airline": "DA",
+          "arrives": "10:00",
+          "departs": "09:15",
+          "number": "DA7020",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "1"
+        },
+        {
+          "airline": "DA",
+          "arrives": "12:20",
+          "departs": "11:35",
+          "number": "DA7006",
+          "type": "DHC6",
+          "arrivalDay": 0,
+          "days": "5"
+        }
+      ]
+    }
+  ]
+}

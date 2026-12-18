@@ -1,0 +1,1821 @@
+{
+  "AAP": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WALS · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/45"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "ABU": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATA · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/114"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "AMQ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAPP · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/18"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "APD": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAWN · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/329"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "ARD": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATM · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/115"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BDJ": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAOO · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/19"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BDO": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WICC · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/242"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BEJ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAQT · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/259"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BIK": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WABB · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/227"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BJW": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATB · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/118"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BKS": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIGG · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/20"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BMU": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WADB · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/40"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BPN": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WALL · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/17"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BTH": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIDD · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/21"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BTJ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WITT · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/22"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BTW": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAOC · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/282"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BUU": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIJB · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/300"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BUW": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAWB · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/80"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "BWX": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WADY · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/105"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "CGK": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIII · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/222"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "DEX": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAVD · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/271"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "DHX": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WARD · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/411"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "DJB": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIJJ · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/35"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "DJJ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAJJ · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/26"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "DOB": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAPD · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/85"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "DPS": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WADD · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/11"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "DTB": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIMN · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/66"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "ENE": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATE · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/57"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "EWE": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAKG · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/153"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "FKQ": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WASF · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/501"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "FLZ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIMS · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/92"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "GHS": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WALE · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/214"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "GNS": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIMB · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/379"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "GTO": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAMG · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/28"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "HLP": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIHH · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/122"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "HMS": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAGB · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/207"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "JBB": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WARE · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/305"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "JOG": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAHH · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/223"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "KBU": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAOK · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/212"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "KDI": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAWW · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/44"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "KJT": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WICA · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/460"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "KNG": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WASK · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/176"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "KNO": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIMM · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/278"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "KOE": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATT · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/229"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "KSR": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAWH · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/217"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "KTG": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIOK · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/56"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "KXB": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAWP · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/285"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "LAH": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAEL · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/194"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "LBJ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATO · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/112"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "LKA": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATL · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/116"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "LLJ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIPB · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/100"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "LLO": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAFD · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/328"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "LMU": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIDL · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/298"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "LOP": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WADL · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/237"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "LSW": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIMA · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/91"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "LUV": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAPF · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/81"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "LUW": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAFW · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/51"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "LWE": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATW · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/260"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "MDC": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAMM · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/14"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "MJU": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAFJ · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/46"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "MKQ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAKK · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/126"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "MKW": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAUU · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/177"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "MLG": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WARA · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/377"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "MOF": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATC · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/199"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "MOH": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAFO · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/325"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "MXB": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAFM · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/78"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "NAM": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAPN · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/266"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "NBX": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WABI · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/502"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "NTX": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIDO · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/297"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "OKL": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAJO · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/141"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "OTI": {
+    "grade": "4D",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAEW · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/261"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "PDG": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIEE · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/239"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "PGK": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIKK · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/23"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "PKN": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAGI · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/50"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "PKU": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIBB · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/42"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "PKY": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAGG · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/32"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "PLM": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIPP · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/241"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "PLW": {
+    "grade": "4D",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAFF · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/27"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "PNK": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIOO · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/123"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "PSU": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIOP · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/52"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "RTG": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATG · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/113"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "RTI": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATR · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/109"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "SKJ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIOD · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/311"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "SMQ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAGS · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/233"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "SOC": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAHQ · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/224"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "SOQ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WASS · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/185"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "SQG": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIOS · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/49"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "SQN": {
+    "grade": "2B",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAES · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/195"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "SRG": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAHS · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/228"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "SUB": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WARR · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/225"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "SWQ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WADS · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/107"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "SXK": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAPS · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/267"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "TIM": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAYY · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/284"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "TJQ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIKT · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/25"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "TKG": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WILL · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/258"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "TLI": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAFL · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/76"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "TMC": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATK · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/39"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "TNJ": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WIDN · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/240"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "TRK": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAQQ · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/47"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "TTE": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAEE · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/197"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "TXE": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WITK · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/473"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "UPG": {
+    "grade": "4E",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAAA · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/226"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "WGP": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WATU · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/110"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "WMX": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAVV · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/270"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "WNI": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAWD · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/330"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "YIA": {
+    "grade": "4C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WAHI · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/475"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  },
+  "ZRI": {
+    "grade": "3C",
+    "system": "DGCA Indonesia",
+    "note": "Classification as published by the Indonesian DGCA. Aircraft and rescue categories are separate fields.",
+    "noteZh": "按印度尼西亚民航总局机场档案的 Klasifikasi 栏登记，未使用关键机型或消防救援类别推算。",
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Direktorat Jenderal Perhubungan Udara - Kementerian Perhubungan RI · WABO · Klasifikasi",
+        "url": "https://hubud.kemenhub.go.id/bandara/390"
+      },
+      {
+        "title": "DGCA Indonesia · Syarat & Ketentuan",
+        "url": "https://hubud.kemenhub.go.id/syarat-ketentuan"
+      }
+    ]
+  }
+}

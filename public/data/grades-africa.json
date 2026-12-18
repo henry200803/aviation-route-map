@@ -1,0 +1,2134 @@
+{
+  "ABJ": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=12"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "21",
+        "category": "PA1"
+      },
+      {
+        "end": "03",
+        "category": "NPA"
+      }
+    ]
+  },
+  "ABV": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=16"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ACC": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=14"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "21",
+        "category": "PA1"
+      },
+      {
+        "end": "03",
+        "category": "NPA"
+      }
+    ]
+  },
+  "ADD": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "07R",
+        "category": "NPA"
+      },
+      {
+        "end": "25L",
+        "category": "PA1"
+      }
+    ]
+  },
+  "AJN": {
+    "plannedGrade": "3B",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=12"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "10",
+        "category": "NPA"
+      },
+      {
+        "end": "28",
+        "category": "NPA"
+      }
+    ]
+  },
+  "ASM": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "25",
+        "category": "NPA"
+      },
+      {
+        "end": "07",
+        "category": "PA1"
+      }
+    ]
+  },
+  "BBK": {
+    "plannedGrade": "3C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=11"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "26",
+        "category": "NINST"
+      },
+      {
+        "end": "08",
+        "category": "NPA"
+      }
+    ]
+  },
+  "BBO": {
+    "plannedGrade": "3B",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BEW": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=16"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BFN": {
+    "plannedGrade": "3D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BGF": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=12"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "17",
+        "category": "NPA"
+      },
+      {
+        "end": "35",
+        "category": "PA1"
+      }
+    ]
+  },
+  "BJL": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=14"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "14",
+        "category": "NPA"
+      },
+      {
+        "end": "32",
+        "category": "PA1"
+      }
+    ]
+  },
+  "BJM": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=11"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "18",
+        "category": "PA1"
+      },
+      {
+        "end": "36",
+        "category": "NPA"
+      }
+    ]
+  },
+  "BJR": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "22",
+        "category": "NPA"
+      },
+      {
+        "end": "04",
+        "category": "NPA"
+      }
+    ]
+  },
+  "BKO": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "24",
+        "category": "NPA"
+      },
+      {
+        "end": "06",
+        "category": "PA1"
+      }
+    ]
+  },
+  "BLZ": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "10",
+        "category": "PA1"
+      },
+      {
+        "end": "28",
+        "category": "NPA"
+      }
+    ]
+  },
+  "BOY": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=11"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "24",
+        "category": "NPA"
+      },
+      {
+        "end": "06",
+        "category": "PA1"
+      }
+    ]
+  },
+  "BZV": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=12"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "23",
+        "category": "NPA"
+      },
+      {
+        "end": "05",
+        "category": "PA1"
+      }
+    ]
+  },
+  "CBQ": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CKY": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=14"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "COO": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=11"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "24",
+        "category": "PA1"
+      },
+      {
+        "end": "06",
+        "category": "NPA"
+      }
+    ]
+  },
+  "CPT": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CSK": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "14",
+        "category": "NPA"
+      },
+      {
+        "end": "32",
+        "category": "NINST"
+      }
+    ]
+  },
+  "DAR": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=19"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "23",
+        "category": "NPA"
+      },
+      {
+        "end": "05",
+        "category": "PA1"
+      }
+    ]
+  },
+  "DIE": {
+    "plannedGrade": "3C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=14"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "13",
+        "category": "NPA"
+      },
+      {
+        "end": "31",
+        "category": "NINST"
+      }
+    ]
+  },
+  "DIR": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "15",
+        "category": "NPA"
+      },
+      {
+        "end": "33",
+        "category": "NINST"
+      }
+    ]
+  },
+  "DKA": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DLA": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=11"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "12",
+        "category": "NPA"
+      },
+      {
+        "end": "30",
+        "category": "PA2"
+      }
+    ]
+  },
+  "DSS": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "19",
+        "category": "NPA"
+      },
+      {
+        "end": "01",
+        "category": "PA1"
+      }
+    ]
+  },
+  "DUR": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DZA": {
+    "plannedGrade": "3C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=12"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "16",
+        "category": "NINST"
+      },
+      {
+        "end": "34",
+        "category": "NPA"
+      }
+    ]
+  },
+  "EBB": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=19"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "17",
+        "category": "PA1"
+      },
+      {
+        "end": "35",
+        "category": "NPA"
+      }
+    ]
+  },
+  "EDL": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=14"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "26",
+        "category": "NPA"
+      },
+      {
+        "end": "08",
+        "category": "PA2"
+      }
+    ]
+  },
+  "EMN": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "10",
+        "category": "NINST"
+      },
+      {
+        "end": "28",
+        "category": "NPA"
+      }
+    ]
+  },
+  "ENU": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "26",
+        "category": "PA2"
+      },
+      {
+        "end": "08",
+        "category": "NPA"
+      }
+    ]
+  },
+  "FBM": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "25",
+        "category": "NPA"
+      },
+      {
+        "end": "07",
+        "category": "PA1"
+      }
+    ]
+  },
+  "FIH": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "17",
+        "category": "NPA"
+      },
+      {
+        "end": "35",
+        "category": "NPA"
+      }
+    ]
+  },
+  "FKI": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "24",
+        "category": "PA1"
+      },
+      {
+        "end": "06",
+        "category": "NPA"
+      }
+    ]
+  },
+  "FNA": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "12",
+        "category": "NPA"
+      },
+      {
+        "end": "30",
+        "category": "PA1"
+      }
+    ]
+  },
+  "FTU": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "25",
+        "category": "NPA"
+      },
+      {
+        "end": "07",
+        "category": "NPA"
+      }
+    ]
+  },
+  "GAQ": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "25",
+        "category": "NINST"
+      },
+      {
+        "end": "07",
+        "category": "NPA"
+      }
+    ]
+  },
+  "GBE": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=11"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "26",
+        "category": "NPA"
+      },
+      {
+        "end": "08",
+        "category": "PA1"
+      }
+    ]
+  },
+  "GMO": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "GOM": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "18",
+        "category": "NINST"
+      },
+      {
+        "end": "36",
+        "category": "NPA"
+      }
+    ]
+  },
+  "GOU": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=11"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "27",
+        "category": "NPA"
+      },
+      {
+        "end": "09",
+        "category": "PA1"
+      }
+    ]
+  },
+  "HAH": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=12"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "20",
+        "category": "NPA"
+      },
+      {
+        "end": "02",
+        "category": "PA1"
+      }
+    ]
+  },
+  "HGA": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HLA": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ILR": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "JIB": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "27",
+        "category": "PA1"
+      },
+      {
+        "end": "09",
+        "category": "NPA"
+      }
+    ]
+  },
+  "JNB": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "JRO": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=19"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "27",
+        "category": "NPA"
+      },
+      {
+        "end": "09",
+        "category": "PA1"
+      }
+    ]
+  },
+  "KAD": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "KAN": {
+    "plannedGrade": "4F",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification. 06/24: 4F; 05/23: 4E.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。 06/24: 4F; 05/23: 4E.",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "23",
+        "category": "NPA"
+      },
+      {
+        "end": "24",
+        "category": "PA1"
+      },
+      {
+        "end": "06",
+        "category": "PA2"
+      },
+      {
+        "end": "05",
+        "category": "PA1"
+      }
+    ]
+  },
+  "KGL": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "10",
+        "category": "NPA"
+      },
+      {
+        "end": "28",
+        "category": "PA1"
+      }
+    ]
+  },
+  "KYS": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "27",
+        "category": "NINST"
+      },
+      {
+        "end": "09",
+        "category": "NPA"
+      }
+    ]
+  },
+  "LBV": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "16",
+        "category": "PA1"
+      },
+      {
+        "end": "34",
+        "category": "NPA"
+      }
+    ]
+  },
+  "LFW": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=19"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "22",
+        "category": "PA1"
+      },
+      {
+        "end": "04",
+        "category": "NPA"
+      }
+    ]
+  },
+  "LOS": {
+    "plannedGrade": "4F",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification. 36L/18R: 4F; 36R/18L: 4E.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。 36L/18R: 4F; 36R/18L: 4E.",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "36L",
+        "category": "NINST"
+      },
+      {
+        "end": "18R",
+        "category": "PA2"
+      },
+      {
+        "end": "36R",
+        "category": "NINST"
+      },
+      {
+        "end": "18L",
+        "category": "NPA"
+      }
+    ]
+  },
+  "MBD": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MFU": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=19"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "26",
+        "category": "NPA"
+      },
+      {
+        "end": "08",
+        "category": "NPA"
+      }
+    ]
+  },
+  "MGQ": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MIU": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MJM": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "17",
+        "category": "NPA"
+      },
+      {
+        "end": "35",
+        "category": "NINST"
+      }
+    ]
+  },
+  "MJN": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "14",
+        "category": "NPA"
+      },
+      {
+        "end": "32",
+        "category": "NINST"
+      }
+    ]
+  },
+  "MQP": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MRU": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=16"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MSU": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=14"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MUB": {
+    "plannedGrade": "3C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=11"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "26",
+        "category": "NINST"
+      },
+      {
+        "end": "08",
+        "category": "NINST"
+      }
+    ]
+  },
+  "MVB": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "15",
+        "category": "PA1"
+      },
+      {
+        "end": "33",
+        "category": "NPA"
+      }
+    ]
+  },
+  "MVR": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=11"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "13",
+        "category": "NPA"
+      },
+      {
+        "end": "31",
+        "category": "NINST"
+      }
+    ]
+  },
+  "MZI": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "23",
+        "category": "NINST"
+      },
+      {
+        "end": "05",
+        "category": "NPA"
+      }
+    ]
+  },
+  "NBO": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=14"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "24",
+        "category": "NPA"
+      },
+      {
+        "end": "06",
+        "category": "PA2"
+      }
+    ]
+  },
+  "NDB": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=16"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NDJ": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=12"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "23",
+        "category": "NPA"
+      },
+      {
+        "end": "05",
+        "category": "PA1"
+      }
+    ]
+  },
+  "NGE": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=11"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "21",
+        "category": "NINST"
+      },
+      {
+        "end": "03",
+        "category": "NPA"
+      }
+    ]
+  },
+  "NIM": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=16"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NKC": {
+    "plannedGrade": "4F",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=16"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NOS": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "23",
+        "category": "PA1"
+      },
+      {
+        "end": "05",
+        "category": "NPA"
+      }
+    ]
+  },
+  "NOV": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=10"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "OUA": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=11"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "22",
+        "category": "NPA"
+      },
+      {
+        "end": "04",
+        "category": "PA1"
+      }
+    ]
+  },
+  "OUZ": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=16"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "OXB": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=14"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "21",
+        "category": "PA1"
+      },
+      {
+        "end": "03",
+        "category": "NPA"
+      }
+    ]
+  },
+  "PHC": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "21",
+        "category": "PA1"
+      },
+      {
+        "end": "03",
+        "category": "NPA"
+      }
+    ]
+  },
+  "PLZ": {
+    "plannedGrade": "3D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "PNR": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=12"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "17",
+        "category": "NPA"
+      },
+      {
+        "end": "35",
+        "category": "NPA"
+      }
+    ]
+  },
+  "POG": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "21",
+        "category": "PA1"
+      },
+      {
+        "end": "03",
+        "category": "NPA"
+      }
+    ]
+  },
+  "PTG": {
+    "plannedGrade": "3D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=18"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ROB": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=14"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "22",
+        "category": "NPA"
+      },
+      {
+        "end": "04",
+        "category": "PA1"
+      }
+    ]
+  },
+  "RUN": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "12",
+        "category": "NINST"
+      },
+      {
+        "end": "14",
+        "category": "PA1"
+      },
+      {
+        "end": "30",
+        "category": "NPA"
+      },
+      {
+        "end": "32",
+        "category": "NINST"
+      }
+    ]
+  },
+  "SEZ": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "13",
+        "category": "NPA"
+      },
+      {
+        "end": "31",
+        "category": "PA1"
+      }
+    ]
+  },
+  "SHO": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=19"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "SID": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=12"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "SMS": {
+    "plannedGrade": "3C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "19",
+        "category": "NPA"
+      },
+      {
+        "end": "01",
+        "category": "NPA"
+      }
+    ]
+  },
+  "SSG": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=13"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "23",
+        "category": "NPA"
+      },
+      {
+        "end": "05",
+        "category": "PA1"
+      }
+    ]
+  },
+  "TMM": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "19",
+        "category": "PA1"
+      },
+      {
+        "end": "01",
+        "category": "NPA"
+      }
+    ]
+  },
+  "TMS": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "11",
+        "category": "PA1"
+      },
+      {
+        "end": "29",
+        "category": "NPA"
+      }
+    ]
+  },
+  "TNR": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=14"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "11",
+        "category": "PA1"
+      },
+      {
+        "end": "29",
+        "category": "NPA"
+      }
+    ]
+  },
+  "TOM": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=15"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "25",
+        "category": "NPA"
+      },
+      {
+        "end": "07",
+        "category": "NPA"
+      }
+    ]
+  },
+  "UTN": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=19"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "17",
+        "category": "NPA"
+      },
+      {
+        "end": "35",
+        "category": "NPA"
+      }
+    ]
+  },
+  "VFA": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=20"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "12",
+        "category": "PA1"
+      },
+      {
+        "end": "30",
+        "category": "NINST"
+      }
+    ]
+  },
+  "WDH": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=16"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "WVB": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=16"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "YOL": {
+    "plannedGrade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=17"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "17",
+        "category": "PA1"
+      },
+      {
+        "end": "35",
+        "category": "NPA"
+      }
+    ]
+  },
+  "ZND": {
+    "plannedGrade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=16"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ZNZ": {
+    "plannedGrade": "4D",
+    "system": "ICAO aerodrome reference code",
+    "note": "AFI regional planning requirement; not confirmation of current certification.",
+    "noteZh": "AFI 区域规划要求，不代表现行认证等级。",
+    "sources": [
+      {
+        "title": "ICAO AFI eANP Volume II, October 2026, Table AOP II-1",
+        "url": "https://www.icao.int/ru/filebrowser/download/166346?fid=166346#page=19"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "18",
+        "category": "NINST"
+      },
+      {
+        "end": "36",
+        "category": "NPA"
+      }
+    ]
+  }
+}

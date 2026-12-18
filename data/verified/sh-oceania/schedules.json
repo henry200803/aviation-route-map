@@ -1,0 +1,2445 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "cea-south": {
+      "title": "中国东航 · 上海经奥克兰至布宜诺斯艾利斯加密",
+      "url": "https://www.ceairgroup.com/ceairgroup/xwzx_158/dhxw_159/202608/t20260831_30357.html"
+    },
+    "akl-south": {
+      "title": "Auckland Airport · Southern Link",
+      "url": "https://corporate.aucklandairport.co.nz/news/latest-media/2026/Major-southern-link-expansion"
+    },
+    "avia-south": {
+      "title": "AviationCN · MU745 / MU746 · 2026-12-06",
+      "url": "https://en.aviationcn.com/2026/12/06/china-eastern-shanghai-buenos-aires-frequency-en/"
+    },
+    "au-nw26": {
+      "title": "Australian Government · Northern Winter 2026–27 timetable",
+      "url": "https://www.infrastructure.gov.au/sites/default/files/documents/nw26-27-tt-summary.pdf"
+    },
+    "cea-adl": {
+      "title": "中国东航 · 上海至阿德莱德季节性班期",
+      "url": "https://www.ceairgroup.com/ceairgroup/xwzx_158/dhxw_159/202606/t20260623_30056.html"
+    },
+    "adl-adl": {
+      "title": "Adelaide Airport · Shanghai summer peak schedule",
+      "url": "https://adelaideairport.com.au/news/china-eastern-arrival-links-adelaide-and-shanghai-for-the-first-time"
+    },
+    "av781": {
+      "title": "Aviability · MU781 · 2026-12-17",
+      "url": "https://aviability.com/en/flight/mu781-china-eastern/pvg-adl"
+    },
+    "av782": {
+      "title": "Aviability · MU782 · 2026-12-18",
+      "url": "https://aviability.com/en/flight/mu782-china-eastern/adl-pvg"
+    },
+    "fi781": {
+      "title": "Flight.info · MU781",
+      "url": "https://www.flight.info/MU781"
+    },
+    "fi782": {
+      "title": "Flight.info · MU782",
+      "url": "https://www.flight.info/MU782"
+    },
+    "fr773": {
+      "title": "Flightradar24 · MU773 · 2026-12-14",
+      "url": "https://www.flightradar24.com/data/playback/42f93f4a"
+    },
+    "fr774": {
+      "title": "Flightradar24 · MU774 · 2026-12-14",
+      "url": "https://www.flightradar24.com/data/playback/42f7902d"
+    },
+    "fs745a": {
+      "title": "FlightStats · MU745 · 2026-12-16",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/745?date=16&flightId=1425338041&month=12&year=2026"
+    },
+    "fs745b": {
+      "title": "FlightStats · MU745 · 2026-12-17",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/745?date=17&flightId=1425499649&month=12&year=2026"
+    },
+    "fs746a": {
+      "title": "FlightStats · MU746 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/746?date=18&flightId=1425670068&month=12&year=2026"
+    },
+    "fs746b": {
+      "title": "FlightStats · MU746 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/746?date=18&flightId=1425499663&month=12&year=2026"
+    },
+    "fs779": {
+      "title": "FlightStats · MU779 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/779?date=18&flightId=1425670079&month=12&year=2026"
+    },
+    "fs715": {
+      "title": "FlightStats · MU715 · 2026-12-17",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/715?date=17&flightId=1425499635&month=12&year=2026"
+    },
+    "fs735": {
+      "title": "FlightStats · MU735 · 2026-12-16",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/735?date=16&flightId=1425338021&month=12&year=2026"
+    },
+    "fs561": {
+      "title": "FlightStats · MU561 · 2026-12-15",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/561?date=15&flightId=1425172618&month=12&year=2026"
+    },
+    "fs562": {
+      "title": "FlightStats · MU562 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/562?date=18&flightId=1425669388&month=12&year=2026"
+    },
+    "fs739": {
+      "title": "FlightStats · MU739 · 2026-12-14",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/739?date=14&flightId=1424995701&month=12&year=2026"
+    },
+    "fs740": {
+      "title": "FlightStats · MU740 · 2026-12-14",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/740?date=14&flightId=1424995707&month=12&year=2026"
+    },
+    "ft-pvg-eze": {
+      "title": "FlyTeam · PVG → EZE · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_eze/flight_schedule"
+    },
+    "ft-eze-pvg": {
+      "title": "FlyTeam · EZE → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/eze_pvg/flight_schedule"
+    },
+    "ft-akl-eze": {
+      "title": "FlyTeam · AKL → EZE · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/akl_eze/flight_schedule"
+    },
+    "ft-eze-akl": {
+      "title": "FlyTeam · EZE → AKL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/eze_akl/flight_schedule"
+    },
+    "ft-pvg-akl": {
+      "title": "FlyTeam · PVG → AKL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_akl/flight_schedule"
+    },
+    "ln-pvg-akl": {
+      "title": "2LNR · PVG → AKL",
+      "url": "https://2lnr.com/routes/pvg-akl"
+    },
+    "ft-akl-pvg": {
+      "title": "FlyTeam · AKL → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/akl_pvg/flight_schedule"
+    },
+    "ln-akl-pvg": {
+      "title": "2LNR · AKL → PVG",
+      "url": "https://2lnr.com/routes/akl-pvg"
+    },
+    "ft-pvg-syd": {
+      "title": "FlyTeam · PVG → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_syd/flight_schedule"
+    },
+    "ft-syd-pvg": {
+      "title": "FlyTeam · SYD → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_pvg/flight_schedule"
+    },
+    "ft-pvg-mel": {
+      "title": "FlyTeam · PVG → MEL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_mel/flight_schedule"
+    },
+    "ft-mel-pvg": {
+      "title": "FlyTeam · MEL → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/mel_pvg/flight_schedule"
+    },
+    "ln-mel-pvg": {
+      "title": "2LNR · MEL → PVG",
+      "url": "https://2lnr.com/routes/mel-pvg"
+    },
+    "ft-pvg-bne": {
+      "title": "FlyTeam · PVG → BNE · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_bne/flight_schedule"
+    },
+    "ft-bne-pvg": {
+      "title": "FlyTeam · BNE → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/bne_pvg/flight_schedule"
+    },
+    "ln-bne-pvg": {
+      "title": "2LNR · BNE → PVG",
+      "url": "https://2lnr.com/routes/bne-pvg"
+    },
+    "fs2022": {
+      "title": "FlightStats · MU2022 · 2026-12-17",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/2022?date=17&flightId=1425497871&month=12&year=2026"
+    },
+    "fs851": {
+      "title": "FlightStats · MU851 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/851?date=18&flightId=1425670099&month=12&year=2026"
+    },
+    "ft-xiy-mel": {
+      "title": "FlyTeam · XIY → MEL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/xiy_mel/flight_schedule"
+    },
+    "ft-mel-xiy": {
+      "title": "FlyTeam · MEL → XIY · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/mel_xiy/flight_schedule"
+    },
+    "ft-xiy-syd": {
+      "title": "FlyTeam · XIY → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/xiy_syd/flight_schedule"
+    },
+    "ft-syd-xiy": {
+      "title": "FlyTeam · SYD → XIY · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_xiy/flight_schedule"
+    },
+    "ft-pkx-syd": {
+      "title": "FlyTeam · PKX → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pkx_syd/flight_schedule"
+    },
+    "ft-syd-pkx": {
+      "title": "FlyTeam · SYD → PKX · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_pkx/flight_schedule"
+    },
+    "ft-nkg-mel": {
+      "title": "FlyTeam · NKG → MEL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/nkg_mel/flight_schedule"
+    },
+    "ft-mel-nkg": {
+      "title": "FlyTeam · MEL → NKG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/mel_nkg/flight_schedule"
+    },
+    "ft-nkg-syd": {
+      "title": "FlyTeam · NKG → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/nkg_syd/flight_schedule"
+    },
+    "ft-syd-nkg": {
+      "title": "FlyTeam · SYD → NKG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_nkg/flight_schedule"
+    },
+    "ft-wuh-syd": {
+      "title": "FlyTeam · WUH → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/wuh_syd/flight_schedule"
+    },
+    "ft-syd-wuh": {
+      "title": "FlyTeam · SYD → WUH · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_wuh/flight_schedule"
+    },
+    "ft-xiy-nkg": {
+      "title": "FlyTeam · XIY → NKG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/xiy_nkg/flight_schedule"
+    },
+    "ft-nkg-xiy": {
+      "title": "FlyTeam · NKG → XIY · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/nkg_xiy/flight_schedule"
+    },
+    "ft-pkx-wuh": {
+      "title": "FlyTeam · PKX → WUH · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pkx_wuh/flight_schedule"
+    },
+    "ft-wuh-pkx": {
+      "title": "FlyTeam · WUH → PKX · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/wuh_pkx/flight_schedule"
+    },
+    "cz-au": {
+      "title": "AeroRoutes · China Southern · NW26",
+      "url": "https://www.aeroroutes.com/eng/261014-cznw26sw"
+    },
+    "cz-a359": {
+      "title": "AeroLOPA · China Southern · A350-900",
+      "url": "https://www.aerolopa.com/routes/cz/airbus-a350-900"
+    },
+    "zh-syd": {
+      "title": "Sydney Airport · Shenzhen Airlines · 2026-12-14",
+      "url": "https://www.sawebsite.aws.sydneyairport.com.au/corporate/media/corporate-newsroom/shenzhen-airlines-touches-down-at-sydney-airport-for-the-first-time"
+    },
+    "zh-sz": {
+      "title": "Shenzhen Government · ZH815 / ZH816",
+      "url": "https://www.sz.gov.cn/en_szgov/news/notices/content/post_13113685.html"
+    },
+    "hu785": {
+      "title": "Aviability · HU785 · CKG → HAK → AKL",
+      "url": "https://aviability.com/en/flight/hu785-hainan-airlines"
+    },
+    "hu786": {
+      "title": "Aviability · HU786 · AKL → HAK → CKG",
+      "url": "https://aviability.com/en/flight/hu786-hainan-airlines"
+    },
+    "hu7931": {
+      "title": "Flight.info · HU7931",
+      "url": "https://www.flight.info/HU7931"
+    },
+    "hu797": {
+      "title": "Aviability · HU797",
+      "url": "https://aviability.com/en/flight/hu797-hainan-airlines"
+    },
+    "hu798": {
+      "title": "Flight.info · HU798",
+      "url": "https://www.flight.info/HU798"
+    },
+    "ft-can-syd": {
+      "title": "FlyTeam · CAN → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/can_syd/flight_schedule"
+    },
+    "ft-syd-can": {
+      "title": "FlyTeam · SYD → CAN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_can/flight_schedule"
+    },
+    "ft-can-mel": {
+      "title": "FlyTeam · CAN → MEL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/can_mel/flight_schedule"
+    },
+    "ft-mel-can": {
+      "title": "FlyTeam · MEL → CAN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/mel_can/flight_schedule"
+    },
+    "ft-can-bne": {
+      "title": "FlyTeam · CAN → BNE · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/can_bne/flight_schedule"
+    },
+    "ft-bne-can": {
+      "title": "FlyTeam · BNE → CAN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/bne_can/flight_schedule"
+    },
+    "ft-can-adl": {
+      "title": "FlyTeam · CAN → ADL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/can_adl/flight_schedule"
+    },
+    "ft-adl-can": {
+      "title": "FlyTeam · ADL → CAN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/adl_can/flight_schedule"
+    },
+    "ft-can-per": {
+      "title": "FlyTeam · CAN → PER · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/can_per/flight_schedule"
+    },
+    "ft-per-can": {
+      "title": "FlyTeam · PER → CAN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/per_can/flight_schedule"
+    },
+    "ft-can-akl": {
+      "title": "FlyTeam · CAN → AKL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/can_akl/flight_schedule"
+    },
+    "ft-akl-can": {
+      "title": "FlyTeam · AKL → CAN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/akl_can/flight_schedule"
+    },
+    "ft-can-chc": {
+      "title": "FlyTeam · CAN → CHC · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/can_chc/flight_schedule"
+    },
+    "ft-chc-can": {
+      "title": "FlyTeam · CHC → CAN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/chc_can/flight_schedule"
+    },
+    "ft-szx-syd": {
+      "title": "FlyTeam · SZX → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/szx_syd/flight_schedule"
+    },
+    "ft-syd-szx": {
+      "title": "FlyTeam · SYD → SZX · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_szx/flight_schedule"
+    },
+    "ft-szx-mel": {
+      "title": "FlyTeam · SZX → MEL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/szx_mel/flight_schedule"
+    },
+    "ft-mel-szx": {
+      "title": "FlyTeam · MEL → SZX · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/mel_szx/flight_schedule"
+    },
+    "ft-szx-akl": {
+      "title": "FlyTeam · SZX → AKL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/szx_akl/flight_schedule"
+    },
+    "ft-akl-szx": {
+      "title": "FlyTeam · AKL → SZX · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/akl_szx/flight_schedule"
+    },
+    "ft-hak-syd": {
+      "title": "FlyTeam · HAK → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/hak_syd/flight_schedule"
+    },
+    "ft-syd-hak": {
+      "title": "FlyTeam · SYD → HAK · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_hak/flight_schedule"
+    },
+    "ft-hak-mel": {
+      "title": "FlyTeam · HAK → MEL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/hak_mel/flight_schedule"
+    },
+    "ft-mel-hak": {
+      "title": "FlyTeam · MEL → HAK · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/mel_hak/flight_schedule"
+    },
+    "ft-hak-akl": {
+      "title": "FlyTeam · HAK → AKL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/hak_akl/flight_schedule"
+    },
+    "ft-akl-hak": {
+      "title": "FlyTeam · AKL → HAK · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/akl_hak/flight_schedule"
+    },
+    "ft-ckg-akl": {
+      "title": "FlyTeam · CKG → AKL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/ckg_akl/flight_schedule"
+    },
+    "ft-akl-ckg": {
+      "title": "FlyTeam · AKL → CKG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/akl_ckg/flight_schedule"
+    },
+    "ft-ckg-hak": {
+      "title": "FlyTeam · CKG → HAK · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/ckg_hak/flight_schedule"
+    },
+    "ft-hak-ckg": {
+      "title": "FlyTeam · HAK → CKG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/hak_ckg/flight_schedule"
+    }
+  },
+  "routes": [
+    {
+      "from": "PVG",
+      "to": "EZE",
+      "complete": true,
+      "sources": [
+        "cea-south",
+        "akl-south",
+        "avia-south",
+        "fs745a",
+        "fs745b",
+        "ft-pvg-eze"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU745",
+          "days": "14",
+          "type": "B77W",
+          "departs": "02:00",
+          "arrives": "16:55",
+          "arrivalDay": 0,
+          "via": [
+            "AKL"
+          ]
+        },
+        {
+          "airline": "MU",
+          "number": "MU745",
+          "days": "36",
+          "type": "B77W",
+          "departs": "02:15",
+          "arrives": "16:55",
+          "arrivalDay": 0,
+          "via": [
+            "AKL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "EZE",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "cea-south",
+        "akl-south",
+        "avia-south",
+        "fs746a",
+        "fs746b",
+        "ft-eze-pvg"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU746",
+          "days": "2457",
+          "type": "B77W",
+          "departs": "02:00",
+          "arrives": "18:00",
+          "arrivalDay": 1,
+          "via": [
+            "AKL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "EZE",
+      "complete": true,
+      "sources": [
+        "cea-south",
+        "akl-south",
+        "avia-south",
+        "fs745a",
+        "fs745b",
+        "ft-akl-eze"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU745",
+          "days": "1346",
+          "type": "B77W",
+          "departs": "20:55",
+          "arrives": "16:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "EZE",
+      "to": "AKL",
+      "complete": true,
+      "sources": [
+        "cea-south",
+        "akl-south",
+        "avia-south",
+        "fs746a",
+        "ft-eze-akl"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU746",
+          "days": "2457",
+          "type": "B77W",
+          "departs": "02:00",
+          "arrives": "08:20",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "AKL",
+      "complete": true,
+      "sources": [
+        "cea-south",
+        "ft-pvg-akl",
+        "ln-pvg-akl",
+        "fs745a",
+        "fs745b",
+        "fs779"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU779",
+          "days": "135",
+          "type": "A332",
+          "departs": "00:10",
+          "arrives": "16:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU779",
+          "days": "2467",
+          "type": "B77W",
+          "departs": "00:10",
+          "arrives": "16:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU745",
+          "days": "14",
+          "type": "B77W",
+          "departs": "02:00",
+          "arrives": "18:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU745",
+          "days": "36",
+          "type": "B77W",
+          "departs": "02:15",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "NZ",
+          "number": "NZ288",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "14:15",
+          "arrives": "06:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "cea-south",
+        "ft-akl-pvg",
+        "ln-akl-pvg",
+        "fs746b"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU746",
+          "days": "1356",
+          "type": "B77W",
+          "departs": "10:40",
+          "arrives": "18:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU780",
+          "days": "135",
+          "type": "A332",
+          "departs": "22:00",
+          "arrives": "05:30",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU780",
+          "days": "2467",
+          "type": "B77W",
+          "departs": "22:00",
+          "arrives": "05:30",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "NZ",
+          "number": "NZ289",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "23:55",
+          "arrives": "07:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-pvg-syd",
+        "fs735",
+        "fs561"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU735",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "00:10",
+          "arrives": "13:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1669",
+          "days": "1357",
+          "type": "B789",
+          "departs": "17:40",
+          "arrives": "06:50",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU743",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "17:45",
+          "arrives": "07:20",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU561",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "20:35",
+          "arrives": "10:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-syd-pvg",
+        "fs562"
+      ],
+      "flights": [
+        {
+          "airline": "HO",
+          "number": "HO1670",
+          "days": "1246",
+          "type": "B789",
+          "departs": "08:50",
+          "arrives": "16:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU744",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "09:20",
+          "arrives": "16:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU562",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "12:00",
+          "arrives": "19:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU736",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "21:30",
+          "arrives": "05:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "MEL",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-pvg-mel",
+        "fs739",
+        "fr773"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU739",
+          "days": "1",
+          "type": "A333",
+          "departs": "00:15",
+          "arrives": "14:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU739",
+          "days": "234567",
+          "type": "B789",
+          "departs": "00:15",
+          "arrives": "14:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU773",
+          "days": "17",
+          "type": "A333",
+          "departs": "09:30",
+          "arrives": "23:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU773",
+          "days": "23456",
+          "type": "A333",
+          "departs": "10:15",
+          "arrives": "23:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1655",
+          "days": "246",
+          "type": "B789",
+          "departs": "17:25",
+          "arrives": "07:00",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU737",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "20:30",
+          "arrives": "10:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-mel-pvg",
+        "ln-mel-pvg",
+        "fs740",
+        "fr774"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU774",
+          "days": "12",
+          "type": "A333",
+          "departs": "01:15",
+          "arrives": "08:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU774",
+          "days": "34567",
+          "type": "A333",
+          "departs": "01:50",
+          "arrives": "09:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1656",
+          "days": "357",
+          "type": "B789",
+          "departs": "09:00",
+          "arrives": "16:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU738",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "12:00",
+          "arrives": "18:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU740",
+          "days": "1",
+          "type": "A333",
+          "departs": "22:30",
+          "arrives": "06:00",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU740",
+          "days": "357",
+          "type": "B789",
+          "departs": "22:30",
+          "arrives": "06:00",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU740",
+          "days": "246",
+          "type": "B789",
+          "departs": "22:30",
+          "arrives": "05:55",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "BNE",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-pvg-bne",
+        "fs715"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU749",
+          "days": "357",
+          "type": "A332",
+          "departs": "01:40",
+          "arrives": "13:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU715",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "21:15",
+          "arrives": "09:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "BNE",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-bne-pvg",
+        "ln-bne-pvg"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU716",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "11:10",
+          "arrives": "19:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU750",
+          "days": "357",
+          "type": "A332",
+          "departs": "21:00",
+          "arrives": "05:20",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "ADL",
+      "complete": true,
+      "sources": [
+        "cea-adl",
+        "adl-adl",
+        "au-nw26",
+        "av781",
+        "fi781"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU781",
+          "days": "46",
+          "type": "A359",
+          "departs": "18:10",
+          "arrives": "07:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "ADL",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "cea-adl",
+        "adl-adl",
+        "au-nw26",
+        "av782",
+        "fi782"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU782",
+          "days": "57",
+          "type": "A359",
+          "departs": "09:15",
+          "arrives": "17:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "XIY",
+      "to": "MEL",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-xiy-mel",
+        "fs851"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU851",
+          "days": "357",
+          "type": "A332",
+          "departs": "17:00",
+          "arrives": "11:00",
+          "arrivalDay": 1,
+          "via": [
+            "NKG"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "XIY",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-mel-xiy"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU852",
+          "days": "146",
+          "type": "A332",
+          "departs": "13:00",
+          "arrives": "01:10",
+          "arrivalDay": 1,
+          "via": [
+            "NKG"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "XIY",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-xiy-syd"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU791",
+          "days": "24",
+          "type": "A332",
+          "departs": "15:00",
+          "arrives": "09:05",
+          "arrivalDay": 1,
+          "via": [
+            "NKG"
+          ]
+        },
+        {
+          "airline": "MU",
+          "number": "MU791",
+          "days": "6",
+          "type": "A332",
+          "departs": "15:00",
+          "arrives": "09:00",
+          "arrivalDay": 1,
+          "via": [
+            "NKG"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "XIY",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-syd-xiy"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU792",
+          "days": "35",
+          "type": "A332",
+          "departs": "11:10",
+          "arrives": "23:00",
+          "arrivalDay": 0,
+          "via": [
+            "NKG"
+          ]
+        },
+        {
+          "airline": "MU",
+          "number": "MU792",
+          "days": "7",
+          "type": "A332",
+          "departs": "11:05",
+          "arrives": "23:00",
+          "arrivalDay": 0,
+          "via": [
+            "NKG"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PKX",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-pkx-syd"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2021",
+          "days": "357",
+          "type": "A332",
+          "departs": "15:20",
+          "arrives": "09:15",
+          "arrivalDay": 1,
+          "via": [
+            "WUH"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "PKX",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-syd-pkx",
+        "fs2022"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2022",
+          "days": "16",
+          "type": "A332",
+          "departs": "11:15",
+          "arrives": "23:15",
+          "arrivalDay": 0,
+          "via": [
+            "WUH"
+          ]
+        },
+        {
+          "airline": "MU",
+          "number": "MU2022",
+          "days": "4",
+          "type": "A332",
+          "departs": "10:50",
+          "arrives": "23:15",
+          "arrivalDay": 0,
+          "via": [
+            "WUH"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "NKG",
+      "to": "MEL",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-nkg-mel",
+        "fs851"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU851",
+          "days": "357",
+          "type": "A332",
+          "departs": "20:55",
+          "arrives": "11:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "NKG",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-mel-nkg"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU852",
+          "days": "146",
+          "type": "A332",
+          "departs": "13:00",
+          "arrives": "21:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "NKG",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-nkg-syd"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU791",
+          "days": "24",
+          "type": "A332",
+          "departs": "19:00",
+          "arrives": "09:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU791",
+          "days": "6",
+          "type": "A332",
+          "departs": "19:00",
+          "arrives": "09:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "NKG",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-syd-nkg"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU792",
+          "days": "35",
+          "type": "A332",
+          "departs": "11:10",
+          "arrives": "19:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU792",
+          "days": "7",
+          "type": "A332",
+          "departs": "11:05",
+          "arrives": "19:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "WUH",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-wuh-syd"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2021",
+          "days": "357",
+          "type": "A332",
+          "departs": "19:30",
+          "arrives": "09:15",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "WUH",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-syd-wuh",
+        "fs2022"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2022",
+          "days": "1",
+          "type": "A332",
+          "departs": "11:15",
+          "arrives": "18:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU2022",
+          "days": "4",
+          "type": "A332",
+          "departs": "10:50",
+          "arrives": "19:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU2022",
+          "days": "6",
+          "type": "A332",
+          "departs": "11:15",
+          "arrives": "19:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "XIY",
+      "to": "NKG",
+      "complete": false,
+      "sources": [
+        "ft-xiy-nkg",
+        "fs851"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU791",
+          "days": "246",
+          "type": "A332",
+          "departs": "15:00",
+          "arrives": "17:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU851",
+          "days": "357",
+          "type": "A332",
+          "departs": "17:00",
+          "arrives": "19:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "NKG",
+      "to": "XIY",
+      "complete": false,
+      "sources": [
+        "ft-nkg-xiy"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU792",
+          "days": "357",
+          "type": "A332",
+          "departs": "20:50",
+          "arrives": "23:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU852",
+          "days": "146",
+          "type": "A332",
+          "departs": "22:55",
+          "arrives": "01:10",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PKX",
+      "to": "WUH",
+      "complete": false,
+      "sources": [
+        "ft-pkx-wuh"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2021",
+          "days": "357",
+          "type": "A332",
+          "departs": "15:20",
+          "arrives": "17:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "WUH",
+      "to": "PKX",
+      "complete": false,
+      "sources": [
+        "ft-wuh-pkx",
+        "fs2022"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2022",
+          "days": "146",
+          "type": "A332",
+          "departs": "21:00",
+          "arrives": "23:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "cz-au",
+        "cz-a359",
+        "ft-can-syd"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ8091",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "00:50",
+          "arrives": "13:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ301",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "08:00",
+          "arrives": "20:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ601",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "17:55",
+          "arrives": "06:35",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ325",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "20:50",
+          "arrives": "09:25",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "cz-au",
+        "cz-a359",
+        "ft-syd-can"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ602",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "08:10",
+          "arrives": "15:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ326",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "11:25",
+          "arrives": "18:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8092",
+          "days": "17",
+          "type": "B789",
+          "departs": "15:10",
+          "arrives": "21:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8092",
+          "days": "26",
+          "type": "B789",
+          "departs": "15:10",
+          "arrives": "21:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8092",
+          "days": "345",
+          "type": "B789",
+          "departs": "15:10",
+          "arrives": "22:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ302",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "22:05",
+          "arrives": "05:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "MEL",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "cz-au",
+        "cz-a359",
+        "ft-can-mel"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ343",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "08:50",
+          "arrives": "21:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ643",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "18:20",
+          "arrives": "06:50",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ321",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "21:00",
+          "arrives": "09:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "cz-au",
+        "cz-a359",
+        "ft-mel-can"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ644",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "08:40",
+          "arrives": "15:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ322",
+          "days": "134567",
+          "type": "A359",
+          "departs": "11:25",
+          "arrives": "18:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ322",
+          "days": "2",
+          "type": "A359",
+          "departs": "11:25",
+          "arrives": "17:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ344",
+          "days": "26",
+          "type": "A359",
+          "departs": "23:25",
+          "arrives": "05:55",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ344",
+          "days": "13457",
+          "type": "A359",
+          "departs": "23:25",
+          "arrives": "06:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "BNE",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "cz-au",
+        "ft-can-bne"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ635",
+          "days": "2",
+          "type": "A333",
+          "departs": "09:50",
+          "arrives": "21:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ635",
+          "days": "134567",
+          "type": "A333",
+          "departs": "10:00",
+          "arrives": "21:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ669",
+          "days": "137",
+          "type": "A333",
+          "departs": "19:00",
+          "arrives": "06:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ381",
+          "days": "123567",
+          "type": "A333",
+          "departs": "21:10",
+          "arrives": "08:15",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ381",
+          "days": "4",
+          "type": "A333",
+          "departs": "21:15",
+          "arrives": "08:15",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "BNE",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "cz-au",
+        "ft-bne-can"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ670",
+          "days": "124",
+          "type": "A333",
+          "departs": "08:00",
+          "arrives": "15:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ382",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "10:10",
+          "arrives": "17:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ636",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "23:00",
+          "arrives": "06:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "ADL",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "cz-au",
+        "ft-can-adl"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ663",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "22:40",
+          "arrives": "09:55",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "ADL",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "cz-au",
+        "ft-adl-can"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ664",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "11:30",
+          "arrives": "18:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "PER",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-can-per"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ319",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "13:50",
+          "arrives": "21:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PER",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-per-can"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ320",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "23:25",
+          "arrives": "07:15",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "AKL",
+      "complete": true,
+      "sources": [
+        "cz-au",
+        "ft-can-akl"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ305",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "00:10",
+          "arrives": "16:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ335",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "14:55",
+          "arrives": "07:00",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3025",
+          "days": "1357",
+          "type": "B789",
+          "departs": "18:30",
+          "arrives": "10:35",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "cz-au",
+        "ft-akl-can"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ336",
+          "days": "16",
+          "type": "B789",
+          "departs": "10:00",
+          "arrives": "16:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ336",
+          "days": "23457",
+          "type": "B789",
+          "departs": "10:00",
+          "arrives": "16:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3026",
+          "days": "1246",
+          "type": "B789",
+          "departs": "13:05",
+          "arrives": "19:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ306",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "22:25",
+          "arrives": "05:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "CHC",
+      "complete": true,
+      "sources": [
+        "cz-au",
+        "ft-can-chc"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ617",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "01:05",
+          "arrives": "17:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3051",
+          "days": "135",
+          "type": "B789",
+          "departs": "16:15",
+          "arrives": "08:35",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "CHC",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "cz-au",
+        "ft-chc-can"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ3052",
+          "days": "246",
+          "type": "B789",
+          "departs": "11:35",
+          "arrives": "18:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ618",
+          "days": "13567",
+          "type": "B789",
+          "departs": "22:30",
+          "arrives": "05:10",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ618",
+          "days": "24",
+          "type": "B789",
+          "departs": "22:30",
+          "arrives": "05:20",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SZX",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "zh-syd",
+        "zh-sz",
+        "au-nw26",
+        "ft-szx-syd"
+      ],
+      "flights": [
+        {
+          "airline": "ZH",
+          "number": "ZH815",
+          "days": "1357",
+          "type": "A333",
+          "departs": "00:20",
+          "arrives": "13:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3071",
+          "days": "57",
+          "type": "A333",
+          "departs": "18:55",
+          "arrives": "07:30",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3071",
+          "days": "3",
+          "type": "A333",
+          "departs": "19:00",
+          "arrives": "07:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "SZX",
+      "complete": true,
+      "sources": [
+        "zh-syd",
+        "zh-sz",
+        "au-nw26",
+        "ft-syd-szx"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ3072",
+          "days": "1",
+          "type": "A333",
+          "departs": "09:20",
+          "arrives": "16:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3072",
+          "days": "46",
+          "type": "A333",
+          "departs": "09:20",
+          "arrives": "16:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH816",
+          "days": "1",
+          "type": "A333",
+          "departs": "22:30",
+          "arrives": "05:25",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH816",
+          "days": "357",
+          "type": "A333",
+          "departs": "22:10",
+          "arrives": "05:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SZX",
+      "to": "MEL",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-szx-mel"
+      ],
+      "flights": [
+        {
+          "airline": "ZH",
+          "number": "ZH811",
+          "days": "24567",
+          "type": "A333",
+          "departs": "00:20",
+          "arrives": "13:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "SZX",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-mel-szx"
+      ],
+      "flights": [
+        {
+          "airline": "ZH",
+          "number": "ZH812",
+          "days": "24567",
+          "type": "A333",
+          "departs": "22:15",
+          "arrives": "05:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SZX",
+      "to": "AKL",
+      "complete": true,
+      "sources": [
+        "hu7931",
+        "ft-szx-akl"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU7931",
+          "days": "6",
+          "type": "B789",
+          "departs": "02:30",
+          "arrives": "18:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "SZX",
+      "complete": true,
+      "sources": [
+        "ft-akl-szx"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU7932",
+          "days": "6",
+          "type": "B789",
+          "departs": "21:25",
+          "arrives": "03:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-hak-syd"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU775",
+          "days": "246",
+          "type": "A333",
+          "departs": "02:50",
+          "arrives": "15:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HU",
+          "number": "HU775",
+          "days": "13",
+          "type": "A333",
+          "departs": "03:00",
+          "arrives": "15:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HU",
+          "number": "HU775",
+          "days": "57",
+          "type": "B789",
+          "departs": "03:00",
+          "arrives": "15:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HU",
+          "number": "HU731",
+          "days": "5",
+          "type": "A333",
+          "departs": "03:20",
+          "arrives": "15:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HU",
+          "number": "HU731",
+          "days": "6",
+          "type": "A333",
+          "departs": "06:00",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "HAK",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-syd-hak"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU732",
+          "days": "56",
+          "type": "A333",
+          "departs": "20:30",
+          "arrives": "03:20",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "HU",
+          "number": "HU776",
+          "days": "12346",
+          "type": "A333",
+          "departs": "21:00",
+          "arrives": "03:50",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "HU",
+          "number": "HU776",
+          "days": "57",
+          "type": "B789",
+          "departs": "21:00",
+          "arrives": "03:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "MEL",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-hak-mel"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU483",
+          "days": "36",
+          "type": "A333",
+          "departs": "02:45",
+          "arrives": "15:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HU",
+          "number": "HU483",
+          "days": "257",
+          "type": "A333",
+          "departs": "02:50",
+          "arrives": "15:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HU",
+          "number": "HU483",
+          "days": "1",
+          "type": "A333",
+          "departs": "04:05",
+          "arrives": "16:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HU",
+          "number": "HU7951",
+          "days": "56",
+          "type": "A333",
+          "departs": "05:00",
+          "arrives": "17:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HU",
+          "number": "HU483",
+          "days": "4",
+          "type": "A333",
+          "departs": "06:10",
+          "arrives": "18:45",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "HAK",
+      "complete": true,
+      "sources": [
+        "au-nw26",
+        "ft-mel-hak"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU7952",
+          "days": "56",
+          "type": "A333",
+          "departs": "19:35",
+          "arrives": "02:20",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "HU",
+          "number": "HU484",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "20:45",
+          "arrives": "03:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "AKL",
+      "complete": true,
+      "sources": [
+        "hu785",
+        "hu797",
+        "ft-hak-akl"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU797",
+          "days": "3",
+          "type": "B789",
+          "departs": "02:40",
+          "arrives": "18:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HU",
+          "number": "HU797",
+          "days": "46",
+          "type": "B789",
+          "departs": "03:20",
+          "arrives": "19:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HU",
+          "number": "HU785",
+          "days": "57",
+          "type": "B789",
+          "departs": "02:40",
+          "arrives": "18:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "HAK",
+      "complete": true,
+      "sources": [
+        "hu786",
+        "hu798",
+        "ft-akl-hak"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU798",
+          "days": "3",
+          "type": "B789",
+          "departs": "21:30",
+          "arrives": "04:10",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "HU",
+          "number": "HU798",
+          "days": "46",
+          "type": "B789",
+          "departs": "22:20",
+          "arrives": "05:00",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "HU",
+          "number": "HU786",
+          "days": "57",
+          "type": "B789",
+          "departs": "22:20",
+          "arrives": "05:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "CKG",
+      "to": "AKL",
+      "complete": true,
+      "sources": [
+        "hu785",
+        "ft-ckg-akl"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU785",
+          "days": "46",
+          "type": "B789",
+          "departs": "21:50",
+          "arrives": "18:40",
+          "arrivalDay": 1,
+          "via": [
+            "HAK"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "CKG",
+      "complete": true,
+      "sources": [
+        "hu786",
+        "ft-akl-ckg"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU786",
+          "days": "57",
+          "type": "B789",
+          "departs": "22:20",
+          "arrives": "10:00",
+          "arrivalDay": 1,
+          "via": [
+            "HAK"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "CKG",
+      "to": "HAK",
+      "complete": false,
+      "sources": [
+        "hu785",
+        "ft-ckg-hak"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU785",
+          "days": "46",
+          "type": "B789",
+          "departs": "21:50",
+          "arrives": "00:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "CKG",
+      "complete": false,
+      "sources": [
+        "hu786",
+        "ft-hak-ckg"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU786",
+          "days": "16",
+          "type": "B789",
+          "departs": "07:30",
+          "arrives": "10:00",
+          "arrivalDay": 0
+        }
+      ]
+    }
+  ]
+}

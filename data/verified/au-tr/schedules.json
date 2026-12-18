@@ -1,0 +1,295 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "gov": {
+      "title": "Australian Department of Infrastructure · NW26/27 international timetable",
+      "url": "https://www.infrastructure.gov.au/sites/default/files/documents/nw26-27-tt-summary.pdf"
+    },
+    "switch": {
+      "title": "Business Traveller · Turkish Airlines moves Sydney stop to Singapore",
+      "url": "https://www.businesstraveller.com/news/turkish-airlines-sydney-singapore-route/"
+    },
+    "alt": {
+      "title": "Mainly Miles · Changi fifth freedom sectors and local times",
+      "url": "https://mainlymiles.com/2026/08/06/turkish-airlines-launching-singapore-sydney-flights/"
+    },
+    "syd": {
+      "title": "FlyTeam · SYD–IST · December 2026",
+      "url": "https://flyteam.jp/en/airline_route/syd_ist/flight_schedule/2026/12"
+    },
+    "mel": {
+      "title": "FlyTeam · MEL–IST · December 2026",
+      "url": "https://flyteam.jp/en/airline_route/mel_ist/flight_schedule/2026/12"
+    },
+    "melo": {
+      "title": "FlyTeam · IST–MEL · December 2026",
+      "url": "https://flyteam.jp/en/airline_route/ist_mel/flight_schedule/2026/12"
+    },
+    "isg": {
+      "title": "FlyTeam · IST–SIN · December 2026",
+      "url": "https://flyteam.jp/en/airline_route/ist_sin/flight_schedule/2026/12"
+    },
+    "a": {
+      "title": "Flight.info · TK168 leg schedule",
+      "url": "https://www.flight.info/TK168"
+    },
+    "b": {
+      "title": "Flight.info · TK169 leg schedule",
+      "url": "https://www.flight.info/TK169"
+    },
+    "c": {
+      "title": "Flight.info · TK22 leg schedule",
+      "url": "https://www.flight.info/TK22/"
+    },
+    "d": {
+      "title": "Flight.info · TK23 leg schedule",
+      "url": "https://www.flight.info/TK23/"
+    }
+  },
+  "routes": [
+    {
+      "from": "SYD",
+      "to": "IST",
+      "complete": true,
+      "sources": [
+        "syd",
+        "d",
+        "switch",
+        "alt",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK23",
+          "days": "24567",
+          "type": "A359",
+          "departs": "21:35",
+          "arrives": "11:10",
+          "arrivalDay": 1,
+          "via": [
+            "SIN"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "IST",
+      "complete": true,
+      "sources": [
+        "mel",
+        "b",
+        "alt",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK169",
+          "days": "135",
+          "type": "A359",
+          "departs": "22:35",
+          "arrives": "11:45",
+          "arrivalDay": 1,
+          "via": [
+            "SIN"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "IST",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "c",
+        "switch",
+        "alt",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK22",
+          "days": "13456",
+          "type": "A359",
+          "departs": "15:20",
+          "arrives": "19:25",
+          "arrivalDay": 1,
+          "via": [
+            "SIN"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "IST",
+      "to": "MEL",
+      "complete": true,
+      "sources": [
+        "melo",
+        "a",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK168",
+          "days": "247",
+          "type": "A359",
+          "departs": "17:20",
+          "arrives": "20:45",
+          "arrivalDay": 1,
+          "via": [
+            "SIN"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "SIN",
+      "complete": false,
+      "sources": [
+        "alt",
+        "d",
+        "syd"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK23",
+          "days": "24567",
+          "type": "A359",
+          "departs": "21:35",
+          "arrives": "02:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "SIN",
+      "complete": false,
+      "sources": [
+        "mel",
+        "b",
+        "alt"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK169",
+          "days": "135",
+          "type": "A359",
+          "departs": "22:35",
+          "arrives": "03:25",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SIN",
+      "to": "SYD",
+      "complete": false,
+      "sources": [
+        "c",
+        "alt",
+        "switch"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK22",
+          "days": "24567",
+          "type": "A359",
+          "departs": "08:30",
+          "arrives": "19:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SIN",
+      "to": "MEL",
+      "complete": false,
+      "sources": [
+        "melo",
+        "a",
+        "alt"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK168",
+          "days": "135",
+          "type": "A359",
+          "departs": "10:25",
+          "arrives": "20:45",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "IST",
+      "to": "SIN",
+      "complete": false,
+      "sources": [
+        "c",
+        "a",
+        "isg"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK22",
+          "days": "13456",
+          "type": "A359",
+          "departs": "15:20",
+          "arrives": "06:50",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "TK",
+          "number": "TK168",
+          "days": "247",
+          "type": "A359",
+          "departs": "17:20",
+          "arrives": "08:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SIN",
+      "to": "IST",
+      "complete": false,
+      "sources": [
+        "d",
+        "b",
+        "alt"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK23",
+          "days": "13567",
+          "type": "A359",
+          "departs": "04:35",
+          "arrives": "11:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "TK",
+          "number": "TK169",
+          "days": "246",
+          "type": "A359",
+          "departs": "05:10",
+          "arrives": "11:45",
+          "arrivalDay": 0
+        }
+      ]
+    }
+  ]
+}

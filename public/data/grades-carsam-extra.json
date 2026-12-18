@@ -1,0 +1,36 @@
+{
+  "BOG": {
+    "system": "ICAO aerodrome reference code",
+    "approaches": [{"end": "14L", "category": "PA3"}, {"end": "14R", "category": "PA3"}],
+    "note": "Colombia eAIP AIRAC 72/26, 9 July 2026, AD 2.22: both 14L and 14R approved for ILS CAT III. 32L/32R low-visibility takeoff approval is not an approach category. The older regional plan uses 13/31 designators; omitted ends are unknown, not NINST.",
+    "noteZh": "哥伦比亚 eAIP AIRAC 72/26（2026-07-09）AD 2.22：14L、14R 均批准 ILS III 类运行。32L/32R 的低能见度起飞批准不代表进近类别。旧区域规划使用 13/31 编号；未列方向表示未知，而非无仪表进近。",
+    "sources": [{"title": "Colombia eAIP SKBO AD 2, AIRAC 72/26", "url": "https://eaip-colombia.atnaerocivil.gov.co/eaip/A%2072-26_2026_07_09/eAIP/AD%202%20SKBO%20-%20BOGOT%C3%81%20-%20EL%20DORADO-en-US.html"}],
+    "verified": "2026-12-18"
+  },
+  "CGH": {
+    "grade": "4C",
+    "system": "ICAO aerodrome reference code",
+    "approaches": [{"end": "17R", "category": "PA1"}, {"end": "35L", "category": "PA1"}, {"end": "17L", "category": "NPA"}, {"end": "35R", "category": "NPA"}],
+    "note": "Brazil eAIP AD 2.20 and AISWEB ROTAER, accessed 18 December 2026: airport and runway 17R/35L reference code 4C; 17L/35R 2B. 3C on the latter is a special VMC-only authorization. ROTAER lists CAT I on 17R/35L and non-precision IFR on 17L/35R.",
+    "noteZh": "巴西 eAIP AD 2.20 及 AISWEB ROTAER，2026-12-18 查阅：机场及 17R/35L 跑道参考代码 4C，17L/35R 为 2B；后者 3C 为仅限目视气象条件的特殊授权。ROTAER 列出 17R/35L 为 I 类精密进近，17L/35R 为非精密仪表运行。",
+    "sources": [{"title": "Brazil eAIP SBSP AD 2, 29 October 2026", "url": "https://aisweb.decea.mil.br/eaip/A%2020-2026_2026_10_29/eAIP/AD%202%20SBSP-en-GB.html"}, {"title": "DECEA AISWEB ROTAER SBSP", "url": "https://aisweb.decea.mil.br/index.cfm?codigo=SBSP&i=aerodromos"}],
+    "verified": "2026-12-18"
+  },
+  "GRU": {
+    "grade": "4E",
+    "system": "ICAO aerodrome reference code",
+    "approaches": [{"end": "10R", "category": "PA3"}, {"end": "28L", "category": "PA1"}, {"end": "10L", "category": "PA2"}, {"end": "28R", "category": "PA1"}],
+    "note": "Brazil eAIP SBGR AD 2.23, 29 October 2026: reference code 4E; 10R CAT IIIa, 28L CAT I, 10L CAT II, 28R CAT I. Special authorization applies to A380 and 747-8. The old regional plan uses 09/27 designators.",
+    "noteZh": "巴西 eAIP SBGR AD 2.23（2026-10-29）：参考代码 4E；10R 为 IIIa 类、28L 为 I 类、10L 为 II 类、28R 为 I 类。A380 和 747-8 须特殊授权。旧区域规划使用 09/27 编号。",
+    "sources": [{"title": "Brazil eAIP SBGR AD 2, 29 October 2026", "url": "https://aisweb.decea.mil.br/eaip/A%2020-2026_2026_10_29/eAIP/AD%202%20SBGR-en-GB.html"}],
+    "verified": "2026-12-18"
+  },
+  "LIM": {
+    "system": "ICAO aerodrome reference code",
+    "approaches": [{"end": "16R", "category": "PA2"}],
+    "note": "Peru's 29 January 2026 GREPECAS/23 working paper describes the new runway as CAT II certified and operational; Peru AIP SUP 17/23 identifies 16R ILS CAT II. 16L and reciprocal ends are omitted because current categories were not verified; the old regional plan uses 15/33.",
+    "noteZh": "秘鲁 2026-01-29 提交 ICAO 的 GREPECAS/23 工作文件称新跑道已获 II 类认证并投入运行；秘鲁 AIP SUP 17/23 将 16R ILS 列为 II 类。16L 及反向跑道端的现行类别未核实，故未填；旧区域规划使用 15/33 编号。",
+    "sources": [{"title": "ICAO GREPECAS/23 WP/9.4, 29 January 2026", "url": "https://www.icao.int/fr/filebrowser/download/59329?fid=59329"}, {"title": "Peru AIP AIRAC SUP 17/23, 5 October 2023", "url": "https://cdn.www.gob.pe/uploads/document/file/3900692/Sup%20AIRAC%20AIP%2017-23%20SPJC.pdf?v=1694097500"}],
+    "verified": "2026-12-18"
+  }
+}

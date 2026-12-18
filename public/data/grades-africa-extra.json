@@ -1,0 +1,51 @@
+{
+  "CAI": {
+    "approaches": [
+      {"end": "05L", "category": "CAT I"},
+      {"end": "05C", "category": "CAT II"},
+      {"end": "05R", "category": "CAT II"},
+      {"end": "23L", "category": "CAT II"},
+      {"end": "23C", "category": "CAT II"},
+      {"end": "23R", "category": "CAT I"}
+    ],
+    "note": "ILS categories reported in ICAO's 2025 approach implementation assessment; later operational changes are not verified.",
+    "noteZh": "ICAO 2025 年进近实施情况报告列出的 ILS 类别；此后运行变化尚未核实。",
+    "sources": [{"title": "ICAO PBN SG/10 report, December 2025, Appendix 4B, Egypt", "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2025/IFP-Provision-PBNSG-10/PBN%20SG10%20Final%20Report.pdf#page=42"}],
+    "verified": "2026-12-18"
+  },
+  "CPT": {
+    "approaches": [
+      {"end": "01", "category": "CAT IIIB"},
+      {"end": "19", "category": "CAT II"}
+    ],
+    "note": "RWY 01 ILS chart is amended to CAT III A and B by AIP SUP S079/26, valid 1 October 2026–14 April 2027; RWY 19 ILS is CAT II in AIP AD 2.19. Operational availability is subject to current notices.",
+    "noteZh": "01 跑道 ILS 图由 2026 年 10 月 1 日至 2027 年 4 月 14 日有效的 AIP 补充资料 S079/26 修订为 III A、III B 类；AIP AD 2.19 将 19 跑道 ILS 列为 II 类。实际可用性以现行航行通告为准。",
+    "sources": [
+      {"title": "South African CAA AIP SUP S079/26, FACT ILS-01 amendment", "url": "https://caasanwebsitestorage.blob.core.windows.net/index-of-sup/S079-26.pdf", "asOf": "2026-10-01"},
+      {"title": "South African AIP, FACT AD 2.19, 15 July 2022 page in October 2026 compilation", "url": "https://caasanwebsitestorage.blob.core.windows.net/aeronautical-information-publication/Aerodromes%20%2815_OCT_2026%29.PDF#page=104", "asOf": "2026-10-15"}
+    ],
+    "verified": "2026-12-18"
+  },
+  "JNB": {
+    "approaches": [
+      {"end": "03R", "category": "CAT II"},
+      {"end": "21L", "category": "CAT II"},
+      {"end": "21R", "category": "CAT II"}
+    ],
+    "note": "Published ILS CAT II procedures. The 03L ILS Z procedure was suspended under NOTAM A3685/26 through 27 December 2026; 03L is omitted pending confirmation of other procedures. Operational availability is subject to current notices.",
+    "noteZh": "已公布的 II 类 ILS 程序。03L 的 ILS Z 程序依 A3685/26 航行通告暂停至 2026 年 12 月 27 日；其他程序状态未确认，暂不列 03L。实际可用性以现行航行通告为准。",
+    "sources": [
+      {"title": "South African CAA aeronautical charts, FAOR ILS Z 03R and ILS 21L CAT II", "url": "https://www.caa.co.za/industry-information/aeronautical-information-aeronautical-charts/", "asOf": "2025-10-02"},
+      {"title": "South African CAA FAOR ILS RWY 21R chart", "url": "https://caasanwebsitestorage.blob.core.windows.net/aeronautical-charts/FAOR_ILS%20RWY%2021R_ILS-10.pdf"},
+      {"title": "FAOR NOTAM A3685/26, third-party reproduction", "url": "https://notams.online/icao/FAOR", "quality": "secondary", "asOf": "2026-12-18"}
+    ],
+    "verified": "2026-12-18"
+  },
+  "NBO": {
+    "approaches": [{"end": "06", "category": "CAT I"}],
+    "note": "Kenya eAIP dated 3 October 2024 lists runway 06 ILS CAT I; later changes are not verified.",
+    "noteZh": "肯尼亚 2024 年 10 月 3 日 eAIP 将 06 跑道 ILS 列为 I 类；此后变化尚未核实。",
+    "sources": [{"title": "Kenya eAIP HKJK AD 2.19, 3 October 2024", "url": "https://eaip.kcaa.or.ke/eAIP_03102024/03-10-2024/eAIP/HK-AD%202%20HKJK-en-GB.html", "asOf": "2024-10-03"}],
+    "verified": "2026-12-18"
+  }
+}

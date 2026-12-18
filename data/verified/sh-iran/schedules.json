@@ -1,0 +1,62 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "winter": {
+      "title": "马汉航空 · 上海往返德黑兰冬春客运计划 · 2026-10-16",
+      "url": "https://www.sina.cn/news/detail/5354567341965740.html"
+    },
+    "winter-update": {
+      "title": "Mahan Air · China winter passenger schedules · 26 Oct 2026",
+      "url": "https://www.sina.cn/news/detail/5358191229534659.html"
+    },
+    "w576": {
+      "title": "Flight.info · W576 · PVG–IKA",
+      "url": "https://www.flight.info/W576"
+    },
+    "w577": {
+      "title": "Flight.info · W577 · IKA–PVG",
+      "url": "https://www.flight.info/W577"
+    },
+    "pvg-18": {
+      "title": "FlightStats · W576 · 18 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/W5/76?date=18&flightId=1425700891&month=12&year=2026"
+    },
+    "w576-week": {
+      "title": "Flightradar24 · W576 · PVG–IKA",
+      "url": "https://www.flightradar24.com/data/flights/w576"
+    },
+    "w577-week": {
+      "title": "Flightradar24 · W577 · IKA–PVG",
+      "url": "https://www.flightradar24.com/data/flights/w577"
+    },
+    "ika-16": {
+      "title": "Flightradar24 · W577 · 16 Dec 2026",
+      "url": "https://www.flightradar24.com/data/playback/4302434f"
+    },
+    "ika-17": {
+      "title": "Flightradar24 · W577 · 17 Dec 2026",
+      "url": "https://www.flightradar24.com/data/playback/4305e6a4"
+    }
+  },
+  "routes": [
+    {
+      "from": "PVG",
+      "to": "IKA",
+      "complete": true,
+      "sources": ["winter", "winter-update", "w576", "pvg-18", "w576-week"],
+      "flights": [
+        {"airline":"W5","number":"W576","days":"12456","type":"A346","departs":"23:45","arrives":"05:30","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "IKA",
+      "to": "PVG",
+      "complete": true,
+      "sources": ["winter", "winter-update", "w577", "w577-week"],
+      "flights": [
+        {"airline":"W5","number":"W577","days":"4","type":"A346","departs":"19:30","arrives":"08:45","arrivalDay":1,"sources":["ika-17"]},
+        {"airline":"W5","number":"W577","days":"1357","type":"A346","departs":"20:40","arrives":"09:55","arrivalDay":1,"sources":["ika-16"]}
+      ]
+    }
+  ]
+}

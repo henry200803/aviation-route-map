@@ -1,0 +1,6 @@
+service,role,bookable,from,to,airline,number,start,end,days,departs,arrives,arrivalDay,type,stops,via,sourceTitle,sourceUrl,quality,asOf
+scheduled_passenger,operating,true,AAA,BBB,X1,X1100,2026-12-01,2026-12-31,135,22:15,00:10,1,B789,0,,Synthetic timetable,https://example.invalid/demo,unknown,2026-12-01
+scheduled_passenger,operating,true,BBB,CCC,X1,X1100,2026-12-02,2027-01-01,246,01:30,06:00,0,B789,0,,Synthetic timetable,https://example.invalid/demo,unknown,2026-12-01
+scheduled_passenger,operating,true,AAA,CCC,X1,X1100,2026-12-01,2026-12-31,135,22:15,06:00,1,B789,1,BBB,Synthetic timetable,https://example.invalid/demo,unknown,2026-12-01
+scheduled_passenger,marketing,true,AAA,BBB,X1,X2399,2026-12-01,2026-12-31,135,22:15,00:10,1,B789,0,,Synthetic timetable,https://example.invalid/demo,unknown,2026-12-01
+cargo,operating,true,AAA,BBB,X3,X3400,2026-12-01,2026-12-31,1234567,23:00,02:10,1,B77L,0,,Synthetic timetable,https://example.invalid/demo,unknown,2026-12-01

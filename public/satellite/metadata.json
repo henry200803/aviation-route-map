@@ -1,0 +1,44 @@
+{
+  "attribution": "NASA GIBS / NOAA-20 VIIRS + Blue Marble",
+  "date": "2026-12-16",
+  "crs": "EPSG:4326",
+  "bounds": [
+    -180,
+    -90,
+    180,
+    90
+  ],
+  "sources": [
+    {
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&version=1.1.1&request=GetMap&layers=BlueMarble_ShadedRelief_Bathymetry&styles=&srs=EPSG%3A4326&bbox=-180%2C-90%2C180%2C90&width=8192&height=4096&format=image%2Fjpeg",
+      "sha256": "dc26b816037021601eeea972c59e264a37fd41cd4062381fdb4d9dc9a6230348"
+    },
+    {
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&version=1.1.1&request=GetMap&layers=VIIRS_NOAA20_CorrectedReflectance_TrueColor&styles=&srs=EPSG%3A4326&bbox=-180%2C-90%2C180%2C90&width=8192&height=4096&format=image%2Fjpeg&time=2026-12-16",
+      "sha256": "c81096267e86eb5a2f0bbdd3dd8c8938cfab5aba49479bccd5735bc99c871b9b"
+    }
+  ],
+  "files": [
+    {
+      "file": "earth-8k.jpg",
+      "width": 8192,
+      "height": 4096,
+      "byteLength": 5106925,
+      "sha256": "4c09ff545e88b85777e6bcd800b41215bb91bd83e5bc5aea0208a6b00dd23eb3"
+    },
+    {
+      "file": "earth.jpg",
+      "width": 4096,
+      "height": 2048,
+      "byteLength": 1997778,
+      "sha256": "785e0e7b9205168fb4d5ed440e7265b4f87c40aa8d608790ac3a7ffc8a8588cc"
+    },
+    {
+      "file": "earth-small.jpg",
+      "width": 1024,
+      "height": 512,
+      "byteLength": 157440,
+      "sha256": "d65ce873982b162840b41dd856158aa08b29e0a1416571c69cc939b59d8c0c61"
+    }
+  ]
+}

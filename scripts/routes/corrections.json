@@ -1,0 +1,26 @@
+{
+  "2026-12-18": [
+    {
+      "reason": "Passenger service at Ezhou Huahu was suspended on 24 October. No replacement or confirmed resumption was found for this snapshot.",
+      "exclude": ["EHU-SZX", "SZX-EHU", "EHU-TSN", "TSN-EHU"],
+      "withholdWeekly": ["EHU"],
+      "sources": [
+        "https://jtj.wuhan.gov.cn/jtzx/zwdt/202610/t20261009_2857901.shtml",
+        "https://ezair.cn/notice/info/20261016100115167195192168040000",
+        "https://flyteam.jp/en/airline_route/ehu_tsn/flight_schedule"
+      ]
+    },
+    {
+      "reason": "The City of Kobe classifies its international services as charters for 25 October 2026 to 27 March 2027. The published UKB aggregate cannot separate domestic scheduled departures from these charters.",
+      "exclude": [
+        "UKB-ICN", "ICN-UKB", "UKB-KHH", "KHH-UKB",
+        "UKB-RMQ", "RMQ-UKB", "UKB-TPE", "TPE-UKB"
+      ],
+      "withholdWeekly": ["UKB"],
+      "sources": [
+        "https://www.city.kobe.lg.jp/a11380/536880289576.html",
+        "https://www.city.kobe.lg.jp/a11380/kurashi/access/airport/"
+      ]
+    }
+  ]
+}

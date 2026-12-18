@@ -1,0 +1,20 @@
+{
+  "month": "2026-09",
+  "source": "https://transtats.bts.gov/DL_SelectFields.aspx?QO_fu146_anzr=Nv4Pn&gnoyr_VQ=FMG",
+  "table": "T_T100_SEGMENT_ALL_CARRIER.csv",
+  "sha256Uncompressed": "d0c420d687df5710c271a0afcfb70d8d447b87f6bd55f16587648dad4ae22e0f",
+  "counts": {
+    "source_rows": 45512,
+    "foreign_domestic_or_unknown": 31,
+    "out_of_scope": 10639,
+    "not_listed": 3648,
+    "unconfirmed_passenger_departures": 397,
+    "passenger_rows": 30357,
+    "departures": 776466,
+    "domestic": 657801,
+    "unconfirmed_one_way": 440,
+    "international": 118665,
+    "pairs": 9329,
+    "groups": 30073
+  }
+}

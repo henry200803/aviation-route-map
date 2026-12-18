@@ -1,0 +1,5 @@
+# AFI regional plan airport reference codes
+
+Source: ICAO AFI eANP Volume II, October 2026, table AOP II-1, columns 3–5. Section 2.1 describes these as operational requirements for planning. They are recorded as `plannedGrade`, not current airport certifications. Where runway codes differ, the highest complete code is retained and the per-runway codes are noted. Runway-end approach types are included only where the extracted source row permits alignment; they are planning requirements as well.
+
+`scripts/grades-africa/extracted.json` holds the source-page transcriptions, matched by ICAO location indicator to the project's airports. `python scripts/grades-africa/build.py` regenerates the IATA-keyed file. Entries with absent or ambiguous ICAO matches are omitted. Source page transcriptions were obtained from the indexed ICAO PDF; automated local download was blocked by Cloudflare, so this is a partial extraction and should be checked against the original PDF before operational use. Data verified against the indexed source on 2026-12-18.

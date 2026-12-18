@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AirAtlas · Carrier badge checks</title>
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <style>
+      html,
+      body {
+        overflow: auto !important;
+        height: auto !important;
+        padding: 0;
+        background: #091522;
+      }
+      #badges {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 10px;
+        padding: 20px;
+      }
+      article {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 12px 0;
+        background: #132438;
+        border: 1px solid #284157;
+        border-radius: 9px;
+        font-size: 12px;
+        color: #b8d7e6;
+      }
+      .original {
+        width: 120px;
+        height: 65px;
+        object-fit: contain;
+        background: #fff;
+      }
+      .samples {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+      }
+      .samples span:last-child {
+        width: 46px;
+        height: 46px;
+        border-radius: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="badges"></main>
+    <script type="module" src="./preview.tsx"></script>
+  </body>
+</html>

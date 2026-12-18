@@ -1,0 +1,1212 @@
+@media (min-width: 1750px) {
+  :root {
+    --header: 80px;
+    --pad: 25px;
+  }
+  .is-airport h1 {
+    font-size: 48px;
+  }
+  .metrics b {
+    font-size: 27px;
+  }
+  .dest-row {
+    min-height: 54px;
+  }
+  .dest-name,
+  .topnav button,
+  .panel-tabs button {
+    font-size: 15px;
+  }
+}
+@media (max-height: 800px) and (min-width: 761px) {
+  :root {
+    --header: 62px;
+    --gutter: 20px;
+    --pad: 20px;
+  }
+  .identity,
+  .route-heading {
+    margin-top: 7px;
+  }
+  .panel-cover {
+    padding-top: 10px;
+  }
+  .is-airport h1 {
+    font-size: 37px;
+  }
+  .place-name {
+    font-size: 16px;
+    margin-top: 4px;
+  }
+  .metrics {
+    margin: 16px 0 11px;
+  }
+  .metrics b {
+    font-size: 22px;
+  }
+  .metrics span {
+    font-size: 11px;
+  }
+  .panel-tabs button {
+    padding: 12px 0;
+  }
+  .dest-options {
+    padding-top: 11px;
+    padding-bottom: 7px;
+  }
+  .dest-row {
+    min-height: 44px;
+  }
+  .panel-foot {
+    padding-top: 11px;
+    padding-bottom: 11px;
+  }
+  .panel {
+    bottom: 38px;
+  }
+  .map-credit {
+    bottom: 10px;
+  }
+  .legend {
+    bottom: 18px;
+  }
+  .map-frame {
+    top: 8px;
+    bottom: 37px;
+  }
+  .layer-button {
+    bottom: 18px;
+  }
+}
+@media (max-width: 1130px) {
+  :root {
+    --gutter: 18px;
+    --panel-size: 331px;
+    --pad: 18px;
+    --header: 64px;
+  }
+  .topbar,
+  .topnav {
+    gap: 18px;
+  }
+  .topnav {
+    margin-left: 8px;
+  }
+  .topbar .help {
+    margin-left: -6px;
+  }
+  .search {
+    width: 31vw;
+  }
+  .search-field {
+    padding: 0 11px;
+  }
+  .search-field kbd {
+    display: none;
+  }
+  .selected .map-frame {
+    right: 5%;
+    left: calc(var(--gutter) + var(--panel-size) + 6px);
+  }
+  .map-modes {
+    gap: 8px;
+  }
+  .map-switch button {
+    padding: 0 10px;
+  }
+  .map-controls {
+    right: 14px;
+  }
+  .map-controls button {
+    width: 38px;
+    height: 38px;
+  }
+  .tool-group button {
+    width: 36px;
+  }
+  .legend {
+    gap: 14px;
+    font-size: 11px;
+  }
+  .legend span {
+    gap: 6px;
+  }
+  .layer-sample {
+    width: 62px;
+    height: 39px;
+  }
+  .legend .line {
+    width: 17px;
+  }
+  .dest-options .segments button {
+    padding: 3px 10px;
+  }
+  .dest-row {
+    gap: 9px;
+  }
+  .dest-name {
+    font-size: 13px;
+  }
+  .metrics span {
+    font-size: 11px;
+  }
+  .map-credit {
+    max-width: 324px;
+  }
+  .day-dots {
+    gap: 2px;
+  }
+}
+@media (min-width: 761px) and (max-width: 980px) {
+  :root {
+    --panel-size: 310px;
+    --gutter: 14px;
+    --pad: 15px;
+  }
+  .topbar {
+    gap: 12px;
+  }
+  .topbar .brand {
+    font-size: 20px;
+    gap: 6px;
+  }
+  .brand img {
+    width: 32px;
+    height: 32px;
+  }
+  .topnav {
+    gap: 14px;
+    margin-left: 5px;
+  }
+  .topnav button {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .topnav button svg {
+    width: 16px;
+  }
+  .search {
+    width: clamp(205px, 27vw, 266px);
+  }
+  .search-field {
+    gap: 7px;
+    height: 37px;
+  }
+  .search-field input {
+    font-size: 12px;
+  }
+  .language-toggle span {
+    display: none;
+  }
+  .language-toggle {
+    gap: 3px;
+  }
+  .panel {
+    bottom: 40px;
+  }
+  .panel-tabs button {
+    font-size: 13px;
+  }
+  .dest-options .segments button {
+    padding: 4px 8px;
+    font-size: 11.5px;
+  }
+  .day-dots span {
+    width: 13px;
+  }
+  .flight-summary {
+    padding: 11px 9px;
+  }
+  .flight-times {
+    gap: 5px;
+  }
+  .metrics {
+    margin: 16px 0 13px;
+  }
+  .metrics b {
+    font-size: 21px;
+  }
+  .legend {
+    bottom: 24px;
+    gap: 12px;
+  }
+  .legend span {
+    gap: 5px;
+  }
+  .layer-button {
+    bottom: 66px;
+  }
+  .map-frame {
+    right: 10%;
+    bottom: 60px;
+  }
+  .selected .map-frame {
+    right: 4%;
+    left: calc(var(--gutter) + var(--panel-size) + 5px);
+  }
+  .map-credit {
+    max-width: 305px;
+  }
+}
+@media (max-height: 640px) and (min-width: 761px) {
+  :root {
+    --header: 54px;
+    --pad: 14px;
+    --gutter: 13px;
+    --panel-size: 300px;
+  }
+  .brand img {
+    width: 31px;
+    height: 31px;
+  }
+  .topbar .brand {
+    font-size: 20px;
+  }
+  .panel {
+    top: 12px;
+    bottom: 31px;
+  }
+  .map-credit {
+    font-size: 10px;
+    bottom: 8px;
+  }
+  .panel-cover {
+    padding-top: 6px;
+  }
+  .identity,
+  .route-heading {
+    margin: 1px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .tag {
+    display: none;
+  }
+  .is-airport h1,
+  .route-end > b {
+    font-size: 27px;
+  }
+  .place-name {
+    font-size: 13px;
+  }
+  .metrics {
+    margin: 12px 0 5px;
+  }
+  .metrics b {
+    font-size: 19px;
+  }
+  .metrics > div {
+    gap: 3px;
+  }
+  .metrics > div + div:before {
+    height: 24px;
+  }
+  .panel-tabs button {
+    font-size: 12px;
+    padding: 9px 0;
+  }
+  .panel-foot {
+    padding: 7px 14px;
+    font-size: 10px;
+  }
+  .dest-options {
+    padding-top: 7px;
+    padding-bottom: 4px;
+  }
+  .dest-row {
+    min-height: 39px;
+  }
+  .map-controls {
+    top: 51%;
+  }
+  .map-controls button {
+    width: 34px;
+    height: 34px;
+  }
+  .tool-group button {
+    width: 32px;
+  }
+  .layer-sample {
+    width: 48px;
+    height: 28px;
+  }
+  .map-modes {
+    gap: 6px;
+  }
+  .map-modes .stop-switch {
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+  .day-dots span {
+    width: 12px;
+  }
+  .flight-summary {
+    padding: 10px 8px;
+  }
+}
+@media (max-width: 760px), (max-width: 880px) and (orientation: portrait) {
+  :root {
+    --header: 112px;
+    --gutter: 14px;
+    --pad: 18px;
+    --sheet: clamp(248px, 37dvh, 350px);
+  }
+  .app.snap-mini {
+    --sheet: 100px;
+  }
+  .app.snap-large {
+    --sheet: calc(100% - 12px);
+  }
+  .topbar {
+    display: grid;
+    grid-template-columns: 1fr auto auto auto;
+    grid-template-rows: 53px 43px;
+    gap: 1px 12px;
+    padding: 0 var(--gutter) 10px;
+    align-content: start;
+  }
+  .brand {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+    font-size: 20px;
+    gap: 7px;
+    letter-spacing: -0.65px;
+  }
+  .brand img {
+    width: 32px;
+    height: 32px;
+  }
+  .topnav {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    gap: 14px;
+  }
+  .topnav button {
+    font-size: 12px;
+    padding: 0;
+    gap: 5px;
+  }
+  .topnav button svg {
+    width: 17px;
+    height: 17px;
+  }
+  .topnav .current {
+    display: none;
+  }
+  .language {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .language-toggle {
+    gap: 4px;
+    font-size: 12px;
+  }
+  .language-toggle svg:last-child {
+    display: none;
+  }
+  .language-options {
+    top: calc(100% - 4px);
+    z-index: 20;
+  }
+  .topbar .help {
+    grid-column: 4;
+    grid-row: 1;
+    margin: 0 -6px 0 -5px;
+  }
+  .search {
+    grid-column: 1/-1;
+    grid-row: 2;
+    width: 100%;
+  }
+  .search-field {
+    height: 41px;
+    border-radius: 10px;
+    padding: 0 12px;
+  }
+  .search-field input {
+    font-size: 16px;
+  }
+  .search-field input::placeholder {
+    font-size: 13px;
+  }
+  .search-dropdown {
+    width: 100%;
+    max-height: min(62dvh, 445px);
+    padding: 7px;
+    top: calc(100% + 6px);
+  }
+  .search-dropdown li {
+    gap: 10px;
+  }
+  .search-heading {
+    padding-right: 2px;
+  }
+  .result-main strong {
+    font-size: 13px;
+  }
+  .search-dropdown li > svg:last-child {
+    display: none;
+  }
+  .local-badge {
+    display: none;
+  }
+  .map-frame,
+  .selected .map-frame {
+    inset: 45px 9px 28px 9px;
+  }
+  .selected .map-frame {
+    bottom: calc(var(--sheet) + 14px);
+  }
+  .map-modes {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    left: var(--gutter);
+    right: var(--gutter);
+    top: 10px;
+    pointer-events: none;
+  }
+  .map-modes > * {
+    pointer-events: auto;
+  }
+  .map-switch {
+    padding: 3px;
+    border-radius: 10px;
+  }
+  .map-switch button {
+    font-size: 12px;
+    min-height: 28px;
+    font-weight: 620;
+    border-radius: 7px;
+    padding: 1px 9px;
+  }
+  .map-switch svg {
+    width: 14px;
+    height: 14px;
+  }
+  .map-modes .stop-switch {
+    font-size: 11.5px;
+    padding: 9px 11px;
+  }
+  .map-controls {
+    right: 10px;
+    top: auto;
+    bottom: 54px;
+    transform: none;
+    gap: 6px;
+  }
+  .selected .map-controls {
+    bottom: calc(var(--sheet) + 14px);
+  }
+  .map-controls .glass {
+    border-radius: 9px;
+  }
+  .map-controls button {
+    height: 34px;
+    width: 35px;
+  }
+  .map-controls button svg {
+    width: 16px;
+    height: 16px;
+  }
+  .tool-group button {
+    width: 33px;
+  }
+  .map-controls .full-screen {
+    display: none;
+  }
+  .layer-button {
+    left: 12px;
+    bottom: 54px;
+    right: auto;
+    gap: 4px;
+    font-size: 10px;
+    padding: 3px 3px 5px;
+    border-radius: 10px;
+  }
+  .selected .layer-button {
+    bottom: calc(var(--sheet) + 14px);
+  }
+  .layer-sample {
+    width: 53px;
+    height: 32px;
+    padding: 4px;
+    border-radius: 7px;
+  }
+  .layer-sample svg {
+    width: 13px;
+    height: 13px;
+  }
+  .map-credit {
+    display: none;
+  }
+  .legend {
+    bottom: 15px;
+    gap: 14px;
+    font-size: 11px;
+  }
+  .selected .legend {
+    display: none;
+  }
+  .return-button {
+    top: 55px;
+    left: var(--gutter);
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+  .track-pill {
+    top: auto;
+    bottom: calc(var(--sheet) + 15px);
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 9px 11px;
+    white-space: nowrap;
+    font-size: 10px;
+  }
+  .panel {
+    border-radius: 20px 20px 0 0;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: calc(var(--sheet) + env(safe-area-inset-bottom));
+    padding-bottom: env(safe-area-inset-bottom);
+    border-bottom: 0;
+    max-height: 100%;
+    background: linear-gradient(135deg, #102337, #0c1727 48%);
+    box-shadow: 0 -12px 40px #00000042;
+  }
+  .sheet-handle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 16px;
+    touch-action: none;
+    cursor: ns-resize;
+    position: relative;
+  }
+  .sheet-handle i {
+    width: 40px;
+    height: 4px;
+    border-radius: 4px;
+    background: #43556a;
+  }
+  .sheet-expand {
+    display: flex;
+  }
+  .panel-top {
+    min-height: 29px;
+    margin: 0 -5px 0 0;
+    gap: 6px;
+  }
+  .panel-top .icon-button {
+    height: 29px;
+    width: 31px;
+  }
+  .panel-cover {
+    padding-top: 0;
+  }
+  .place-toggle,
+  .back {
+    font-size: 12px;
+  }
+  .identity {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-top: 4px;
+  }
+  .iata-line {
+    gap: 7px;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+  }
+  .is-airport .iata-line h1 {
+    white-space: nowrap;
+    word-break: normal;
+  }
+  .is-airport .place-name {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .iata-line h1 {
+    font-size: 22px;
+    letter-spacing: -0.4px;
+  }
+  .is-airport h1 {
+    font-size: 31px;
+    letter-spacing: -1.1px;
+    margin-right: 1px;
+  }
+  .tag {
+    font-size: 10.5px;
+    line-height: 19px;
+    padding: 0 6px;
+  }
+  .grade {
+    display: none;
+  }
+  .place-name {
+    font-size: 14px;
+    margin: 2px 0 0;
+    line-height: 1.35;
+  }
+  .metrics {
+    margin: 13px 0 4px;
+  }
+  .metrics b {
+    font-size: 20px;
+  }
+  .metrics span {
+    font-size: 11px;
+  }
+  .metrics > div {
+    gap: 3px;
+  }
+  .metrics > div + div:before {
+    height: 26px;
+  }
+  .panel-tabs {
+    gap: 24px;
+    justify-content: flex-start;
+  }
+  .panel-tabs button {
+    padding: 11px 1px;
+    font-size: 12.5px;
+  }
+  .panel-foot {
+    display: none;
+  }
+  .dest-options {
+    padding: 10px var(--pad) 6px;
+  }
+  .dest-row {
+    min-height: 45px;
+  }
+  .place-options {
+    max-height: calc(var(--sheet) - 63px);
+    width: min(83vw, 310px);
+  }
+  .place-menu .dropdown {
+    z-index: 15;
+  }
+  .snap-large .panel-foot {
+    display: flex;
+  }
+  .snap-large .panel {
+    z-index: 8;
+  }
+  .snap-large .map-controls,
+  .snap-large .layer-button,
+  .snap-large .map-modes,
+  .snap-large .track-pill {
+    display: none;
+  }
+  .snap-large .map-frame {
+    inset: 40px 0 10px;
+  }
+  .snap-large .panel-cover .identity {
+    margin-top: 6px;
+  }
+  .snap-large .metrics {
+    margin: 15px 0 8px;
+  }
+  .snap-large .metrics b {
+    font-size: 22px;
+  }
+  .snap-large .grade {
+    display: inline-block;
+  }
+  .snap-mini .identity,
+  .snap-mini .metrics,
+  .snap-mini .panel-content,
+  .snap-mini .panel-tabs,
+  .snap-mini .route-heading {
+    display: none;
+  }
+  .snap-mini .mini-head {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 19px;
+    font-weight: 720;
+    min-height: 41px;
+  }
+  .snap-mini .mini-head span {
+    font-weight: 530;
+    font-size: 14px;
+  }
+  .snap-mini .place-menu {
+    position: static;
+  }
+  .snap-mini .place-options {
+    top: auto;
+    bottom: 5px;
+    left: 10px;
+    max-height: 80px;
+  }
+  .route-heading {
+    margin: 5px 0 0;
+  }
+  .route-end > b {
+    font-size: 27px;
+    letter-spacing: -0.75px;
+  }
+  .route-end > span {
+    font-size: 12px;
+    margin-top: 5px;
+  }
+  .route-heading + .metrics {
+    margin: 12px 0 6px;
+  }
+  .swap-route {
+    width: 31px;
+    height: 31px;
+    margin: 0;
+  }
+  .interior {
+    padding-top: 14px;
+  }
+  .modal {
+    width: 96vw;
+    max-height: 94dvh;
+    border-radius: 16px;
+  }
+  .modal-head {
+    padding: 13px 15px 12px;
+  }
+  .modal-head h2 {
+    font-size: 17px;
+  }
+  .modal-body {
+    padding: 16px;
+  }
+  .compare-editor {
+    display: grid;
+    grid-template-columns: 1fr 34px;
+    gap: 7px;
+  }
+  .compare-editor > .icon-button {
+    grid-row: 1;
+    grid-column: 2;
+    transform: rotate(90deg);
+  }
+  .compare-editor .primary-button {
+    font-size: 0;
+    gap: 0;
+    padding: 0;
+  }
+  .control-field {
+    height: 38px;
+  }
+  .control-field input {
+    font-size: 16px;
+  }
+  .control-field input::placeholder {
+    font-size: 12px;
+  }
+  .compare-options {
+    left: 0;
+    min-width: 100%;
+    max-height: 210px;
+  }
+  .compare-toolbar {
+    gap: 10px;
+    margin: 13px 0;
+  }
+  .compare-toolbar .period {
+    width: auto;
+  }
+  .compare-toolbar .period button {
+    font-size: 11.5px;
+    padding: 4px 8px;
+  }
+  .compare-toolbar .stop-switch {
+    font-size: 11px;
+  }
+  .compare-toolbar > .segments.small {
+    margin-left: 0;
+  }
+  .compare-names {
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .compare-names button:first-child {
+    font-size: 13px;
+    max-width: 66%;
+    gap: 4px;
+    line-height: 1.45;
+  }
+  .compare-names button:first-child svg:last-child {
+    display: none;
+  }
+  .compare-names strong {
+    font-size: 17px;
+  }
+  .compare-names small {
+    font-size: 10px;
+  }
+  .compare-names > span:not(.spacer) {
+    order: 5;
+    width: 100%;
+    font-size: 11px;
+  }
+  .compare-row .body-values {
+    gap: 7px 10px;
+  }
+  .compare-row .body-values > span {
+    font-size: 11px;
+  }
+  .compare-row .body-values .spacer {
+    display: none;
+  }
+  .compare-row .body-values > span:last-child {
+    margin-left: auto;
+  }
+  .compare-date {
+    margin-top: 8px;
+  }
+  .panel .inline-search input {
+    font-size: 16px;
+  }
+  .panel .inline-search input::placeholder {
+    font-size: 12px;
+  }
+}
+@media (min-width: 570px) and (max-width: 880px) and (orientation: portrait) {
+  :root {
+    --header: 68px;
+    --gutter: 20px;
+    --sheet: 33dvh;
+    --pad: 24px;
+  }
+  .topbar {
+    display: flex;
+    padding: 0 var(--gutter);
+    gap: 14px;
+  }
+  .search {
+    width: 38%;
+    margin-left: auto;
+  }
+  .search-dropdown {
+    width: min(425px, 78vw);
+  }
+  .panel {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    width: auto;
+    border-radius: 20px;
+    border-bottom: 1px solid var(--line);
+  }
+  .map-controls {
+    right: 20px;
+  }
+  .selected .layer-button,
+  .selected .map-controls {
+    bottom: calc(var(--sheet) + 27px);
+  }
+  .panel-cover {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+  }
+  .panel-top {
+    grid-row: 1;
+    grid-column: 1/-1;
+  }
+  .identity,
+  .route-heading {
+    grid-row: 2;
+    grid-column: 1;
+  }
+  .metrics {
+    grid-row: 2;
+    grid-column: 2;
+    margin: 0;
+  }
+  .route-heading + .metrics {
+    margin: 0 0 0 27px;
+  }
+  .route-end > b {
+    font-size: 24px;
+  }
+  .panel-tabs {
+    padding-top: 5px;
+  }
+  .dest-row {
+    min-height: 48px;
+  }
+  .snap-mini .mini-head {
+    grid-column: 1/-1;
+  }
+  .search-field input::placeholder {
+    font-size: 12px;
+  }
+}
+@media (max-width: 380px) and (orientation: portrait) {
+  :root {
+    --pad: 14px;
+    --gutter: 11px;
+    --sheet: clamp(260px, 39dvh, 286px);
+  }
+  .brand {
+    font-size: 18px;
+    gap: 5px;
+  }
+  .topbar {
+    gap: 0 9px;
+  }
+  .language-toggle span {
+    display: none;
+  }
+  .dest-options {
+    gap: 0;
+  }
+  .dest-options .segments button {
+    padding: 4px 8px;
+  }
+  .day-dots span {
+    width: 12px;
+  }
+  .flight-summary {
+    padding: 10px;
+  }
+  .flight-times b {
+    font-size: 14px;
+  }
+  .tag {
+    display: none;
+  }
+  .metrics b {
+    font-size: 18px;
+  }
+  .panel-tabs {
+    gap: 18px;
+  }
+  .panel-tabs button {
+    padding: 9px 0;
+  }
+  .dest-secondary {
+    font-size: 10px;
+  }
+  .compare-row .body-values > span:last-child {
+    margin: 0;
+  }
+}
+@media (max-height: 640px) and (orientation: portrait) {
+  :root {
+    --header: 99px;
+  }
+  .topbar {
+    grid-template-rows: 45px 40px;
+    padding-bottom: 7px;
+  }
+  .selected .map-frame {
+    inset: 40px 6px calc(var(--sheet) + 7px);
+  }
+  .snap-large .panel-foot {
+    min-height: 30px;
+  }
+  .snap-large .panel-content {
+    scroll-padding: 8px;
+  }
+  .compare-toolbar .period {
+    width: 100%;
+  }
+  .compare-toolbar .period button {
+    padding: 4px 2px;
+  }
+}
+@media (max-height: 550px) and (orientation: landscape) {
+  :root {
+    --header: 49px;
+    --panel-size: clamp(253px, 37vw, 300px);
+    --pad: 12px;
+    --gutter: 10px;
+  }
+  .topbar {
+    display: flex;
+    padding: 0 12px;
+    gap: 12px;
+  }
+  .topbar .brand {
+    font-size: 18px;
+    gap: 4px;
+  }
+  .brand img {
+    height: 29px;
+    width: 29px;
+  }
+  .topnav .current {
+    display: none;
+  }
+  .topnav button {
+    font-size: 12px;
+  }
+  .search-field {
+    height: 33px;
+    padding: 0 8px;
+  }
+  .search {
+    width: 36%;
+  }
+  .language-toggle span,
+  .language-toggle svg:last-child {
+    display: none;
+  }
+  .search-field input::placeholder {
+    font-size: 11px;
+  }
+  .search-dropdown {
+    width: min(410px, 75vw);
+    max-height: 73dvh;
+  }
+  .panel,
+  .snap-large .panel {
+    top: 9px;
+    left: 10px;
+    right: auto;
+    bottom: 10px;
+    width: var(--panel-size);
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    border-radius: 13px;
+    padding-bottom: 0;
+  }
+  .panel-cover {
+    padding-top: 6px;
+  }
+  .panel-content,
+  .destinations,
+  .list-scroll,
+  .airport-set,
+  .runway-info {
+    flex: none;
+    min-height: auto;
+    overflow: visible;
+  }
+  .panel-foot,
+  .snap-large .panel-foot,
+  .sheet-expand,
+  .sheet-handle,
+  .map-credit,
+  .legend {
+    display: none;
+  }
+  .map-frame,
+  .selected .map-frame,
+  .snap-large .map-frame {
+    inset: 4px 42px 5px calc(var(--panel-size) + 18px);
+  }
+  .app:not(.selected) .map-frame {
+    left: 42px;
+  }
+  .map-controls,
+  .snap-large .map-controls,
+  .selected .map-controls {
+    display: flex;
+    bottom: 50%;
+    transform: translateY(50%);
+    gap: 5px;
+    right: 9px;
+  }
+  .map-controls button {
+    width: 32px;
+    height: 31px;
+  }
+  .tool-group button {
+    width: 30px;
+  }
+  .map-controls .full-screen {
+    display: none;
+  }
+  .map-modes,
+  .snap-large .map-modes {
+    top: 8px;
+    left: calc(var(--panel-size) + 19px);
+    right: 10px;
+    flex-direction: row;
+    justify-content: space-between;
+    display: flex;
+  }
+  .map-switch button {
+    min-height: 23px;
+    padding: 2px 7px;
+    font-size: 11px;
+  }
+  .map-modes .stop-switch {
+    padding: 6px 8px;
+  }
+  .selected .layer-button,
+  .layer-button,
+  .snap-large .layer-button {
+    display: flex;
+    right: 10px;
+    left: auto;
+    bottom: 8px;
+  }
+  .layer-sample {
+    width: 45px;
+    height: 24px;
+  }
+  .layer-button {
+    font-size: 10px;
+  }
+  .is-airport h1 {
+    font-size: 24px;
+  }
+  .metrics {
+    margin: 8px 0 3px;
+  }
+  .metrics span {
+    font-size: 10.5px;
+  }
+  .place-name {
+    font-size: 12px;
+  }
+  .place-options {
+    max-height: 150px;
+    width: 225px;
+  }
+  .dest-options .segments button {
+    padding: 3px 5px;
+    font-size: 11px;
+  }
+  .panel-tabs {
+    gap: 10px;
+  }
+  .panel-tabs button {
+    font-size: 12px;
+  }
+  .day-dots {
+    gap: 1px;
+  }
+  .day-dots span {
+    width: 11px;
+  }
+  .flight-times b {
+    font-size: 13px;
+  }
+  .modal {
+    max-height: 91dvh;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

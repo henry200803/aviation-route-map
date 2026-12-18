@@ -1,0 +1,95 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "TPE-ONT": {"title":"FlyTeam · TPE–ONT · December 2026","url":"https://flyteam.jp/en/airline_route/tpe_ont/flight_schedule/2026/12"},
+    "ONT-TPE": {"title":"FlyTeam · ONT–TPE · December 2026","url":"https://flyteam.jp/en/airline_route/ont_tpe/flight_schedule/2026/12"},
+    "TPE-ORD": {"title":"FlyTeam · TPE–ORD · December 2026","url":"https://flyteam.jp/en/airline_route/tpe_ord/flight_schedule/2026/12"},
+    "ORD-TPE": {"title":"FlyTeam · ORD–TPE · December 2026","url":"https://flyteam.jp/en/airline_route/ord_tpe/flight_schedule/2026/12"},
+    "TPE-PHX": {"title":"FlyTeam · TPE–PHX · December 2026","url":"https://flyteam.jp/en/airline_route/tpe_phx/flight_schedule/2026/12"},
+    "PHX-TPE": {"title":"FlyTeam · PHX–TPE · December 2026","url":"https://flyteam.jp/en/airline_route/phx_tpe/flight_schedule/2026/12"},
+    "ONT": {"title":"STARLUX · JX10 / JX9 · Ontario","url":"https://www.starlux-airlines.com/en-CZ/about-us/media-center/news/2025/202506031"},
+    "PHX": {"title":"Phoenix Sky Harbor · China Airlines · 14 Dec 2026","url":"https://www.skyharbor.com/about-phx/news-media/phx-check-in/2026/december-2026/celebrating-an-electric-first-year-with-china-airlines/"},
+    "CI": {"title":"China Airlines · CI36 / CI35 · Phoenix","url":"https://www.china-airlines.com/sea/id/about-china-airlines/media/news/20250919.html"},
+    "BR": {"title":"EVA Air · BR56 / BR55 · Chicago","url":"https://www.evaair.com/en-us/fly-prepare/flying-with-eva/hello-kitty-jet/"},
+    "CI24-14": {"title":"FlightStats · CI24 · 14 Dec 2026","url":"https://www.flightstats.com/v2/flight-tracker/CI/24?date=14&flightId=1424957410&month=12&year=2026"},
+    "CI24-19": {"title":"FlightStats · CI24 · 19 Dec 2026","url":"https://www.flightstats.com/v2/flight-tracker/CI/24?date=19&flightId=1425810320&month=12&year=2026"},
+    "CI35-18": {"title":"FlightStats · CI35 · 18 Dec 2026","url":"https://www.flightstats.com/v2/flight-tracker/CI/35?date=18&flightId=1425629295&month=12&year=2026"},
+    "CI36-18": {"title":"FlightStats · CI36 · 18 Dec 2026","url":"https://www.flightstats.com/v2/flight-tracker/CI/36?date=18&flightId=1425629291&month=12&year=2026"},
+    "BR55-16": {"title":"FlightStats · BR55 · 16 Dec 2026","url":"https://www.flightstats.com/v2/flight-tracker/BR/55?date=16&flightId=1425299640&month=12&year=2026"},
+    "BR56-18": {"title":"FlightStats · BR56 · 18 Dec 2026","url":"https://www.flightstats.com/v2/flight-tracker/BR/56?date=18&flightId=1425626700&month=12&year=2026"},
+    "JX26-14": {"title":"Flightradar24 · JX26 · 14 Dec 2026","url":"https://www.flightradar24.com/data/playback/42fa8eac"},
+    "JX-PHX": {"title":"AeroRoutes · STARLUX · A359 to Phoenix from 1 Dec 2026","url":"https://www.aeroroutes.com/eng/260930-jxnw26us"},
+    "JX9": {"title":"Flight.info · JX9","url":"https://www.flight.info/JX9"},
+    "JX10": {"title":"Flight.info · JX10","url":"https://www.flight.info/JX10"},
+    "JX25": {"title":"Flight.info · JX25","url":"https://www.flight.info/JX25"},
+    "JX26": {"title":"Flight.info · JX26","url":"https://www.flight.info/JX26"},
+    "CI23": {"title":"Flight.info · CI23","url":"https://www.flight.info/CI23"},
+    "CI24": {"title":"Flight.info · CI24","url":"https://www.flight.info/CI24"},
+    "CI35": {"title":"Flight.info · CI35","url":"https://www.flight.info/CI35"},
+    "CI36": {"title":"Flight.info · CI36","url":"https://www.flight.info/CI36"},
+    "BR55": {"title":"Flight.info · BR55","url":"https://www.flight.info/BR55"},
+    "BR56": {"title":"Flight.info · BR56","url":"https://www.flight.info/BR56"}
+  },
+  "routes": [
+    {
+      "from": "TPE",
+      "to": "ONT",
+      "complete": true,
+      "sources": ["TPE-ONT","ONT","JX10","CI24","CI24-14","CI24-19"],
+      "flights": [
+        {"airline":"JX","number":"JX10","days":"12356","type":"A359","departs":"20:30","arrives":"15:55","arrivalDay":0},
+        {"airline":"CI","number":"CI24","days":"135","type":"B77W","departs":"21:35","arrives":"17:05","arrivalDay":0},
+        {"airline":"CI","number":"CI24","days":"2467","type":"A359","departs":"21:35","arrives":"17:05","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "ONT",
+      "to": "TPE",
+      "complete": true,
+      "sources": ["ONT-TPE","ONT","JX9","CI23"],
+      "flights": [
+        {"airline":"JX","number":"JX9","days":"12356","type":"A359","departs":"21:45","arrives":"04:30","arrivalDay":2},
+        {"airline":"CI","number":"CI23","days":"135","type":"B77W","departs":"22:50","arrives":"05:30","arrivalDay":2},
+        {"airline":"CI","number":"CI23","days":"2467","type":"A359","departs":"22:50","arrives":"05:30","arrivalDay":2}
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "ORD",
+      "complete": true,
+      "sources": ["TPE-ORD","BR","BR56","BR56-18"],
+      "flights": [
+        {"airline":"BR","number":"BR56","days":"1234567","type":"B77W","departs":"20:00","arrives":"19:35","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "ORD",
+      "to": "TPE",
+      "complete": true,
+      "sources": ["ORD-TPE","BR","BR55","BR55-16"],
+      "flights": [
+        {"airline":"BR","number":"BR55","days":"1234567","type":"B77W","departs":"23:30","arrives":"05:25","arrivalDay":2}
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "PHX",
+      "complete": true,
+      "sources": ["TPE-PHX","PHX","CI","JX26","CI36","CI36-18","JX26-14","JX-PHX"],
+      "flights": [
+        {"airline":"CI","number":"CI36","days":"357","type":"A359","departs":"16:30","arrives":"13:35","arrivalDay":0},
+        {"airline":"JX","number":"JX26","days":"12467","type":"A359","departs":"20:45","arrives":"17:55","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PHX",
+      "to": "TPE",
+      "complete": true,
+      "sources": ["PHX-TPE","PHX","CI35-18","JX25","CI35","JX-PHX"],
+      "flights": [
+        {"airline":"JX","number":"JX25","days":"12467","type":"A359","departs":"22:55","arrives":"04:55","arrivalDay":2},
+        {"airline":"CI","number":"CI35","days":"357","type":"A359","departs":"23:10","arrives":"05:30","arrivalDay":2}
+      ]
+    }
+  ]
+}

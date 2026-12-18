@@ -1,0 +1,14 @@
+{
+  "start": "2026-08-31",
+  "end": "2026-10-25",
+  "weeks": 8,
+  "source": "https://www.transtats.bts.gov/DL_SelectFields.aspx?QO_fu146_anzr=&gnoyr_VQ=FGK",
+  "title": "US DOT BTS · On-Time Performance + MrAirspace · Q3 2026",
+  "license": "ODbL-1.0",
+  "networkDate": "2026-12-18",
+  "digests": {
+    "2026_8": "d58c747bec1014eb70e0ad3236e1fb3a66c0697d5f1ba8a3007f6f8d8cbeeba4",
+    "2026_9": "50c9121a8334e4bd83d8470418fc9c0f621471ff15385d3e86e028a00eae3d2f",
+    "2026_10": "d517456a856e7fa7851cca0bed8ff91e4a9d8fb7fdc750dbc498c60b1f128f98"
+  }
+}

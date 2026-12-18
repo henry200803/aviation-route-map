@@ -1,0 +1,78 @@
+{
+  "week": "2026-12-14",
+  "archives": [
+    {
+      "date": "2026-12-13",
+      "through": "2026-12-13",
+      "prefixBytes": 131072,
+      "prefixSha256": "35d104d63b8399eaf5099cf447352e5acde0cd9ae1d03bfd4b4d5ef519304fa8",
+      "referenceRows": {
+        "2026-12-13": 2997
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "through": "2026-12-14",
+      "prefixBytes": 131072,
+      "prefixSha256": "557a9e9c31325f3a5e5b04fd96c9698783cc7a8dbf5bbc2ff11f9619c3e695e8",
+      "referenceRows": {
+        "2026-12-14": 3179
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "through": "2026-12-15",
+      "prefixBytes": 131072,
+      "prefixSha256": "0557c74809a6155114927c2356a3392140629ca1ee0cf527400441e5b7be2180",
+      "referenceRows": {
+        "2026-12-15": 3136
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "through": "2026-12-16",
+      "prefixBytes": 131072,
+      "prefixSha256": "f1982f20c0c71aff701eafaab8eea36958d2597fa86881980f95cd6a0727d6b0",
+      "referenceRows": {
+        "2026-12-16": 3131
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "through": "2026-12-17",
+      "prefixBytes": 131072,
+      "prefixSha256": "21a9fe061c71ae59bddb33d65a9982109b0fd2fd5521c941f01ce0e574949ed2",
+      "referenceRows": {
+        "2026-12-17": 3163
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "through": "2026-12-21",
+      "prefixBytes": 262144,
+      "prefixSha256": "9c6f2c7de2a5c63e18c89274a54a7155933ed4df9d8c7f8f86ad0d7d42daba22",
+      "referenceRows": {
+        "2026-12-18": 3216,
+        "2026-12-19": 3100,
+        "2026-12-20": 3050,
+        "2026-12-21": 3228
+      }
+    }
+  ],
+  "directories": {
+    "operators.csv": {
+      "asOf": "2026-12-18",
+      "path": "cia/cias.csv",
+      "file": "cias.csv",
+      "bytes": 3641,
+      "sha256": "bb1fda324c24f45617f19d7d64128abf923501217e452dc3cc73d76560065c16"
+    },
+    "airports.csv": {
+      "asOf": "2026-12-18",
+      "path": "aerodromo/aerodromos.csv",
+      "file": "aerodromos.csv",
+      "bytes": 899674,
+      "sha256": "0f29a73bf481d6e00fc3164474bc8b1f3fd779d5651c89dd62073b7a6652c0c6"
+    }
+  }
+}

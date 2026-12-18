@@ -1,0 +1,3287 @@
+{
+  "AAR": {
+    "archivedApproaches": [
+      {
+        "end": "28L",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ADB": {
+    "archivedApproaches": [
+      {
+        "end": "34R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "AKL": {
+    "archivedApproaches": [
+      {
+        "end": "23L",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "AMS": {
+    "archivedApproaches": [
+      {
+        "end": "06",
+        "category": "CAT III"
+      },
+      {
+        "end": "18C",
+        "category": "CAT III"
+      },
+      {
+        "end": "18R",
+        "category": "CAT III"
+      },
+      {
+        "end": "27",
+        "category": "CAT III"
+      },
+      {
+        "end": "36C",
+        "category": "CAT III"
+      },
+      {
+        "end": "36R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "AOJ": {
+    "archivedApproaches": [
+      {
+        "end": "24",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ARN": {
+    "archivedApproaches": [
+      {
+        "end": "01L",
+        "category": "CAT III"
+      },
+      {
+        "end": "01R",
+        "category": "CAT III"
+      },
+      {
+        "end": "19L",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ASB": {
+    "archivedApproaches": [
+      {
+        "end": "11L",
+        "category": "CAT II"
+      },
+      {
+        "end": "11R",
+        "category": "CAT II"
+      },
+      {
+        "end": "29L",
+        "category": "CAT II"
+      },
+      {
+        "end": "29R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ATH": {
+    "archivedApproaches": [
+      {
+        "end": "03L",
+        "category": "CAT II"
+      },
+      {
+        "end": "03R",
+        "category": "CAT II"
+      },
+      {
+        "end": "21L",
+        "category": "CAT II"
+      },
+      {
+        "end": "21R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ATQ": {
+    "archivedApproaches": [
+      {
+        "end": "34",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "AUH": {
+    "archivedApproaches": [
+      {
+        "end": "13L",
+        "category": "CAT III"
+      },
+      {
+        "end": "31L",
+        "category": "CAT III"
+      },
+      {
+        "end": "31R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "AYT": {
+    "archivedApproaches": [
+      {
+        "end": "36R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BBU": {
+    "archivedApproaches": [
+      {
+        "end": "07",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BCN": {
+    "archivedApproaches": [
+      {
+        "end": "06L",
+        "category": "CAT III"
+      },
+      {
+        "end": "06R",
+        "category": "CAT III"
+      },
+      {
+        "end": "24L",
+        "category": "CAT III"
+      },
+      {
+        "end": "24R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BER": {
+    "archivedApproaches": [
+      {
+        "end": "06L",
+        "category": "CAT III"
+      },
+      {
+        "end": "06R",
+        "category": "CAT III"
+      },
+      {
+        "end": "24L",
+        "category": "CAT III"
+      },
+      {
+        "end": "24R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BES": {
+    "archivedApproaches": [
+      {
+        "end": "25L",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BFS": {
+    "archivedApproaches": [
+      {
+        "end": "25",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BGY": {
+    "archivedApproaches": [
+      {
+        "end": "28",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BHX": {
+    "archivedApproaches": [
+      {
+        "end": "15",
+        "category": "CAT III"
+      },
+      {
+        "end": "33",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BKK": {
+    "archivedApproaches": [
+      {
+        "end": "01",
+        "category": "CAT II"
+      },
+      {
+        "end": "02R",
+        "category": "CAT II"
+      },
+      {
+        "end": "19",
+        "category": "CAT II"
+      },
+      {
+        "end": "20L",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BLL": {
+    "archivedApproaches": [
+      {
+        "end": "09",
+        "category": "CAT III"
+      },
+      {
+        "end": "27",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BLQ": {
+    "archivedApproaches": [
+      {
+        "end": "12",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BLR": {
+    "archivedApproaches": [
+      {
+        "end": "09R",
+        "category": "CAT III"
+      },
+      {
+        "end": "27L",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BOD": {
+    "archivedApproaches": [
+      {
+        "end": "23",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BOG": {
+    "archivedApproaches": [
+      {
+        "end": "14L",
+        "category": "CAT III"
+      },
+      {
+        "end": "14R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BRS": {
+    "archivedApproaches": [
+      {
+        "end": "27",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BRU": {
+    "archivedApproaches": [
+      {
+        "end": "25L",
+        "category": "CAT III"
+      },
+      {
+        "end": "25R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BSL": {
+    "archivedApproaches": [
+      {
+        "end": "15",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BSZ": {
+    "archivedApproaches": [
+      {
+        "end": "07",
+        "category": "CAT II"
+      },
+      {
+        "end": "25",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BUD": {
+    "archivedApproaches": [
+      {
+        "end": "13L",
+        "category": "CAT II"
+      },
+      {
+        "end": "13R",
+        "category": "CAT III"
+      },
+      {
+        "end": "31L",
+        "category": "CAT II"
+      },
+      {
+        "end": "31R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CAI": {
+    "archivedApproaches": [
+      {
+        "end": "05C",
+        "category": "CAT II"
+      },
+      {
+        "end": "23C",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CBR": {
+    "archivedApproaches": [
+      {
+        "end": "35",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CCU": {
+    "archivedApproaches": [
+      {
+        "end": "01R",
+        "category": "CAT III"
+      },
+      {
+        "end": "19L",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CDG": {
+    "archivedApproaches": [
+      {
+        "end": "08L",
+        "category": "CAT III"
+      },
+      {
+        "end": "08R",
+        "category": "CAT III"
+      },
+      {
+        "end": "09L",
+        "category": "CAT III"
+      },
+      {
+        "end": "09R",
+        "category": "CAT III"
+      },
+      {
+        "end": "26L",
+        "category": "CAT III"
+      },
+      {
+        "end": "26R",
+        "category": "CAT III"
+      },
+      {
+        "end": "27L",
+        "category": "CAT III"
+      },
+      {
+        "end": "27R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CGN": {
+    "archivedApproaches": [
+      {
+        "end": "13L",
+        "category": "CAT III"
+      },
+      {
+        "end": "31R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CGO": {
+    "archivedApproaches": [
+      {
+        "end": "12L",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CPH": {
+    "archivedApproaches": [
+      {
+        "end": "04L",
+        "category": "CAT II"
+      },
+      {
+        "end": "22L",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CPT": {
+    "archivedApproaches": [
+      {
+        "end": "01",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CTS": {
+    "archivedApproaches": [
+      {
+        "end": "19R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CTU": {
+    "archivedApproaches": [
+      {
+        "end": "02L",
+        "category": "CAT II"
+      },
+      {
+        "end": "02R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CWB": {
+    "archivedApproaches": [
+      {
+        "end": "15",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DEL": {
+    "archivedApproaches": [
+      {
+        "end": "11R",
+        "category": "CAT III"
+      },
+      {
+        "end": "28",
+        "category": "CAT III"
+      },
+      {
+        "end": "29L",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DMK": {
+    "archivedApproaches": [
+      {
+        "end": "21R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DOH": {
+    "archivedApproaches": [
+      {
+        "end": "16L",
+        "category": "CAT III"
+      },
+      {
+        "end": "16R",
+        "category": "CAT III"
+      },
+      {
+        "end": "34L",
+        "category": "CAT III"
+      },
+      {
+        "end": "34R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DRS": {
+    "archivedApproaches": [
+      {
+        "end": "22",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DUB": {
+    "archivedApproaches": [
+      {
+        "end": "10R",
+        "category": "CAT III"
+      },
+      {
+        "end": "28L",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DUR": {
+    "archivedApproaches": [
+      {
+        "end": "06",
+        "category": "CAT II"
+      },
+      {
+        "end": "24",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DUS": {
+    "archivedApproaches": [
+      {
+        "end": "05R",
+        "category": "CAT III"
+      },
+      {
+        "end": "23L",
+        "category": "CAT III"
+      },
+      {
+        "end": "23R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DWC": {
+    "archivedApproaches": [
+      {
+        "end": "12",
+        "category": "CAT III"
+      },
+      {
+        "end": "30",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DXB": {
+    "archivedApproaches": [
+      {
+        "end": "12L",
+        "category": "CAT III"
+      },
+      {
+        "end": "12R",
+        "category": "CAT III"
+      },
+      {
+        "end": "30L",
+        "category": "CAT III"
+      },
+      {
+        "end": "30R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "EDI": {
+    "archivedApproaches": [
+      {
+        "end": "06",
+        "category": "CAT III"
+      },
+      {
+        "end": "24",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "EMA": {
+    "archivedApproaches": [
+      {
+        "end": "27",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "EZE": {
+    "archivedApproaches": [
+      {
+        "end": "11",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "FCO": {
+    "archivedApproaches": [
+      {
+        "end": "16L",
+        "category": "CAT III"
+      },
+      {
+        "end": "16R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "FRA": {
+    "archivedApproaches": [
+      {
+        "end": "07C",
+        "category": "CAT III"
+      },
+      {
+        "end": "07L",
+        "category": "CAT III"
+      },
+      {
+        "end": "07R",
+        "category": "CAT III"
+      },
+      {
+        "end": "25C",
+        "category": "CAT III"
+      },
+      {
+        "end": "25L",
+        "category": "CAT III"
+      },
+      {
+        "end": "25R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "GIG": {
+    "archivedApproaches": [
+      {
+        "end": "10",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "GLA": {
+    "archivedApproaches": [
+      {
+        "end": "05",
+        "category": "CAT III"
+      },
+      {
+        "end": "23",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "GMP": {
+    "archivedApproaches": [
+      {
+        "end": "14R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "GOT": {
+    "archivedApproaches": [
+      {
+        "end": "03",
+        "category": "CAT III"
+      },
+      {
+        "end": "21",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "GRU": {
+    "archivedApproaches": [
+      {
+        "end": "10L",
+        "category": "CAT II"
+      },
+      {
+        "end": "10R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "GRZ": {
+    "archivedApproaches": [
+      {
+        "end": "34C",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "GVA": {
+    "archivedApproaches": [
+      {
+        "end": "22",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "GYD": {
+    "archivedApproaches": [
+      {
+        "end": "16",
+        "category": "CAT III"
+      },
+      {
+        "end": "17",
+        "category": "CAT III"
+      },
+      {
+        "end": "35",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HAJ": {
+    "archivedApproaches": [
+      {
+        "end": "09L",
+        "category": "CAT III"
+      },
+      {
+        "end": "27R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HAM": {
+    "archivedApproaches": [
+      {
+        "end": "23",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HAN": {
+    "archivedApproaches": [
+      {
+        "end": "11R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HEL": {
+    "archivedApproaches": [
+      {
+        "end": "04L",
+        "category": "CAT III"
+      },
+      {
+        "end": "22L",
+        "category": "CAT II"
+      },
+      {
+        "end": "22R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HGH": {
+    "archivedApproaches": [
+      {
+        "end": "06",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HHN": {
+    "archivedApproaches": [
+      {
+        "end": "21",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HKG": {
+    "archivedApproaches": [
+      {
+        "end": "07C",
+        "category": "CAT II"
+      },
+      {
+        "end": "07L",
+        "category": "CAT III"
+      },
+      {
+        "end": "07R",
+        "category": "CAT II"
+      },
+      {
+        "end": "25C",
+        "category": "CAT III"
+      },
+      {
+        "end": "25L",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HND": {
+    "archivedApproaches": [
+      {
+        "end": "34R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ICN": {
+    "archivedApproaches": [
+      {
+        "end": "15L",
+        "category": "CAT III"
+      },
+      {
+        "end": "15R",
+        "category": "CAT III"
+      },
+      {
+        "end": "16L",
+        "category": "CAT III"
+      },
+      {
+        "end": "16R",
+        "category": "CAT III"
+      },
+      {
+        "end": "33L",
+        "category": "CAT III"
+      },
+      {
+        "end": "33R",
+        "category": "CAT III"
+      },
+      {
+        "end": "34L",
+        "category": "CAT III"
+      },
+      {
+        "end": "34R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ISB": {
+    "archivedApproaches": [
+      {
+        "end": "28L",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "IST": {
+    "archivedApproaches": [
+      {
+        "end": "16R",
+        "category": "CAT III"
+      },
+      {
+        "end": "17L",
+        "category": "CAT III"
+      },
+      {
+        "end": "18",
+        "category": "CAT III"
+      },
+      {
+        "end": "34L",
+        "category": "CAT III"
+      },
+      {
+        "end": "35R",
+        "category": "CAT III"
+      },
+      {
+        "end": "36",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "JAI": {
+    "archivedApproaches": [
+      {
+        "end": "26",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "KEF": {
+    "archivedApproaches": [
+      {
+        "end": "10",
+        "category": "CAT II"
+      },
+      {
+        "end": "19",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "KIX": {
+    "archivedApproaches": [
+      {
+        "end": "06L",
+        "category": "CAT II"
+      },
+      {
+        "end": "06R",
+        "category": "CAT II"
+      },
+      {
+        "end": "24L",
+        "category": "CAT II"
+      },
+      {
+        "end": "24R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "KMJ": {
+    "archivedApproaches": [
+      {
+        "end": "07",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "KSC": {
+    "archivedApproaches": [
+      {
+        "end": "01",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "KTW": {
+    "archivedApproaches": [
+      {
+        "end": "26",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "KWI": {
+    "archivedApproaches": [
+      {
+        "end": "15L",
+        "category": "CAT II"
+      },
+      {
+        "end": "15R",
+        "category": "CAT II"
+      },
+      {
+        "end": "33L",
+        "category": "CAT II"
+      },
+      {
+        "end": "33R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LED": {
+    "archivedApproaches": [
+      {
+        "end": "10L",
+        "category": "CAT II"
+      },
+      {
+        "end": "10R",
+        "category": "CAT II"
+      },
+      {
+        "end": "28R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LEJ": {
+    "archivedApproaches": [
+      {
+        "end": "08L",
+        "category": "CAT III"
+      },
+      {
+        "end": "08R",
+        "category": "CAT III"
+      },
+      {
+        "end": "26L",
+        "category": "CAT III"
+      },
+      {
+        "end": "26R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LGG": {
+    "archivedApproaches": [
+      {
+        "end": "04R",
+        "category": "CAT III"
+      },
+      {
+        "end": "22L",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LGW": {
+    "archivedApproaches": [
+      {
+        "end": "08R",
+        "category": "CAT III"
+      },
+      {
+        "end": "26L",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LHR": {
+    "archivedApproaches": [
+      {
+        "end": "09L",
+        "category": "CAT III"
+      },
+      {
+        "end": "09R",
+        "category": "CAT III"
+      },
+      {
+        "end": "27L",
+        "category": "CAT III"
+      },
+      {
+        "end": "27R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LIL": {
+    "archivedApproaches": [
+      {
+        "end": "26",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LIM": {
+    "archivedApproaches": [
+      {
+        "end": "16L",
+        "category": "CAT III"
+      },
+      {
+        "end": "16R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LIN": {
+    "archivedApproaches": [
+      {
+        "end": "35",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LJU": {
+    "archivedApproaches": [
+      {
+        "end": "30",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LKO": {
+    "archivedApproaches": [
+      {
+        "end": "27",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LTN": {
+    "archivedApproaches": [
+      {
+        "end": "07",
+        "category": "CAT III"
+      },
+      {
+        "end": "25",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LUX": {
+    "archivedApproaches": [
+      {
+        "end": "24",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LYS": {
+    "archivedApproaches": [
+      {
+        "end": "35L",
+        "category": "CAT III"
+      },
+      {
+        "end": "35R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MAD": {
+    "archivedApproaches": [
+      {
+        "end": "18L",
+        "category": "CAT III"
+      },
+      {
+        "end": "18R",
+        "category": "CAT III"
+      },
+      {
+        "end": "32L",
+        "category": "CAT III"
+      },
+      {
+        "end": "32R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MEL": {
+    "archivedApproaches": [
+      {
+        "end": "16",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MFM": {
+    "archivedApproaches": [
+      {
+        "end": "34",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MMX": {
+    "archivedApproaches": [
+      {
+        "end": "17",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MST": {
+    "archivedApproaches": [
+      {
+        "end": "21",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MUC": {
+    "archivedApproaches": [
+      {
+        "end": "08L",
+        "category": "CAT III"
+      },
+      {
+        "end": "08R",
+        "category": "CAT III"
+      },
+      {
+        "end": "26L",
+        "category": "CAT III"
+      },
+      {
+        "end": "26R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MXP": {
+    "archivedApproaches": [
+      {
+        "end": "35L",
+        "category": "CAT III"
+      },
+      {
+        "end": "35R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NCL": {
+    "archivedApproaches": [
+      {
+        "end": "07",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NGO": {
+    "archivedApproaches": [
+      {
+        "end": "18",
+        "category": "CAT II"
+      },
+      {
+        "end": "36",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NKG": {
+    "archivedApproaches": [
+      {
+        "end": "07",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NLU": {
+    "archivedApproaches": [
+      {
+        "end": "04C",
+        "category": "CAT III"
+      },
+      {
+        "end": "04L",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NQZ": {
+    "archivedApproaches": [
+      {
+        "end": "04",
+        "category": "CAT III"
+      },
+      {
+        "end": "22",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NRT": {
+    "archivedApproaches": [
+      {
+        "end": "16R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NUE": {
+    "archivedApproaches": [
+      {
+        "end": "28",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "OPO": {
+    "archivedApproaches": [
+      {
+        "end": "17",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ORK": {
+    "archivedApproaches": [
+      {
+        "end": "16",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ORY": {
+    "archivedApproaches": [
+      {
+        "end": "06",
+        "category": "CAT III"
+      },
+      {
+        "end": "24",
+        "category": "CAT III"
+      },
+      {
+        "end": "25",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "OSL": {
+    "archivedApproaches": [
+      {
+        "end": "01L",
+        "category": "CAT III"
+      },
+      {
+        "end": "01R",
+        "category": "CAT III"
+      },
+      {
+        "end": "19L",
+        "category": "CAT III"
+      },
+      {
+        "end": "19R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "OTP": {
+    "archivedApproaches": [
+      {
+        "end": "08L",
+        "category": "CAT II"
+      },
+      {
+        "end": "08R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "OVB": {
+    "archivedApproaches": [
+      {
+        "end": "16",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "PEK": {
+    "archivedApproaches": [
+      {
+        "end": "01",
+        "category": "CAT II"
+      },
+      {
+        "end": "36R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "PKC": {
+    "archivedApproaches": [
+      {
+        "end": "34L",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "PMI": {
+    "archivedApproaches": [
+      {
+        "end": "24L",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "POZ": {
+    "archivedApproaches": [
+      {
+        "end": "28",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "PRG": {
+    "archivedApproaches": [
+      {
+        "end": "24",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "PVG": {
+    "archivedApproaches": [
+      {
+        "end": "17L",
+        "category": "CAT II"
+      },
+      {
+        "end": "34L",
+        "category": "CAT III"
+      },
+      {
+        "end": "35R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "RIX": {
+    "archivedApproaches": [
+      {
+        "end": "18",
+        "category": "CAT II"
+      },
+      {
+        "end": "36",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "RVN": {
+    "archivedApproaches": [
+      {
+        "end": "21",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "RZE": {
+    "archivedApproaches": [
+      {
+        "end": "27",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "SCL": {
+    "archivedApproaches": [
+      {
+        "end": "17L",
+        "category": "CAT III"
+      },
+      {
+        "end": "17R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "SIN": {
+    "archivedApproaches": [
+      {
+        "end": "02L",
+        "category": "CAT II"
+      },
+      {
+        "end": "20C",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "SKG": {
+    "archivedApproaches": [
+      {
+        "end": "16",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "SOF": {
+    "archivedApproaches": [
+      {
+        "end": "27",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "STN": {
+    "archivedApproaches": [
+      {
+        "end": "04",
+        "category": "CAT III"
+      },
+      {
+        "end": "22",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "STR": {
+    "archivedApproaches": [
+      {
+        "end": "07",
+        "category": "CAT III"
+      },
+      {
+        "end": "25",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "SVO": {
+    "archivedApproaches": [
+      {
+        "end": "06R",
+        "category": "CAT III"
+      },
+      {
+        "end": "24R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "SYD": {
+    "archivedApproaches": [
+      {
+        "end": "16R",
+        "category": "CAT II"
+      },
+      {
+        "end": "34L",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "TAO": {
+    "archivedApproaches": [
+      {
+        "end": "16",
+        "category": "CAT II"
+      },
+      {
+        "end": "17",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "TLC": {
+    "archivedApproaches": [
+      {
+        "end": "15",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "TLS": {
+    "archivedApproaches": [
+      {
+        "end": "14R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "TPE": {
+    "archivedApproaches": [
+      {
+        "end": "05L",
+        "category": "CAT II"
+      },
+      {
+        "end": "05R",
+        "category": "CAT II"
+      },
+      {
+        "end": "23L",
+        "category": "CAT II"
+      },
+      {
+        "end": "23R",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "TRN": {
+    "archivedApproaches": [
+      {
+        "end": "36",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "UIO": {
+    "archivedApproaches": [
+      {
+        "end": "36",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "VCE": {
+    "archivedApproaches": [
+      {
+        "end": "04R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "VIE": {
+    "archivedApproaches": [
+      {
+        "end": "16",
+        "category": "CAT III"
+      },
+      {
+        "end": "29",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "VIT": {
+    "archivedApproaches": [
+      {
+        "end": "04",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "WAW": {
+    "archivedApproaches": [
+      {
+        "end": "11",
+        "category": "CAT II"
+      },
+      {
+        "end": "33",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "WRO": {
+    "archivedApproaches": [
+      {
+        "end": "29",
+        "category": "CAT II"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ZAZ": {
+    "archivedApproaches": [
+      {
+        "end": "30R",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ZRH": {
+    "archivedApproaches": [
+      {
+        "end": "14",
+        "category": "CAT III"
+      },
+      {
+        "end": "16",
+        "category": "CAT III"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FAA · C060 Foreign facilities · Pub 14 · 2025-06-06",
+        "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/foreign-facilities-approved-sa-category-i-and-category"
+      },
+      {
+        "title": "FAA · Foreign facility review discontinued · 2026-02-10",
+        "url": "https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs420/Guidance_for_Foreign_State_Instrument"
+      }
+    ],
+    "verified": "2026-12-18"
+  }
+}

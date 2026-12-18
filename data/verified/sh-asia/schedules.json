@@ -1,0 +1,833 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "ft-pvgsin": {
+      "title": "FlyTeam · PVG–SIN · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_sin/flight_schedule"
+    },
+    "df-pvgsin": {
+      "title": "DirectFlights · PVG–SIN",
+      "url": "https://www.directflights.com/PVG-SIN"
+    },
+    "sin-ca673": {
+      "title": "Changi Airport · CA673, 18 Dec 2026",
+      "url": "https://www.changiairport.com/en/fly/flight-information/arrivals/flight-detail.html?flight_id=CA673"
+    },
+    "ca673": {
+      "title": "AviationCN · Air China, 15–31 Dec 2026",
+      "url": "https://en.aviationcn.com/2026/12/06/air-china-shanghai-singapore-second-daily-en/"
+    },
+    "sq787": {
+      "title": "Singapore Airlines · 787-10",
+      "url": "https://www.singaporeair.com/en_UK/sg/flying-withus/our-story/our-fleet/boeing-787-10/"
+    },
+    "fr-sq825": {
+      "title": "Flightradar24 · SQ825",
+      "url": "https://www.flightradar24.com/data/flights/sq825"
+    },
+    "mu565": {
+      "title": "Flightradar24 · MU565, 15 Dec 2026",
+      "url": "https://www.flightradar24.com/data/playback/42fd120f"
+    },
+    "ft-pvghkg": {
+      "title": "FlyTeam · PVG–HKG · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_hkg/flight_schedule"
+    },
+    "hk": {
+      "title": "Airport Authority Hong Kong · Historical passenger arrivals",
+      "url": "https://data.gov.hk/en-data/dataset/aahk-team1-flight-info/resource/8f41b55c-a2ef-4963-bb25-96d8b21f3db4"
+    },
+    "fr-cx303": {
+      "title": "Flightradar24 · CX303",
+      "url": "https://www.flightradar24.com/data/flights/cx303"
+    },
+    "fr-cx365": {
+      "title": "Flightradar24 · CX365",
+      "url": "https://www.flightradar24.com/data/flights/cx365"
+    },
+    "cx361": {
+      "title": "Flightradar24 · CX361, Dec 2026",
+      "url": "https://www.flightradar24.com/data/flights/cx361/schedules/5901476941"
+    },
+    "ft-shahkg": {
+      "title": "FlyTeam · SHA–HKG · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/sha_hkg/flight_schedule"
+    },
+    "df-shahkg": {
+      "title": "DirectFlights · SHA–HKG",
+      "url": "https://www.directflights.com/SHA-HKG"
+    },
+    "ft-pvgmfm": {
+      "title": "FlyTeam · PVG–MFM · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_mfm/flight_schedule"
+    },
+    "mfm": {
+      "title": "Macau International Airport · Arrivals timetable",
+      "url": "https://www.macau-airport.com/en/flights/timetable/arrivals"
+    },
+    "mu9991": {
+      "title": "Flightradar24 · MU9991, Dec 2026",
+      "url": "https://www.flightradar24.com/data/flights/mu9991/schedules/5900018887"
+    },
+    "fm805": {
+      "title": "Flightradar24 · FM805, Dec 2026",
+      "url": "https://www.flightradar24.com/data/flights/fm805/schedules/5900405733"
+    },
+    "ft-shamfm": {
+      "title": "FlyTeam · SHA–MFM · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/sha_mfm/flight_schedule"
+    },
+    "mu239": {
+      "title": "Flightradar24 · MU239, Dec 2026",
+      "url": "https://www.flightradar24.com/data/flights/mu239/schedules/5898974787"
+    },
+    "ft-pvgtpe": {
+      "title": "FlyTeam · PVG–TPE · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_tpe/flight_schedule"
+    },
+    "tpe": {
+      "title": "FlightConnections · PVG–TPE",
+      "url": "https://www.flightconnections.com/flights-from-pvg-to-tpe"
+    },
+    "br751": {
+      "title": "Flight.info · BR751",
+      "url": "https://www.flight.info/BR751"
+    },
+    "df-pvgtpe": {
+      "title": "DirectFlights · PVG–TPE",
+      "url": "https://www.directflights.com/PVG-TPE"
+    },
+    "ft-pvgtsa": {
+      "title": "FlyTeam · PVG–TSA · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_tsa/flight_schedule"
+    },
+    "caa": {
+      "title": "CAA · International and cross-strait regular schedule (9973)",
+      "url": "https://data.gov.tw/dataset/9973"
+    },
+    "fm819": {
+      "title": "Flightradar24 · FM819, 14 Dec 2026",
+      "url": "https://www.flightradar24.com/data/playback/42f94f02"
+    },
+    "br501": {
+      "title": "EVA Air · PVG",
+      "url": "https://www.evaair.com/sc-cn/fly-prepare/at-the-airport/worldwide-airports/?countryCode=PVG"
+    },
+    "ft-shatsa": {
+      "title": "FlyTeam · SHA–TSA · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/sha_tsa/flight_schedule"
+    },
+    "tsa": {
+      "title": "Taipei Songshan Airport · Arrivals",
+      "url": "https://www.tsa.gov.tw/?id=1060"
+    },
+    "ft-pvgkhh": {
+      "title": "FlyTeam · PVG–KHH · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_khh/flight_schedule"
+    },
+    "khh": {
+      "title": "Kaohsiung International Airport · Schedule",
+      "url": "https://www.kia.gov.tw/en/FLIPLAN.html"
+    },
+    "spring8877": {
+      "title": "Spring Airlines · 9C8877",
+      "url": "https://en.ch.com/flights/flight-date/num-9C8877/"
+    },
+    "ft-pvgicn": {
+      "title": "FlyTeam · PVG–ICN · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_icn/flight_schedule"
+    },
+    "keoz": {
+      "title": "Korean Air · Asiana integration, 17 Dec 2026",
+      "url": "https://news.koreanair.com/?p=34478"
+    },
+    "fr-oz362": {
+      "title": "Flightradar24 · OZ362",
+      "url": "https://www.flightradar24.com/data/flights/oz362"
+    },
+    "fr-oz364": {
+      "title": "Flightradar24 · OZ364",
+      "url": "https://www.flightradar24.com/data/flights/oz364"
+    },
+    "fr-oz368": {
+      "title": "Flightradar24 · OZ368",
+      "url": "https://www.flightradar24.com/data/flights/oz368"
+    },
+    "fr-ke894": {
+      "title": "Flightradar24 · KE894",
+      "url": "https://www.flightradar24.com/data/flights/ke894"
+    },
+    "fr-ke884": {
+      "title": "Flightradar24 · KE884",
+      "url": "https://www.flightradar24.com/data/flights/ke884"
+    },
+    "ke77": {
+      "title": "Korean Air · Boeing 777 fleet",
+      "url": "https://www.koreanair.com/contents/plan-your-travel/in-flight-experience/fleet/b777"
+    },
+    "ft-shagmp": {
+      "title": "FlyTeam · SHA–GMP · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/sha_gmp/flight_schedule"
+    },
+    "df-shagmp": {
+      "title": "DirectFlights · SHA–GMP",
+      "url": "https://www.directflights.com/SHA-GMP"
+    },
+    "ft-pvgcju": {
+      "title": "FlyTeam · PVG–CJU · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_cju/flight_schedule"
+    },
+    "cjuch": {
+      "title": "Spring Airlines · Shanghai–Jeju",
+      "url": "https://en.ch.com/flights/flight-date/SHA-CJU/"
+    },
+    "cjuc": {
+      "title": "Airportia · Shanghai–Jeju",
+      "url": "https://www.airportia.com/route/shanghai-jeju-city-flights-pvg-cju/"
+    },
+    "ze692": {
+      "title": "FlyTeam · ZE692 operating dates",
+      "url": "https://flyteam.jp/en/flightnumber/ZE692"
+    },
+    "ft-pvgpus": {
+      "title": "FlyTeam · PVG–PUS · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_pus/flight_schedule"
+    },
+    "df-pvgpus": {
+      "title": "DirectFlights · PVG–PUS",
+      "url": "https://www.directflights.com/PVG-PUS"
+    },
+    "pusch": {
+      "title": "Spring Airlines · Busan",
+      "url": "https://en.ch.com/flights/flight-date/PUS/"
+    },
+    "ft-pvgcjj": {
+      "title": "FlyTeam · PVG–CJJ · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_cjj/flight_schedule"
+    },
+    "df-pvgcjj": {
+      "title": "DirectFlights · PVG–CJJ",
+      "url": "https://www.directflights.com/PVG-CJJ"
+    },
+    "spring7049": {
+      "title": "Spring Airlines · 9C7049",
+      "url": "https://en.ch.com/flights/flight-date/num-9C7049/"
+    },
+    "ft-pvgtae": {
+      "title": "FlyTeam · PVG–TAE · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_tae/flight_schedule"
+    },
+    "df-pvgtae": {
+      "title": "DirectFlights · PVG–TAE",
+      "url": "https://www.directflights.com/PVG-TAE"
+    },
+    "nowboardingtae": {
+      "title": "NowBoarding · PVG–TAE",
+      "url": "https://nowboarding.kr/route/pvg-tae"
+    },
+    "ft-pvgbkk": {
+      "title": "FlyTeam · PVG–BKK · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_bkk/flight_schedule"
+    },
+    "tg663": {
+      "title": "Flightradar24 · TG663, Dec 2026",
+      "url": "https://www.flightradar24.com/data/flights/tg663/schedules/5899650089"
+    },
+    "vz3525": {
+      "title": "AirNav Radar · VZ3525",
+      "url": "https://www.airnavradar.com/data/flights/VZ3525"
+    },
+    "vz3525v": {
+      "title": "Flightradar24 · VZ3525, Dec 2026",
+      "url": "https://www.flightradar24.com/data/flights/vz3525/schedules/5902154117"
+    },
+    "fm853": {
+      "title": "Flight.info · FM853",
+      "url": "https://www.flight.info/FM853"
+    },
+    "tg665": {
+      "title": "Flight.info · TG665",
+      "url": "https://www.flight.info/TG665"
+    },
+    "ft-pvgcnx": {
+      "title": "FlyTeam · PVG–CNX · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_cnx/flight_schedule"
+    },
+    "cnxch": {
+      "title": "Spring Airlines · Shanghai–Chiang Mai",
+      "url": "https://en.ch.com/flights/SHA-CNX.html"
+    },
+    "mu205": {
+      "title": "Flight.info · MU205",
+      "url": "https://www.flight.info/MU205"
+    },
+    "ft-pvghkt": {
+      "title": "FlyTeam · PVG–HKT · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_hkt/flight_schedule"
+    },
+    "hktch": {
+      "title": "Spring Airlines · Shanghai–Phuket",
+      "url": "https://en.ch.com/flights/flight-date/SHA-HKT/"
+    },
+    "fr-ho1323": {
+      "title": "Flightradar24 · HO1323",
+      "url": "https://www.flightradar24.com/data/flights/ho1323/"
+    },
+    "ft-pvgkul": {
+      "title": "FlyTeam · PVG–KUL · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_kul/flight_schedule"
+    },
+    "chkul": {
+      "title": "Spring Airlines · 9C6635",
+      "url": "https://en.ch.com/flights/flight-date/num-9C6635/"
+    },
+    "chpvg": {
+      "title": "Spring Airlines · Shanghai Pudong",
+      "url": "https://en.ch.com/flights/flight-date/airport-PVG/"
+    },
+    "ft-pvgbki": {
+      "title": "FlyTeam · PVG–BKI · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_bki/flight_schedule"
+    },
+    "spring": {
+      "title": "Spring Airlines · International schedules",
+      "url": "https://en.ch.com/flights/flight-date"
+    },
+    "ft-pvgpen": {
+      "title": "FlyTeam · PVG–PEN · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_pen/flight_schedule"
+    },
+    "chpen": {
+      "title": "Spring Airlines · Shanghai–Penang",
+      "url": "https://en.ch.com/flights/flight-date/SHA-PEN/"
+    },
+    "spring-fleet": {
+      "title": "Spring Airlines · Nov 2026 fleet report",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12762478&stockid=601021"
+    }
+  },
+  "routes": [
+    {
+      "from": "PVG",
+      "to": "BKI",
+      "complete": true,
+      "sources": [
+        "ft-pvgbki",
+        "spring"
+      ],
+      "flights": [
+        {"airline":"AK","number":"AK1517","days":"1357","type":"A21N","departs":"04:05","arrives":"08:45","arrivalDay":0},
+        {"airline":"AK","number":"AK1517","days":"246","type":"A20N","departs":"04:05","arrives":"08:45","arrivalDay":0},
+        {"airline":"9C","number":"9C8593","days":"567","type":"A320","departs":"19:00","arrives":"23:30","arrivalDay":0},
+        {"airline":"FM","number":"FM867","days":"1234567","type":"B738","departs":"20:00","arrives":"00:30","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "BKK",
+      "complete": true,
+      "sources": [
+        "ft-pvgbkk",
+        "tg663",
+        "vz3525",
+        "vz3525v",
+        "fm853",
+        "tg665"
+      ],
+      "flights": [
+        {"airline":"FM","number":"FM847","days":"1234567","type":"B38M","departs":"00:25","arrives":"04:05","arrivalDay":0},
+        {"airline":"VZ","number":"VZ3525","days":"345","type":"B38M","departs":"01:15","arrives":"05:05","arrivalDay":0},
+        {"airline":"VZ","number":"VZ3525","days":"1267","type":"","departs":"01:15","arrives":"05:05","arrivalDay":0,"body":"narrow"},
+        {"airline":"9C","number":"9C7279","days":"23467","type":"A320","departs":"07:50","arrives":"11:50","arrivalDay":0},
+        {"airline":"9C","number":"9C7279","days":"15","type":"A320","departs":"08:00","arrives":"11:50","arrivalDay":0},
+        {"airline":"TG","number":"TG663","days":"1234567","type":"B772","departs":"08:15","arrives":"11:55","arrivalDay":0},
+        {"airline":"MU","number":"MU541","days":"13457","type":"B789","departs":"08:35","arrives":"12:20","arrivalDay":0},
+        {"airline":"MU","number":"MU541","days":"26","type":"A359","departs":"08:35","arrives":"12:20","arrivalDay":0},
+        {"airline":"HO","number":"HO1359","days":"17","type":"A20N","departs":"09:30","arrives":"13:20","arrivalDay":0},
+        {"airline":"HO","number":"HO1359","days":"2346","type":"A321","departs":"09:30","arrives":"13:20","arrivalDay":0},
+        {"airline":"HO","number":"HO1359","days":"5","type":"A21N","departs":"09:30","arrives":"13:20","arrivalDay":0},
+        {"airline":"9C","number":"9C7281","days":"123","type":"A320","departs":"10:00","arrives":"13:40","arrivalDay":0},
+        {"airline":"FM","number":"FM833","days":"1234567","type":"B38M","departs":"12:00","arrives":"15:55","arrivalDay":0},
+        {"airline":"9C","number":"9C7283","days":"1234567","type":"A320","departs":"12:05","arrives":"15:45","arrivalDay":0},
+        {"airline":"FM","number":"FM855","days":"1234567","type":"B738","departs":"13:55","arrives":"17:50","arrivalDay":0},
+        {"airline":"FM","number":"FM839","days":"1234567","type":"B38M","departs":"14:50","arrives":"18:25","arrivalDay":0},
+        {"airline":"9C","number":"9C7289","days":"45","type":"A320","departs":"17:00","arrives":"20:45","arrivalDay":0},
+        {"airline":"9C","number":"9C7289","days":"67","type":"A320","departs":"17:15","arrives":"20:45","arrivalDay":0},
+        {"airline":"TG","number":"TG665","days":"1234567","type":"A359","departs":"17:15","arrives":"20:55","arrivalDay":0},
+        {"airline":"FM","number":"FM853","days":"246","type":"B38M","departs":"19:00","arrives":"22:25","arrivalDay":0},
+        {"airline":"FM","number":"FM853","days":"1357","type":"B38M","departs":"19:15","arrives":"22:25","arrivalDay":0},
+        {"airline":"HO","number":"HO1357","days":"1","type":"A20N","departs":"20:55","arrives":"00:45","arrivalDay":1},
+        {"airline":"HO","number":"HO1357","days":"3567","type":"A321","departs":"20:55","arrives":"00:45","arrivalDay":1},
+        {"airline":"HO","number":"HO1357","days":"24","type":"A321","departs":"21:00","arrives":"00:45","arrivalDay":1},
+        {"airline":"MU","number":"MU547","days":"1234567","type":"B789","departs":"21:10","arrives":"00:55","arrivalDay":1},
+        {"airline":"CA","number":"CA805","days":"134567","type":"A320","departs":"21:55","arrives":"01:30","arrivalDay":1},
+        {"airline":"CA","number":"CA805","days":"2","type":"A320","departs":"22:00","arrives":"01:30","arrivalDay":1},
+        {"airline":"FM","number":"FM841","days":"1","type":"B738","departs":"22:15","arrives":"01:55","arrivalDay":1},
+        {"airline":"FM","number":"FM841","days":"234567","type":"B38M","departs":"22:15","arrives":"01:55","arrivalDay":1},
+        {"airline":"9C","number":"9C7293","days":"1234567","type":"A21N","departs":"22:25","arrives":"02:20","arrivalDay":1,"sources":["spring-fleet"]}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "CJJ",
+      "complete": true,
+      "sources": [
+        "ft-pvgcjj",
+        "df-pvgcjj",
+        "spring7049"
+      ],
+      "flights": [
+        {"airline":"ZE","number":"ZE822","days":"2467","type":"B738","departs":"03:30","arrives":"06:00","arrivalDay":0},
+        {"airline":"MU","number":"MU5083","days":"2","type":"A20N","departs":"07:25","arrives":"10:30","arrivalDay":0},
+        {"airline":"MU","number":"MU5083","days":"5","type":"A320","departs":"07:25","arrives":"10:30","arrivalDay":0},
+        {"airline":"MU","number":"MU5083","days":"13","type":"A320","departs":"07:30","arrives":"10:30","arrivalDay":0},
+        {"airline":"MU","number":"MU5083","days":"4","type":"A20N","departs":"07:55","arrives":"10:55","arrivalDay":0},
+        {"airline":"MU","number":"MU5083","days":"6","type":"A20N","departs":"07:55","arrives":"11:05","arrivalDay":0},
+        {"airline":"9C","number":"9C7049","days":"46","type":"A320","departs":"08:00","arrives":"11:00","arrivalDay":0},
+        {"airline":"9C","number":"9C7049","days":"2","type":"A320","departs":"08:25","arrives":"11:35","arrivalDay":0},
+        {"airline":"MU","number":"MU5083","days":"7","type":"A20N","departs":"08:30","arrives":"11:35","arrivalDay":0},
+        {"airline":"9C","number":"9C7049","days":"7","type":"A320","departs":"10:55","arrives":"14:05","arrivalDay":0},
+        {"airline":"9C","number":"9C7049","days":"135","type":"A320","departs":"11:00","arrives":"14:05","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "CJU",
+      "complete": true,
+      "sources": [
+        "ft-pvgcju",
+        "cjuch",
+        "cjuc",
+        "ze692"
+      ],
+      "flights": [
+        {"airline":"9C","number":"9C8569","days":"1","type":"A320","departs":"06:10","arrives":"08:40","arrivalDay":0},
+        {"airline":"9C","number":"9C8575","days":"5","type":"A320","departs":"06:15","arrives":"08:45","arrivalDay":0},
+        {"airline":"9C","number":"9C8575","days":"7","type":"A320","departs":"06:30","arrives":"09:00","arrivalDay":0},
+        {"airline":"9C","number":"9C8569","days":"234567","type":"A320","departs":"07:40","arrives":"10:05","arrivalDay":0},
+        {"airline":"HO","number":"HO1375","days":"1234567","type":"A321","departs":"08:05","arrives":"10:35","arrivalDay":0},
+        {"airline":"MU","number":"MU5059","days":"1234567","type":"A20N","departs":"10:10","arrives":"12:50","arrivalDay":0},
+        {"airline":"9C","number":"9C8571","days":"124567","type":"A320","departs":"10:50","arrives":"13:20","arrivalDay":0},
+        {"airline":"9C","number":"9C8571","days":"3","type":"A320","departs":"11:00","arrives":"13:20","arrivalDay":0},
+        {"airline":"MU","number":"MU5037","days":"57","type":"A20N","departs":"12:00","arrives":"14:50","arrivalDay":0},
+        {"airline":"MU","number":"MU5027","days":"1","type":"A20N","departs":"14:20","arrives":"17:00","arrivalDay":0},
+        {"airline":"9C","number":"9C8567","days":"24567","type":"A320","departs":"15:10","arrives":"17:45","arrivalDay":0},
+        {"airline":"MU","number":"MU5027","days":"2467","type":"A20N","departs":"15:15","arrives":"17:55","arrivalDay":0},
+        {"airline":"9C","number":"9C8567","days":"13","type":"A320","departs":"18:30","arrives":"20:55","arrivalDay":0},
+        {"airline":"HO","number":"HO1373","days":"1","type":"A20N","departs":"18:50","arrives":"21:25","arrivalDay":0},
+        {"airline":"HO","number":"HO1373","days":"2367","type":"A321","departs":"18:50","arrives":"21:25","arrivalDay":0},
+        {"airline":"HO","number":"HO1373","days":"45","type":"A321","departs":"19:00","arrives":"21:25","arrivalDay":0},
+        {"airline":"9C","number":"9C8573","days":"1234567","type":"A320","departs":"20:10","arrives":"22:40","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "CNX",
+      "complete": true,
+      "sources": [
+        "ft-pvgcnx",
+        "cnxch",
+        "mu205"
+      ],
+      "flights": [
+        {"airline":"MU","number":"MU205","days":"24567","type":"B738","departs":"10:10","arrives":"14:20","arrivalDay":0},
+        {"airline":"9C","number":"9C8511","days":"1234567","type":"A320","departs":"16:15","arrives":"20:15","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "SHA",
+      "to": "GMP",
+      "complete": true,
+      "sources": [
+        "ft-shagmp",
+        "keoz",
+        "df-shagmp"
+      ],
+      "flights": [
+        {"airline":"MU","number":"MU511","days":"1234567","type":"A333","departs":"08:00","arrives":"11:00","arrivalDay":0},
+        {"airline":"KE","number":"KE2058","days":"123","type":"A21N","departs":"10:55","arrives":"14:00","arrivalDay":0},
+        {"airline":"KE","number":"KE2058","days":"4567","type":"A333","departs":"10:55","arrives":"14:00","arrivalDay":0},
+        {"airline":"FM","number":"FM823","days":"1234567","type":"B789","departs":"17:00","arrives":"19:50","arrivalDay":0},
+        {"airline":"KE","number":"KE2060","days":"4567","type":"A21N","departs":"18:15","arrives":"21:20","arrivalDay":0},
+        {"airline":"OZ","number":"OZ3625","days":"123","type":"A21N","departs":"18:15","arrives":"21:20","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "HKG",
+      "complete": true,
+      "sources": [
+        "ft-pvghkg",
+        "hk",
+        "fr-cx303",
+        "fr-cx365",
+        "cx361"
+      ],
+      "flights": [
+        {"airline":"CX","number":"CX303","days":"123456","type":"B773","departs":"07:10","arrives":"10:00","arrivalDay":0},
+        {"airline":"HX","number":"HX231","days":"1234567","type":"A320","departs":"07:40","arrives":"10:40","arrivalDay":0},
+        {"airline":"HO","number":"HO1305","days":"2","type":"A20N","departs":"07:55","arrives":"10:55","arrivalDay":0},
+        {"airline":"HO","number":"HO1305","days":"46","type":"A321","departs":"07:55","arrives":"10:55","arrivalDay":0},
+        {"airline":"HO","number":"HO1305","days":"5","type":"A21N","departs":"07:55","arrives":"10:55","arrivalDay":0},
+        {"airline":"HO","number":"HO1305","days":"13","type":"A20N","departs":"08:00","arrives":"10:55","arrivalDay":0},
+        {"airline":"HO","number":"HO1305","days":"7","type":"A321","departs":"08:00","arrives":"10:55","arrivalDay":0},
+        {"airline":"CX","number":"CX361","days":"123567","type":"B773","departs":"08:30","arrives":"11:30","arrivalDay":0},
+        {"airline":"MU","number":"MU595","days":"1234567","type":"C919","departs":"08:30","arrives":"11:30","arrivalDay":0},
+        {"airline":"HX","number":"HX235","days":"1234567","type":"A320","departs":"09:10","arrives":"12:15","arrivalDay":0},
+        {"airline":"9C","number":"9C8715","days":"46","type":"A320","departs":"09:15","arrives":"12:15","arrivalDay":0},
+        {"airline":"CX","number":"CX365","days":"1267","type":"A333","departs":"09:30","arrives":"12:40","arrivalDay":0},
+        {"airline":"CX","number":"CX365","days":"34","type":"B773","departs":"09:30","arrives":"12:40","arrivalDay":0},
+        {"airline":"FM","number":"FM811","days":"12467","type":"B38M","departs":"09:50","arrives":"12:40","arrivalDay":0},
+        {"airline":"FM","number":"FM811","days":"35","type":"B738","departs":"09:50","arrives":"12:40","arrivalDay":0},
+        {"airline":"MU","number":"MU507","days":"1234567","type":"A321","departs":"11:35","arrives":"14:25","arrivalDay":0},
+        {"airline":"HX","number":"HX237","days":"1234567","type":"A320","departs":"12:25","arrives":"15:30","arrivalDay":0},
+        {"airline":"CX","number":"CX317","days":"1234567","type":"A359","departs":"12:50","arrives":"15:50","arrivalDay":0},
+        {"airline":"MU","number":"MU509","days":"124","type":"A321","departs":"13:25","arrives":"16:20","arrivalDay":0},
+        {"airline":"MU","number":"MU509","days":"3","type":"A321","departs":"13:35","arrives":"16:20","arrivalDay":0},
+        {"airline":"MU","number":"MU509","days":"5","type":"A333","departs":"13:35","arrives":"16:20","arrivalDay":0},
+        {"airline":"MU","number":"MU509","days":"67","type":"A332","departs":"13:35","arrives":"16:20","arrivalDay":0},
+        {"airline":"CX","number":"CX367","days":"12456","type":"A333","departs":"13:45","arrives":"16:45","arrivalDay":0},
+        {"airline":"CX","number":"CX367","days":"7","type":"A359","departs":"13:45","arrives":"16:45","arrivalDay":0},
+        {"airline":"CX","number":"CX377","days":"1234567","type":"A333","departs":"14:45","arrives":"17:50","arrivalDay":0},
+        {"airline":"MU","number":"MU505","days":"1234567","type":"A321","departs":"15:10","arrives":"18:15","arrivalDay":0},
+        {"airline":"HO","number":"HO1291","days":"14567","type":"A321","departs":"16:35","arrives":"19:35","arrivalDay":0},
+        {"airline":"HO","number":"HO1291","days":"23","type":"A20N","departs":"16:35","arrives":"19:35","arrivalDay":0},
+        {"airline":"HX","number":"HX247","days":"1234567","type":"A320","departs":"16:50","arrives":"20:00","arrivalDay":0},
+        {"airline":"CX","number":"CX369","days":"1234567","type":"A333","departs":"17:30","arrives":"20:35","arrivalDay":0},
+        {"airline":"MU","number":"MU723","days":"1234567","type":"A321","departs":"18:10","arrives":"21:05","arrivalDay":0},
+        {"airline":"CX","number":"CX381","days":"1234567","type":"A333","departs":"19:05","arrives":"22:05","arrivalDay":0},
+        {"airline":"MU","number":"MU725","days":"1234567","type":"A321","departs":"21:15","arrives":"00:15","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "SHA",
+      "to": "HKG",
+      "complete": true,
+      "sources": [
+        "ft-shahkg",
+        "hk",
+        "df-shahkg"
+      ],
+      "flights": [
+        {"airline":"MU","number":"MU721","days":"1234567","type":"A321","departs":"08:00","arrives":"10:50","arrivalDay":0},
+        {"airline":"MU","number":"MU5017","days":"1234567","type":"A333","departs":"09:15","arrives":"12:05","arrivalDay":0},
+        {"airline":"CX","number":"CX349","days":"1234567","type":"A333","departs":"13:35","arrives":"16:20","arrivalDay":0},
+        {"airline":"CX","number":"CX341","days":"25","type":"A333","departs":"16:35","arrives":"19:35","arrivalDay":0},
+        {"airline":"FM","number":"FM809","days":"1234567","type":"B738","departs":"16:50","arrives":"19:20","arrivalDay":0},
+        {"airline":"HX","number":"HX259","days":"37","type":"A320","departs":"16:55","arrives":"19:50","arrivalDay":0},
+        {"airline":"HX","number":"HX239","days":"134567","type":"A333","departs":"18:10","arrives":"20:55","arrivalDay":0},
+        {"airline":"HX","number":"HX239","days":"2","type":"A320","departs":"18:10","arrives":"20:55","arrivalDay":0},
+        {"airline":"CX","number":"CX327","days":"147","type":"A333","departs":"22:30","arrives":"01:10","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "HKT",
+      "complete": true,
+      "sources": [
+        "ft-pvghkt",
+        "hktch",
+        "fr-ho1323"
+      ],
+      "flights": [
+        {"airline":"9C","number":"9C8521","days":"357","type":"A320","departs":"08:30","arrives":"13:15","arrivalDay":0},
+        {"airline":"FM","number":"FM835","days":"123467","type":"B38M","departs":"10:00","arrives":"14:30","arrivalDay":0},
+        {"airline":"FM","number":"FM835","days":"5","type":"B38M","departs":"10:00","arrives":"14:25","arrivalDay":0},
+        {"airline":"HO","number":"HO1323","days":"1","type":"A20N","departs":"10:15","arrives":"14:50","arrivalDay":0},
+        {"airline":"HO","number":"HO1323","days":"456","type":"A20N","departs":"10:15","arrives":"14:55","arrivalDay":0},
+        {"airline":"HO","number":"HO1323","days":"23","type":"A20N","departs":"12:40","arrives":"17:20","arrivalDay":0},
+        {"airline":"FM","number":"FM857","days":"1234567","type":"B38M","departs":"17:20","arrives":"22:00","arrivalDay":0},
+        {"airline":"FM","number":"FM831","days":"134567","type":"B38M","departs":"18:10","arrives":"22:45","arrivalDay":0},
+        {"airline":"FM","number":"FM831","days":"2","type":"B738","departs":"18:10","arrives":"22:45","arrivalDay":0},
+        {"airline":"HO","number":"HO1369","days":"1234567","type":"A20N","departs":"18:15","arrives":"22:55","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "ICN",
+      "complete": true,
+      "sources": [
+        "ft-pvgicn",
+        "keoz",
+        "fr-oz362",
+        "fr-oz364",
+        "fr-oz368",
+        "fr-ke894",
+        "fr-ke884",
+        "ke77"
+      ],
+      "flights": [
+        {"airline":"KE","number":"KE894","days":"567","type":"A359","departs":"01:30","arrives":"04:30","arrivalDay":0},
+        {"airline":"OZ","number":"OZ368","days":"123","type":"B772","departs":"01:30","arrives":"04:30","arrivalDay":0},
+        {"airline":"ZE","number":"ZE872","days":"1235","type":"B738","departs":"02:00","arrives":"04:55","arrivalDay":0},
+        {"airline":"ZE","number":"ZE872","days":"467","type":"B738","departs":"02:15","arrives":"04:55","arrivalDay":0},
+        {"airline":"CZ","number":"CZ313","days":"1234567","type":"B77W","departs":"08:00","arrives":"11:00","arrivalDay":0},
+        {"airline":"MU","number":"MU5041","days":"1234567","type":"A333","departs":"08:40","arrives":"11:55","arrivalDay":0},
+        {"airline":"KE","number":"KE892","days":"123","type":"A21N","departs":"08:50","arrives":"12:00","arrivalDay":0},
+        {"airline":"KE","number":"KE892","days":"4567","type":"B38M","departs":"08:50","arrives":"12:00","arrivalDay":0},
+        {"airline":"MU","number":"MU5061","days":"357","type":"A321","departs":"10:25","arrives":"13:30","arrivalDay":0},
+        {"airline":"KE","number":"KE882","days":"14","type":"B78X","departs":"11:20","arrives":"14:25","arrivalDay":0},
+        {"airline":"KE","number":"KE882","days":"23","type":"B77W","departs":"11:20","arrives":"14:25","arrivalDay":0},
+        {"airline":"KE","number":"KE882","days":"567","type":"A359","departs":"11:20","arrives":"14:25","arrivalDay":0},
+        {"airline":"KE","number":"KE884","days":"567","type":"B772","departs":"11:35","arrives":"14:30","arrivalDay":0},
+        {"airline":"OZ","number":"OZ362","days":"1","type":"B772","departs":"11:35","arrives":"14:30","arrivalDay":0},
+        {"airline":"OZ","number":"OZ362","days":"2","type":"A333","departs":"11:35","arrives":"14:30","arrivalDay":0},
+        {"airline":"OZ","number":"OZ362","days":"3","type":"A359","departs":"11:35","arrives":"14:30","arrivalDay":0},
+        {"airline":"MU","number":"MU5011","days":"234567","type":"A321","departs":"11:55","arrives":"15:05","arrivalDay":0},
+        {"airline":"MU","number":"MU5011","days":"1","type":"A321","departs":"12:00","arrives":"15:05","arrivalDay":0},
+        {"airline":"MU","number":"MU5033","days":"1234567","type":"A321","departs":"12:20","arrives":"15:20","arrivalDay":0},
+        {"airline":"KE","number":"KE886","days":"4567","type":"A333","departs":"13:10","arrives":"16:00","arrivalDay":0},
+        {"airline":"OZ","number":"OZ364","days":"12","type":"B772","departs":"13:10","arrives":"16:00","arrivalDay":0},
+        {"airline":"OZ","number":"OZ364","days":"3","type":"A359","departs":"13:10","arrives":"16:00","arrivalDay":0},
+        {"airline":"9C","number":"9C8559","days":"2457","type":"A320","departs":"13:50","arrives":"16:40","arrivalDay":0},
+        {"airline":"KE","number":"KE888","days":"123","type":"B78X","departs":"14:00","arrives":"17:10","arrivalDay":0},
+        {"airline":"KE","number":"KE888","days":"4567","type":"A359","departs":"14:00","arrives":"17:10","arrivalDay":0},
+        {"airline":"FM","number":"FM827","days":"1234567","type":"B738","departs":"14:05","arrives":"17:25","arrivalDay":0},
+        {"airline":"KE","number":"KE890","days":"4567","type":"A21N","departs":"16:25","arrives":"19:20","arrivalDay":0},
+        {"airline":"OZ","number":"OZ366","days":"123","type":"A21N","departs":"16:25","arrives":"19:20","arrivalDay":0},
+        {"airline":"CZ","number":"CZ369","days":"1234567","type":"A21N","departs":"16:50","arrives":"19:55","arrivalDay":0},
+        {"airline":"MU","number":"MU5051","days":"124567","type":"A332","departs":"17:45","arrives":"20:45","arrivalDay":0},
+        {"airline":"MU","number":"MU5051","days":"3","type":"A333","departs":"17:45","arrives":"20:45","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "KHH",
+      "complete": true,
+      "sources": [
+        "ft-pvgkhh",
+        "caa",
+        "khh",
+        "spring8877"
+      ],
+      "flights": [
+        {"airline":"HO","number":"HO1311","days":"7","type":"A21N","departs":"08:55","arrives":"11:15","arrivalDay":0},
+        {"airline":"HO","number":"HO1311","days":"3","type":"A21N","departs":"09:20","arrives":"11:40","arrivalDay":0},
+        {"airline":"HO","number":"HO1311","days":"6","type":"A20N","departs":"09:20","arrives":"11:40","arrivalDay":0},
+        {"airline":"CI","number":"CI582","days":"26","type":"A21N","departs":"10:45","arrives":"13:10","arrivalDay":0},
+        {"airline":"9C","number":"9C8877","days":"357","type":"A320","departs":"15:00","arrives":"17:15","arrivalDay":0},
+        {"airline":"BR","number":"BR705","days":"12457","type":"A333","departs":"20:05","arrives":"22:20","arrivalDay":0},
+        {"airline":"CI","number":"CI584","days":"14","type":"A21N","departs":"20:15","arrives":"22:35","arrivalDay":0},
+        {"airline":"CI","number":"CI584","days":"7","type":"B738","departs":"20:15","arrives":"22:35","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "KUL",
+      "complete": true,
+      "sources": [
+        "ft-pvgkul",
+        "chkul",
+        "chpvg"
+      ],
+      "flights": [
+        {"airline":"FM","number":"FM863","days":"16","type":"B789","departs":"00:10","arrives":"06:00","arrivalDay":0},
+        {"airline":"FM","number":"FM863","days":"23457","type":"B38M","departs":"00:10","arrives":"06:00","arrivalDay":0},
+        {"airline":"D7","number":"D7331","days":"1234567","type":"A333","departs":"01:35","arrives":"07:30","arrivalDay":0},
+        {"airline":"MH","number":"MH387","days":"1234567","type":"A333","departs":"02:15","arrives":"08:00","arrivalDay":0},
+        {"airline":"OD","number":"OD617","days":"2467","type":"B738","departs":"03:55","arrives":"09:35","arrivalDay":0},
+        {"airline":"FM","number":"FM881","days":"1234567","type":"B38M","departs":"07:30","arrives":"13:20","arrivalDay":0},
+        {"airline":"FM","number":"FM885","days":"12345","type":"B38M","departs":"09:20","arrives":"14:55","arrivalDay":0},
+        {"airline":"FM","number":"FM885","days":"67","type":"B789","departs":"09:20","arrives":"14:55","arrivalDay":0},
+        {"airline":"9C","number":"9C6523","days":"1234567","type":"A320","departs":"11:00","arrives":"16:55","arrivalDay":0},
+        {"airline":"FM","number":"FM865","days":"1234567","type":"B38M","departs":"13:30","arrives":"19:20","arrivalDay":0},
+        {"airline":"9C","number":"9C6635","days":"5","type":"A320","departs":"15:40","arrives":"21:55","arrivalDay":0},
+        {"airline":"MH","number":"MH389","days":"1234567","type":"A333","departs":"16:05","arrives":"21:50","arrivalDay":0},
+        {"airline":"9C","number":"9C6515","days":"1234567","type":"A320","departs":"16:40","arrives":"22:55","arrivalDay":0},
+        {"airline":"FM","number":"FM861","days":"124567","type":"B38M","departs":"17:15","arrives":"23:15","arrivalDay":0},
+        {"airline":"FM","number":"FM861","days":"3","type":"B789","departs":"17:15","arrives":"23:15","arrivalDay":0},
+        {"airline":"HO","number":"HO1353","days":"1234567","type":"A20N","departs":"17:25","arrives":"23:25","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "MFM",
+      "complete": true,
+      "sources": [
+        "ft-pvgmfm",
+        "mfm",
+        "mu9991",
+        "fm805"
+      ],
+      "flights": [
+        {"airline":"9C","number":"9C8875","days":"124567","type":"A320","departs":"08:05","arrives":"10:50","arrivalDay":0},
+        {"airline":"9C","number":"9C8875","days":"3","type":"A21N","departs":"08:05","arrives":"10:50","arrivalDay":0,"sources":["spring-fleet"]},
+        {"airline":"FM","number":"FM805","days":"134567","type":"B738","departs":"09:40","arrives":"12:25","arrivalDay":0},
+        {"airline":"MU","number":"MU2007","days":"1234567","type":"A20N","departs":"12:50","arrives":"15:30","arrivalDay":0},
+        {"airline":"NX","number":"NX117","days":"12345","type":"A321","departs":"16:50","arrives":"19:45","arrivalDay":0},
+        {"airline":"NX","number":"NX117","days":"7","type":"A320","departs":"16:50","arrives":"19:45","arrivalDay":0},
+        {"airline":"MU","number":"MU9991","days":"134567","type":"A321","departs":"17:25","arrives":"20:20","arrivalDay":0},
+        {"airline":"NX","number":"NX119","days":"567","type":"A320","departs":"20:05","arrives":"22:45","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "SHA",
+      "to": "MFM",
+      "complete": true,
+      "sources": [
+        "ft-shamfm",
+        "mfm",
+        "mu239"
+      ],
+      "flights": [
+        {"airline":"NX","number":"NX111","days":"567","type":"A321","departs":"09:15","arrives":"11:40","arrivalDay":0},
+        {"airline":"FM","number":"FM817","days":"1234567","type":"B738","departs":"09:55","arrives":"12:40","arrivalDay":0},
+        {"airline":"NX","number":"NX111","days":"1234","type":"A321","departs":"09:55","arrives":"12:30","arrivalDay":0},
+        {"airline":"NX","number":"NX115","days":"123456","type":"A321","departs":"14:05","arrives":"16:45","arrivalDay":0},
+        {"airline":"NX","number":"NX115","days":"7","type":"A320","departs":"14:05","arrives":"16:45","arrivalDay":0},
+        {"airline":"MU","number":"MU2055","days":"1234567","type":"A321","departs":"15:55","arrives":"18:55","arrivalDay":0},
+        {"airline":"MU","number":"MU239","days":"157","type":"A333","departs":"16:40","arrives":"19:20","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "PEN",
+      "complete": true,
+      "sources": [
+        "ft-pvgpen",
+        "spring",
+        "chpen"
+      ],
+      "flights": [
+        {"airline":"FM","number":"FM877","days":"1234567","type":"B38M","departs":"01:50","arrives":"07:30","arrivalDay":0},
+        {"airline":"9C","number":"9C7259","days":"1234567","type":"A320","departs":"08:30","arrives":"14:30","arrivalDay":0},
+        {"airline":"HO","number":"HO1365","days":"1234567","type":"A20N","departs":"17:15","arrives":"23:00","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "PUS",
+      "complete": true,
+      "sources": [
+        "ft-pvgpus",
+        "df-pvgpus",
+        "pusch"
+      ],
+      "flights": [
+        {"airline":"7C","number":"7C8352","days":"1234567","type":"B738","departs":"03:30","arrives":"06:10","arrivalDay":0},
+        {"airline":"MU","number":"MU5043","days":"1234567","type":"A20N","departs":"08:50","arrives":"11:35","arrivalDay":0},
+        {"airline":"KE","number":"KE2072","days":"1234567","type":"A21N","departs":"10:55","arrives":"13:50","arrivalDay":0},
+        {"airline":"FM","number":"FM829","days":"1234567","type":"B738","departs":"13:55","arrives":"16:50","arrivalDay":0},
+        {"airline":"9C","number":"9C6899","days":"246","type":"A320","departs":"18:05","arrives":"20:55","arrivalDay":0},
+        {"airline":"9C","number":"9C6899","days":"1357","type":"A320","departs":"18:15","arrives":"21:10","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "SIN",
+      "complete": true,
+      "sources": [
+        "ft-pvgsin",
+        "df-pvgsin",
+        "sin-ca673",
+        "ca673",
+        "sq787",
+        "fr-sq825",
+        "mu565"
+      ],
+      "flights": [
+        {"airline":"SQ","number":"SQ825","days":"1234567","type":"B78X","departs":"00:10","arrives":"06:00","arrivalDay":0},
+        {"airline":"SQ","number":"SQ827","days":"1234567","type":"A359","departs":"08:20","arrives":"14:10","arrivalDay":0},
+        {"airline":"MU","number":"MU567","days":"1234567","type":"A359","departs":"09:20","arrives":"15:00","arrivalDay":0},
+        {"airline":"HO","number":"HO1601","days":"1234567","type":"B789","departs":"09:30","arrives":"15:10","arrivalDay":0},
+        {"airline":"CA","number":"CA825","days":"1234567","type":"A359","departs":"10:15","arrives":"16:15","arrivalDay":0},
+        {"airline":"9C","number":"9C7677","days":"1234567","type":"A320","departs":"10:30","arrives":"16:40","arrivalDay":0},
+        {"airline":"MU","number":"MU6049","days":"1234567","type":"A20N","departs":"10:55","arrives":"17:00","arrivalDay":0},
+        {"airline":"SQ","number":"SQ831","days":"1234567","type":"B77W","departs":"13:50","arrives":"19:40","arrivalDay":0},
+        {"airline":"MU","number":"MU565","days":"1234567","type":"B789","departs":"14:40","arrives":"20:25","arrivalDay":0},
+        {"airline":"CA","number":"CA673","days":"234567","type":"A321","departs":"16:00","arrives":"21:55","arrivalDay":0},
+        {"airline":"HO","number":"HO1605","days":"12346","type":"A21N","departs":"16:15","arrives":"22:10","arrivalDay":0},
+        {"airline":"HO","number":"HO1605","days":"57","type":"A20N","departs":"16:15","arrives":"22:10","arrivalDay":0},
+        {"airline":"MU","number":"MU545","days":"123567","type":"A359","departs":"16:25","arrives":"22:00","arrivalDay":0},
+        {"airline":"MU","number":"MU545","days":"4","type":"A332","departs":"16:25","arrives":"22:00","arrivalDay":0},
+        {"airline":"SQ","number":"SQ833","days":"1234567","type":"A388","departs":"16:25","arrives":"22:15","arrivalDay":0},
+        {"airline":"FM","number":"FM843","days":"1234567","type":"B38M","departs":"20:35","arrives":"02:25","arrivalDay":1},
+        {"airline":"9C","number":"9C8551","days":"1234567","type":"A320","departs":"23:30","arrives":"05:30","arrivalDay":1},
+        {"airline":"MU","number":"MU543","days":"1234567","type":"A333","departs":"23:35","arrives":"05:25","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "TAE",
+      "complete": true,
+      "sources": [
+        "ft-pvgtae",
+        "df-pvgtae",
+        "nowboardingtae"
+      ],
+      "flights": [
+        {"airline":"MU","number":"MU5053","days":"1234567","type":"A321","departs":"08:05","arrives":"11:00","arrivalDay":0},
+        {"airline":"MU","number":"MU5067","days":"1234567","type":"A321","departs":"12:55","arrives":"16:05","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "TPE",
+      "complete": true,
+      "sources": [
+        "ft-pvgtpe",
+        "tpe",
+        "br751",
+        "df-pvgtpe"
+      ],
+      "flights": [
+        {"airline":"CA","number":"CA191","days":"7","type":"A333","departs":"08:00","arrives":"09:55","arrivalDay":0},
+        {"airline":"9C","number":"9C8951","days":"15","type":"A21N","departs":"08:25","arrives":"10:30","arrivalDay":0,"sources":["spring-fleet"]},
+        {"airline":"9C","number":"9C8951","days":"247","type":"A320","departs":"08:25","arrives":"10:30","arrivalDay":0},
+        {"airline":"HO","number":"HO1309","days":"1","type":"B789","departs":"09:35","arrives":"11:35","arrivalDay":0},
+        {"airline":"HO","number":"HO1309","days":"24","type":"A21N","departs":"09:35","arrives":"11:35","arrivalDay":0},
+        {"airline":"HO","number":"HO1309","days":"5","type":"A321","departs":"09:35","arrives":"11:35","arrivalDay":0},
+        {"airline":"HO","number":"HO1309","days":"7","type":"A20N","departs":"09:35","arrives":"11:35","arrivalDay":0},
+        {"airline":"CA","number":"CA195","days":"123456","type":"A333","departs":"12:00","arrives":"14:00","arrivalDay":0},
+        {"airline":"CI","number":"CI502","days":"123457","type":"A359","departs":"12:05","arrives":"14:15","arrivalDay":0},
+        {"airline":"CI","number":"CI502","days":"6","type":"B77W","departs":"12:05","arrives":"14:15","arrivalDay":0},
+        {"airline":"MU","number":"MU5007","days":"124567","type":"A332","departs":"12:10","arrives":"14:00","arrivalDay":0},
+        {"airline":"MU","number":"MU5007","days":"3","type":"A332","departs":"12:15","arrives":"14:00","arrivalDay":0},
+        {"airline":"BR","number":"BR711","days":"12346","type":"B789","departs":"13:15","arrives":"15:15","arrivalDay":0},
+        {"airline":"BR","number":"BR711","days":"57","type":"B77W","departs":"13:15","arrives":"15:15","arrivalDay":0},
+        {"airline":"CA","number":"CA195","days":"7","type":"A333","departs":"14:25","arrives":"16:30","arrivalDay":0},
+        {"airline":"MU","number":"MU5005","days":"134567","type":"A333","departs":"15:45","arrives":"17:40","arrivalDay":0},
+        {"airline":"CZ","number":"CZ3095","days":"1234567","type":"B77W","departs":"15:50","arrives":"17:55","arrivalDay":0},
+        {"airline":"BR","number":"BR751","days":"5","type":"B789","departs":"16:00","arrives":"18:00","arrivalDay":0},
+        {"airline":"CI","number":"CI504","days":"123567","type":"B77W","departs":"19:50","arrives":"21:55","arrivalDay":0},
+        {"airline":"CI","number":"CI504","days":"4","type":"A359","departs":"19:50","arrives":"21:55","arrivalDay":0},
+        {"airline":"BR","number":"BR721","days":"125","type":"A333","departs":"20:10","arrives":"22:10","arrivalDay":0},
+        {"airline":"BR","number":"BR721","days":"3467","type":"B78X","departs":"20:10","arrives":"22:10","arrivalDay":0},
+        {"airline":"CI","number":"CI506","days":"5","type":"A21N","departs":"20:50","arrives":"22:55","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "TSA",
+      "complete": true,
+      "sources": [
+        "ft-pvgtsa",
+        "caa",
+        "fm819",
+        "br501"
+      ],
+      "flights": [
+        {"airline":"FM","number":"FM801","days":"1234567","type":"B738","departs":"09:15","arrives":"11:15","arrivalDay":0},
+        {"airline":"FM","number":"FM819","days":"136","type":"B738","departs":"11:05","arrives":"12:55","arrivalDay":0},
+        {"airline":"B7","number":"B7501","days":"247","type":"A321","departs":"11:15","arrives":"13:10","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "SHA",
+      "to": "TSA",
+      "complete": true,
+      "sources": [
+        "ft-shatsa",
+        "caa",
+        "tsa"
+      ],
+      "flights": [
+        {"airline":"FM","number":"FM851","days":"257","type":"B738","departs":"08:05","arrives":"10:15","arrivalDay":0},
+        {"airline":"CA","number":"CA197","days":"2456","type":"A333","departs":"12:00","arrives":"14:00","arrivalDay":0},
+        {"airline":"MU","number":"MU5097","days":"1234567","type":"A333","departs":"14:10","arrives":"16:15","arrivalDay":0},
+        {"airline":"CI","number":"CI202","days":"123467","type":"A333","departs":"16:15","arrives":"18:20","arrivalDay":0},
+        {"airline":"BR","number":"BR771","days":"134567","type":"B78X","departs":"19:40","arrives":"21:45","arrivalDay":0}
+      ]
+    }
+  ]
+}

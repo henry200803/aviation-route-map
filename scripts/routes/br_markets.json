@@ -1,0 +1,82 @@
+{
+  "week": "2026-12-14",
+  "markets": [
+    {
+      "path": "YYZ-GRU-EZE", "flights": ["AC90", "AC91"],
+      "title": "Air Canada · Toronto ↔ Buenos Aires",
+      "url": "https://www.aircanada.com/en-ca/flights-from-toronto-to-buenos-aires-ar"
+    },
+    {
+      "path": "LHR-GIG-EZE", "flights": ["BA249", "BA248"],
+      "title": "British Airways · Buenos Aires via Rio de Janeiro until summer 2027",
+      "url": "https://mediacentre.britishairways.com/news/17092026/british-airways-strengthens-its-latin-america-network-with-new-daily-non-stop-service-to-buenos-aires"
+    },
+    {
+      "path": "DXB-GIG-EZE", "flights": ["EK247", "EK248"],
+      "title": "Emirates · Dubai ↔ Buenos Aires",
+      "url": "https://www.emirates.com/ae/english/destinations/dxb/eze/flights-from-dubai-to-buenos-aires/"
+    },
+    {
+      "path": "ADD-GRU-EZE", "flights": ["ET506", "ET507"],
+      "title": "Ethiopian Airlines · Buenos Aires via São Paulo",
+      "url": "https://corporate.ethiopianairlines.com/Press-release-open-page/ethiopian-to-link-buenos-aires-with-africa-6th-gateway-to-the-americas-addis-ababa-november-8-2017"
+    },
+    {
+      "path": "SCL-GRU-MAD", "flights": ["LA714", "LA709"],
+      "title": "LATAM · Santiago ↔ Madrid",
+      "url": "https://www.latamairlines.com/cl/es/destinos/espana/vuelos-desde-santiago-a-madrid"
+    },
+    {
+      "path": "ZRH-GRU-EZE", "flights": ["LX92", "LX93"],
+      "title": "SWISS · Zurich ↔ Buenos Aires",
+      "url": "https://www.swiss.com/lhg/ar/en/o-d/cy-cy/zurich-buenos-aires"
+    },
+    {
+      "path": "IST-GRU-EZE", "flights": ["TK15", "TK16"],
+      "title": "Turkish Airlines · Istanbul ↔ Buenos Aires",
+      "url": "https://www.turkishairlines.com/en/flights-from-istanbul-to-buenos-aires"
+    },
+    {
+      "path": "IST-GRU-SCL", "flights": ["TK215", "TK216"],
+      "title": "Turkish Airlines · Santiago via São Paulo",
+      "url": "https://www.turkishairlines.com/en-ro/press-room/news-press-release/turkish-airlines-takes-off-to-santiagocom-chilecom-marking-its-26th-destination-in-the-americas/"
+    },
+    {
+      "path": "LIS-BEL-MAO", "flights": ["TP51", "TP52"],
+      "title": "TAP Air Portugal · Lisbon ↔ Manaus",
+      "url": "https://www.flytap.com/en_pt/flights-from-lisbon-to-manaus"
+    }
+  ],
+  "exceptions": {
+    "ET506": {
+      "filed": ["B773", "12:40", "16:55", 0, "1234567"],
+      "reviewed": ["B77L", "09:40", "19:55", 0, "1234567"],
+      "title": "FlightStats · ET506 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/ET/506?date=18&flightId=1425640772&month=12&year=2026"
+    },
+    "ET507": {
+      "filed": ["B773", "18:30", "22:30", 1, "1234567"],
+      "reviewed": ["B77L", "21:30", "19:30", 1, "1234567"],
+      "title": "FlightStats · ET507 · 2026-12-17",
+      "url": "https://www.flightstats.com/v2/flight-tracker/ET/507?date=17&flightId=1425472259&month=12&year=2026"
+    },
+    "LX92": {
+      "filed": ["B773", "22:45", "11:50", 1, "25"],
+      "reviewed": ["B77W", "22:35", "11:50", 1, "25"],
+      "title": "FlightStats · LX92 · 2026-12-15",
+      "url": "https://www.flightstats.com/v2/flight-tracker/LX/92?date=15&flightId=1425169871&month=12&year=2026"
+    },
+    "LX93": {
+      "filed": ["B773", "14:40", "10:35", 1, "36"],
+      "reviewed": ["B77W", "14:40", "10:40", 1, "36"],
+      "title": "FlightStats · LX93 · 2026-12-16",
+      "url": "https://www.flightstats.com/v2/flight-tracker/LX/93?date=16&flightId=1425334516&month=12&year=2026"
+    },
+    "TK15": {
+      "filed": ["A359", "09:55", "22:25", 0, "123467"],
+      "reviewed": ["A359", "09:55", "22:25", 0, "1234567"],
+      "title": "FlightStats · TK15 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/TK/15?date=18&flightId=1425685270&month=12&year=2026"
+    }
+  }
+}

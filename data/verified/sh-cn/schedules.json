@@ -1,0 +1,5032 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "caac-w26": {
+      "title": "CAAC · Winter 2026/27",
+      "url": "https://www.caac.gov.cn/English/News/202610/t20261026_231939.html"
+    },
+    "sha-info": {
+      "title": "Shanghai Airport · Passenger departures",
+      "url": "https://www.shanghaiairport.com/ensh/flights/"
+    },
+    "ca-types": {
+      "title": "Air China · Aircraft types",
+      "url": "https://m.airchina.com.cn/c/invoke/jxjsList%40pg"
+    },
+    "cz-a359": {
+      "title": "China Southern · A350-900",
+      "url": "https://www.csair.com/hk/zh/tourguide/flight_service/cabin_layout/kongke/1dem5g3blpt83.shtml"
+    },
+    "cz5664": {
+      "title": "AirNav Radar · CZ5664",
+      "url": "https://www.airnavradar.com/data/flights/CZ5664"
+    },
+    "mf8562-1": {
+      "title": "FlightStats · MF8562 · 14 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MF/8562?date=14&flightId=1424992961&month=12&year=2026"
+    },
+    "mf8562-2": {
+      "title": "FlightStats · MF8562 · 15 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MF/8562?date=15&flightId=1425170552&month=12&year=2026"
+    },
+    "mf8180": {
+      "title": "Flightradar24 · MF8180",
+      "url": "https://www.flightradar24.com/data/flights/mf8180"
+    },
+    "ca1836": {
+      "title": "Trip.com · CA1836",
+      "url": "https://ae.trip.com/flights/status-ca1836/"
+    },
+    "ca1508": {
+      "title": "Flightradar24 · CA1508 · 15 Dec",
+      "url": "https://www.flightradar24.com/data/playback/42fcb13e"
+    },
+    "ca1564": {
+      "title": "Flightradar24 · CA1564",
+      "url": "https://www.flightradar24.com/data/flights/ca1564"
+    },
+    "ca1558": {
+      "title": "Flightradar24 · CA1558",
+      "url": "https://www.flightradar24.com/data/callsigns/cca1558"
+    },
+    "ca1518": {
+      "title": "Flightradar24 · CA1518",
+      "url": "https://www.flightradar24.com/data/flights/CA1518"
+    },
+    "ca1516": {
+      "title": "Flightradar24 · CA1516",
+      "url": "https://www.flightradar24.com/data/callsigns/cca1516"
+    },
+    "ca1590": {
+      "title": "Aviability · CA1590",
+      "url": "https://aviability.com/en/flight/ca1590-air-china/sha-pek"
+    },
+    "mu5105": {
+      "title": "Flightradar24 · MU5105",
+      "url": "https://www.flightradar24.com/data/playback/42f956ba"
+    },
+    "mu5107": {
+      "title": "Flightradar24 · MU5107",
+      "url": "https://www.flightradar24.com/data/playback/42f96d41"
+    },
+    "mu5099": {
+      "title": "Flight.info · MU5099",
+      "url": "https://www.flight.info/MU5099"
+    },
+    "hu7614": {
+      "title": "Flight.info · HU7614",
+      "url": "https://www.flight.info/HU7614"
+    },
+    "ca8358": {
+      "title": "Flight.info · CA8358",
+      "url": "https://www.flight.info/CA8358"
+    },
+    "ca8322": {
+      "title": "Flight.info · CA8322",
+      "url": "https://www.flight.info/CA8322"
+    },
+    "ca-pek": {
+      "title": "Capital Airports Holdings · Winter 2026/27",
+      "url": "https://www.cah.com.cn/content/2026/10-28/7521004432373321728.html"
+    },
+    "pvg-dep": {
+      "title": "FlightsFrom · PVG · 14–20 Dec",
+      "url": "https://www.flightsfrom.com/PVG/departures?departureDate=2026-12-14"
+    },
+    "pvg-pek-calendar": {
+      "title": "FlyTeam · PVG-PEK · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_pek/flight_schedule"
+    },
+    "pvg-pkx-calendar": {
+      "title": "FlyTeam · PVG-PKX · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_pkx/flight_schedule"
+    },
+    "sha-dep": {
+      "title": "FlightsFrom · SHA · 14–20 Dec",
+      "url": "https://www.flightsfrom.com/SHA/departures?departureDate=2026-12-14"
+    },
+    "sha-pek-calendar": {
+      "title": "FlyTeam · SHA-PEK · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/sha_pek/flight_schedule"
+    },
+    "sha-pkx-calendar": {
+      "title": "FlyTeam · SHA-PKX · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/sha_pkx/flight_schedule"
+    },
+    "tv9882": {
+      "title": "Flightradar24 · TV9882",
+      "url": "https://www.flightradar24.com/data/flights/TV9882"
+    },
+    "tv9882-check": {
+      "title": "Flight.info · TV9882",
+      "url": "https://www.flight.info/TV9882"
+    },
+    "3u8968": {
+      "title": "Avionio · 3U8968 marketed as MU3570",
+      "url": "https://www.avionio.com/en/flight/mu-3570"
+    },
+    "pvg-ctu-calendar": {
+      "title": "FlyTeam · PVG-CTU · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_ctu/flight_schedule"
+    },
+    "sha-ctu-calendar": {
+      "title": "FlyTeam · SHA-CTU · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/sha_ctu/flight_schedule"
+    },
+    "9c-fleet": {
+      "title": "Spring Airlines · Oct 2026 fleet",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225670230.PDF"
+    },
+    "9c8835": {
+      "title": "Flightradar24 · 9C8835",
+      "url": "https://www.flightradar24.com/data/callsigns/cqh8835"
+    },
+    "mu-fleet": {
+      "title": "Planespotters · China Eastern Group fleet",
+      "url": "https://www.planespotters.net/airline/China-Eastern-Airlines-Group?mobile=true"
+    },
+    "mu5309": {
+      "title": "Plane Finder · MU5309",
+      "url": "https://planefinder.net/data/flight/MU5309"
+    },
+    "aq1012": {
+      "title": "Trip.com · AQ1012",
+      "url": "https://www.trip.com/flights/status-aq1012/"
+    },
+    "aq1012-alt": {
+      "title": "Flight.info · AQ1012",
+      "url": "https://www.flight.info/AQ1012"
+    },
+    "hu7232": {
+      "title": "Flightradar24 · HU7232",
+      "url": "https://www.flightradar24.com/data/flights/HU7232"
+    },
+    "hu7432": {
+      "title": "Trip.com · HU7432",
+      "url": "https://www.trip.com/flights/status-hu7432/"
+    },
+    "pvg-can-check": {
+      "title": "DirectFlights · PVG–CAN",
+      "url": "https://www.directflights.com/PVG-CAN"
+    },
+    "pvg-can-calendar": {
+      "title": "FlyTeam · PVG-CAN · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_can/flight_schedule"
+    },
+    "sha-can-calendar": {
+      "title": "FlyTeam · SHA-CAN · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/sha_can/flight_schedule"
+    },
+    "zh-fleet": {
+      "title": "AeroLOPA · Shenzhen Airlines fleet",
+      "url": "https://www.aerolopa.com/zh"
+    },
+    "zh9510": {
+      "title": "Plane Finder · ZH9510 · 14 Dec",
+      "url": "https://planefinder.net/data/flight/ZH9510/history/5-92522533"
+    },
+    "hu7728": {
+      "title": "Avionio · HU7728",
+      "url": "https://www.avionio.com/en/flight/hu-7728"
+    },
+    "y87577": {
+      "title": "Airportia · Y87577",
+      "url": "https://www.airportia.com/flights/y87577/shanghai/shenzhen/"
+    },
+    "y87588": {
+      "title": "Airport Overview · Y87588",
+      "url": "https://www.airportoverview.com/flights/track/Y8/7588"
+    },
+    "pvg-szx-calendar": {
+      "title": "FlyTeam · PVG-SZX · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/pvg_szx/flight_schedule"
+    },
+    "sha-szx-calendar": {
+      "title": "FlyTeam · SHA-SZX · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/sha_szx/flight_schedule"
+    }
+  },
+  "routes": [
+    {
+      "from": "PVG",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "pvg-dep",
+        "pvg-pek-calendar",
+        "caac-w26",
+        "ca-pek",
+        "ca1836",
+        "hu7614",
+        "ca8358"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU7614",
+          "departs": "07:20",
+          "arrives": "09:40",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "67"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7614",
+          "departs": "07:25",
+          "arrives": "09:50",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "2345"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7614",
+          "departs": "07:55",
+          "arrives": "10:20",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5151",
+          "departs": "08:00",
+          "arrives": "10:25",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "123457"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5151",
+          "departs": "08:00",
+          "arrives": "10:25",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "6"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8502",
+          "departs": "09:30",
+          "arrives": "11:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "146"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8502",
+          "departs": "09:30",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "257"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8502",
+          "departs": "09:30",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "3"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5155",
+          "departs": "10:35",
+          "arrives": "13:00",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "1234"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5155",
+          "departs": "10:35",
+          "arrives": "13:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5161",
+          "departs": "15:30",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5161",
+          "departs": "16:05",
+          "arrives": "18:20",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "123457"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1884",
+          "departs": "17:00",
+          "arrives": "19:45",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "167"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1884",
+          "departs": "17:00",
+          "arrives": "19:45",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "234"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1836",
+          "departs": "18:55",
+          "arrives": "21:25",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1836",
+          "departs": "18:55",
+          "arrives": "21:25",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "4"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1836",
+          "departs": "19:00",
+          "arrives": "21:25",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1836",
+          "departs": "19:00",
+          "arrives": "21:25",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "35"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5163",
+          "departs": "19:15",
+          "arrives": "21:50",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7612",
+          "departs": "19:30",
+          "arrives": "21:55",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "12346"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7612",
+          "departs": "19:30",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "57"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8358",
+          "departs": "21:10",
+          "arrives": "23:40",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "37"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8358",
+          "departs": "21:15",
+          "arrives": "23:40",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "5"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5165",
+          "departs": "21:30",
+          "arrives": "23:50",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "PKX",
+      "complete": true,
+      "sources": [
+        "pvg-dep",
+        "pvg-pkx-calendar",
+        "caac-w26",
+        "ca8322",
+        "mf8562-1",
+        "mf8562-2",
+        "mf8180",
+        "sha-info"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA8322",
+          "departs": "06:40",
+          "arrives": "09:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "3"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8322",
+          "departs": "06:40",
+          "arrives": "08:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8322",
+          "departs": "06:45",
+          "arrives": "08:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "7"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8890",
+          "departs": "08:10",
+          "arrives": "10:35",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1257",
+          "departs": "08:25",
+          "arrives": "10:50",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1357"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1257",
+          "departs": "08:25",
+          "arrives": "10:40",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "2"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1257",
+          "departs": "08:25",
+          "arrives": "10:40",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "46"
+        },
+        {
+          "airline": "KN",
+          "number": "KN5978",
+          "departs": "08:30",
+          "arrives": "11:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1357"
+        },
+        {
+          "airline": "KN",
+          "number": "KN5978",
+          "departs": "08:30",
+          "arrives": "10:55",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "24"
+        },
+        {
+          "airline": "KN",
+          "number": "KN5978",
+          "departs": "08:30",
+          "arrives": "10:50",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5129",
+          "departs": "09:00",
+          "arrives": "11:25",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "24567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8881",
+          "departs": "09:15",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "134567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8881",
+          "departs": "09:15",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "2"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5129",
+          "departs": "09:15",
+          "arrives": "11:25",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "13"
+        },
+        {
+          "airline": "MF",
+          "number": "MF8562",
+          "departs": "11:15",
+          "arrives": "13:40",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1259",
+          "departs": "13:50",
+          "arrives": "16:10",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "17"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1259",
+          "departs": "13:50",
+          "arrives": "16:10",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "35"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8342",
+          "departs": "17:40",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "7"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1253",
+          "departs": "17:50",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "136"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1253",
+          "departs": "17:50",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "247"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1253",
+          "departs": "17:50",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8342",
+          "departs": "17:55",
+          "arrives": "20:30",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "12456"
+        },
+        {
+          "airline": "MF",
+          "number": "MF8180",
+          "departs": "18:55",
+          "arrives": "21:40",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5195",
+          "departs": "19:55",
+          "arrives": "22:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5185",
+          "departs": "21:05",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "125"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5185",
+          "departs": "21:05",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "34"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5185",
+          "departs": "21:05",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5185",
+          "departs": "21:05",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "7"
+        }
+      ]
+    },
+    {
+      "from": "SHA",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "sha-dep",
+        "sha-pek-calendar",
+        "caac-w26",
+        "ca-pek",
+        "ca-types",
+        "mu5099",
+        "mu5105",
+        "mu5107",
+        "ca1590",
+        "ca1564",
+        "ca1508",
+        "ca1558",
+        "ca1518",
+        "ca1516"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU5099",
+          "departs": "07:00",
+          "arrives": "09:20",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "12"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5099",
+          "departs": "07:00",
+          "arrives": "09:20",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "3"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5099",
+          "departs": "07:00",
+          "arrives": "09:20",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "4"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5099",
+          "departs": "07:00",
+          "arrives": "09:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1564",
+          "departs": "07:45",
+          "arrives": "09:55",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "1"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1564",
+          "departs": "07:45",
+          "arrives": "10:10",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "26"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1564",
+          "departs": "07:45",
+          "arrives": "10:05",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "3"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1564",
+          "departs": "07:45",
+          "arrives": "10:10",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "4"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1564",
+          "departs": "07:45",
+          "arrives": "10:10",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1564",
+          "departs": "07:45",
+          "arrives": "09:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "7"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5101",
+          "departs": "08:00",
+          "arrives": "10:15",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "123456"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7602",
+          "departs": "08:30",
+          "arrives": "11:00",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "1"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7602",
+          "departs": "08:30",
+          "arrives": "11:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "26"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7602",
+          "departs": "08:30",
+          "arrives": "10:45",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "345"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7602",
+          "departs": "08:30",
+          "arrives": "10:40",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "7"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1590",
+          "departs": "08:55",
+          "arrives": "11:15",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "1"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1590",
+          "departs": "08:55",
+          "arrives": "11:10",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "27"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1590",
+          "departs": "08:55",
+          "arrives": "11:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "3"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1590",
+          "departs": "08:55",
+          "arrives": "11:10",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "4"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1590",
+          "departs": "08:55",
+          "arrives": "11:10",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1590",
+          "departs": "08:55",
+          "arrives": "11:10",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5103",
+          "departs": "09:00",
+          "arrives": "11:15",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "12"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5103",
+          "departs": "09:00",
+          "arrives": "11:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "3456"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5103",
+          "departs": "09:00",
+          "arrives": "11:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "7"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5153",
+          "departs": "09:30",
+          "arrives": "12:00",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "1"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5153",
+          "departs": "09:30",
+          "arrives": "12:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5105",
+          "departs": "10:00",
+          "arrives": "12:15",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "1234567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1528",
+          "departs": "10:30",
+          "arrives": "12:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "13"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1528",
+          "departs": "10:30",
+          "arrives": "12:55",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "26"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1528",
+          "departs": "10:30",
+          "arrives": "12:55",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "4"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1528",
+          "departs": "10:30",
+          "arrives": "12:55",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "57"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7604",
+          "departs": "10:50",
+          "arrives": "13:05",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "12346"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7604",
+          "departs": "10:50",
+          "arrives": "13:05",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "5"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7604",
+          "departs": "10:50",
+          "arrives": "13:05",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "7"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5107",
+          "departs": "11:00",
+          "arrives": "13:15",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "12357"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5107",
+          "departs": "11:00",
+          "arrives": "13:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "46"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1508",
+          "departs": "11:15",
+          "arrives": "13:35",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "14"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1508",
+          "departs": "11:15",
+          "arrives": "13:35",
+          "arrivalDay": 0,
+          "type": "B748",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1508",
+          "departs": "11:15",
+          "arrives": "13:25",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "36"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1508",
+          "departs": "11:15",
+          "arrives": "13:25",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1508",
+          "departs": "11:15",
+          "arrives": "13:25",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "7"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7608",
+          "departs": "11:55",
+          "arrives": "14:15",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "1"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7608",
+          "departs": "11:55",
+          "arrives": "14:15",
+          "arrivalDay": 0,
+          "type": "A339",
+          "days": "2"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7608",
+          "departs": "11:55",
+          "arrives": "14:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "3457"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7608",
+          "departs": "11:55",
+          "arrives": "14:15",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5109",
+          "departs": "12:00",
+          "arrives": "14:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1502",
+          "departs": "12:15",
+          "arrives": "14:35",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "1"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1502",
+          "departs": "12:15",
+          "arrives": "14:35",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "245"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1502",
+          "departs": "12:15",
+          "arrives": "14:35",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "3"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1502",
+          "departs": "12:15",
+          "arrives": "14:35",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "67"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5111",
+          "departs": "13:00",
+          "arrives": "15:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "134567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5111",
+          "departs": "13:00",
+          "arrives": "15:15",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1520",
+          "departs": "13:30",
+          "arrives": "16:00",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "1"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1520",
+          "departs": "13:30",
+          "arrives": "15:55",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1520",
+          "departs": "13:30",
+          "arrives": "16:00",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "346"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1520",
+          "departs": "13:30",
+          "arrives": "16:00",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "57"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5157",
+          "departs": "13:30",
+          "arrives": "15:50",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1532",
+          "departs": "14:00",
+          "arrives": "16:25",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "1"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1532",
+          "departs": "14:00",
+          "arrives": "16:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1532",
+          "departs": "14:00",
+          "arrives": "16:25",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "3"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1532",
+          "departs": "14:00",
+          "arrives": "16:15",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "4"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1532",
+          "departs": "14:00",
+          "arrives": "16:30",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1532",
+          "departs": "14:00",
+          "arrives": "16:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "6"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1532",
+          "departs": "14:00",
+          "arrives": "16:30",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "7"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5113",
+          "departs": "14:00",
+          "arrives": "16:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5159",
+          "departs": "14:30",
+          "arrives": "16:50",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "1234567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1524",
+          "departs": "14:45",
+          "arrives": "17:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1524",
+          "departs": "14:45",
+          "arrives": "17:15",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "2347"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1524",
+          "departs": "14:45",
+          "arrives": "17:15",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1524",
+          "departs": "14:45",
+          "arrives": "17:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5115",
+          "departs": "15:00",
+          "arrives": "17:30",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "12"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5115",
+          "departs": "15:00",
+          "arrives": "17:30",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "3"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5115",
+          "departs": "15:00",
+          "arrives": "17:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "4567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1558",
+          "departs": "15:30",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "145"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1558",
+          "departs": "15:30",
+          "arrives": "17:45",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1558",
+          "departs": "15:30",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "3"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1558",
+          "departs": "15:30",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "67"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5117",
+          "departs": "16:00",
+          "arrives": "18:10",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "1"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5117",
+          "departs": "16:00",
+          "arrives": "18:10",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "3457"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1534",
+          "departs": "16:30",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1534",
+          "departs": "16:30",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1534",
+          "departs": "16:30",
+          "arrives": "18:45",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "35"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1534",
+          "departs": "16:30",
+          "arrives": "19:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "47"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1534",
+          "departs": "16:30",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5119",
+          "departs": "17:00",
+          "arrives": "19:15",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "1"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5119",
+          "departs": "17:00",
+          "arrives": "19:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "23456"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5119",
+          "departs": "17:00",
+          "arrives": "19:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "7"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1518",
+          "departs": "17:30",
+          "arrives": "19:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "16"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1518",
+          "departs": "17:30",
+          "arrives": "20:00",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1518",
+          "departs": "17:30",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "37"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1518",
+          "departs": "17:30",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "45"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5121",
+          "departs": "18:00",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "123457"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1522",
+          "departs": "18:30",
+          "arrives": "20:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "126"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1522",
+          "departs": "18:30",
+          "arrives": "21:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "34"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1522",
+          "departs": "18:30",
+          "arrives": "21:00",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1522",
+          "departs": "18:30",
+          "arrives": "21:15",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "7"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5123",
+          "departs": "19:00",
+          "arrives": "21:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "1234567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1516",
+          "departs": "19:30",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "12"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1516",
+          "departs": "19:30",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "3"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1516",
+          "departs": "19:30",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "4"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1516",
+          "departs": "19:30",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1516",
+          "departs": "19:30",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "67"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7606",
+          "departs": "19:30",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "17"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7606",
+          "departs": "19:30",
+          "arrives": "21:45",
+          "arrivalDay": 0,
+          "type": "A339",
+          "days": "2"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7606",
+          "departs": "19:30",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "345"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7606",
+          "departs": "19:30",
+          "arrives": "21:45",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5125",
+          "departs": "20:00",
+          "arrives": "22:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "123457"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1550",
+          "departs": "20:30",
+          "arrives": "22:55",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "12456"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1550",
+          "departs": "20:30",
+          "arrives": "22:55",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "3"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1550",
+          "departs": "20:30",
+          "arrives": "22:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "7"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7610",
+          "departs": "20:55",
+          "arrives": "23:15",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "157"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7610",
+          "departs": "20:55",
+          "arrives": "23:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "2346"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5127",
+          "departs": "21:00",
+          "arrives": "23:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1510",
+          "departs": "21:30",
+          "arrives": "23:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "136"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1510",
+          "departs": "21:30",
+          "arrives": "23:55",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1510",
+          "departs": "21:30",
+          "arrives": "23:55",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "4"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1510",
+          "departs": "21:30",
+          "arrives": "23:55",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "57"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1566",
+          "departs": "22:30",
+          "arrives": "00:55",
+          "arrivalDay": 1,
+          "type": "A21N",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1566",
+          "departs": "22:30",
+          "arrives": "00:55",
+          "arrivalDay": 1,
+          "type": "A321",
+          "days": "36"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1566",
+          "departs": "22:30",
+          "arrives": "00:55",
+          "arrivalDay": 1,
+          "type": "B77W",
+          "days": "5"
+        }
+      ]
+    },
+    {
+      "from": "SHA",
+      "to": "PKX",
+      "complete": true,
+      "sources": [
+        "sha-dep",
+        "sha-pkx-calendar",
+        "caac-w26",
+        "cz-a359",
+        "cz5664"
+      ],
+      "flights": [
+        {
+          "airline": "FM",
+          "number": "FM9103",
+          "departs": "07:00",
+          "arrives": "09:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ5664",
+          "departs": "09:20",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ5664",
+          "departs": "09:20",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "2567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ5664",
+          "departs": "09:20",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "34"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5137",
+          "departs": "09:25",
+          "arrives": "11:50",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1251",
+          "departs": "10:25",
+          "arrives": "12:40",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5167",
+          "departs": "10:30",
+          "arrives": "12:40",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "136"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5167",
+          "departs": "10:30",
+          "arrives": "12:40",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "2"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5167",
+          "departs": "10:30",
+          "arrives": "12:40",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "457"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8880",
+          "departs": "12:25",
+          "arrives": "14:50",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "14"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8880",
+          "departs": "12:25",
+          "arrives": "14:50",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "2"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8880",
+          "departs": "12:25",
+          "arrives": "14:50",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "3567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU9191",
+          "departs": "15:30",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "12357"
+        },
+        {
+          "airline": "MU",
+          "number": "MU9191",
+          "departs": "15:30",
+          "arrives": "17:55",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "46"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8886",
+          "departs": "16:30",
+          "arrives": "18:50",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "14567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8886",
+          "departs": "16:30",
+          "arrives": "18:50",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "23"
+        },
+        {
+          "airline": "MU",
+          "number": "MU6124",
+          "departs": "17:10",
+          "arrives": "19:30",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "1"
+        },
+        {
+          "airline": "MU",
+          "number": "MU6124",
+          "departs": "17:10",
+          "arrives": "19:25",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "2"
+        },
+        {
+          "airline": "MU",
+          "number": "MU6124",
+          "departs": "17:10",
+          "arrives": "19:25",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "367"
+        },
+        {
+          "airline": "MU",
+          "number": "MU6124",
+          "departs": "17:10",
+          "arrives": "19:25",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "4"
+        },
+        {
+          "airline": "MU",
+          "number": "MU6124",
+          "departs": "17:10",
+          "arrives": "19:30",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "5"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9101",
+          "departs": "18:15",
+          "arrives": "20:30",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "123567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5183",
+          "departs": "19:20",
+          "arrives": "21:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1357"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5183",
+          "departs": "19:20",
+          "arrives": "21:25",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "26"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5183",
+          "departs": "19:20",
+          "arrives": "21:25",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "4"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8888",
+          "departs": "19:50",
+          "arrives": "22:10",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "KN",
+          "number": "KN5956",
+          "departs": "20:40",
+          "arrives": "22:55",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "CTU",
+      "complete": false,
+      "sources": [
+        "pvg-dep",
+        "pvg-ctu-calendar",
+        "caac-w26",
+        "mu-fleet",
+        "3u8968"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA8591",
+          "departs": "07:40",
+          "arrives": "11:25",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "35"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8591",
+          "departs": "07:40",
+          "arrives": "11:25",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "7"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8591",
+          "departs": "07:55",
+          "arrives": "11:25",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "6"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8593",
+          "departs": "08:40",
+          "arrives": "12:25",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8593",
+          "departs": "08:55",
+          "arrives": "12:25",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8593",
+          "departs": "09:00",
+          "arrives": "12:25",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "23467"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5405",
+          "departs": "09:05",
+          "arrives": "12:35",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "267"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5405",
+          "departs": "09:05",
+          "arrives": "12:35",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "4"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5405",
+          "departs": "09:05",
+          "arrives": "12:35",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "5"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5405",
+          "departs": "09:15",
+          "arrives": "12:35",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "13"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4504",
+          "departs": "11:30",
+          "arrives": "15:00",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "EU",
+          "number": "EU6678",
+          "departs": "12:55",
+          "arrives": "16:20",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "246"
+        },
+        {
+          "airline": "3U",
+          "number": "3U8964",
+          "departs": "13:10",
+          "arrives": "16:45",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "137"
+        },
+        {
+          "airline": "3U",
+          "number": "3U8964",
+          "departs": "13:10",
+          "arrives": "16:45",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "456"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4518",
+          "departs": "14:00",
+          "arrives": "17:35",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4518",
+          "departs": "14:00",
+          "arrives": "17:35",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "4"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8561",
+          "departs": "15:05",
+          "arrives": "18:40",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "123457"
+        },
+        {
+          "airline": "3U",
+          "number": "3U8966",
+          "departs": "16:40",
+          "arrives": "20:10",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "12356"
+        },
+        {
+          "airline": "3U",
+          "number": "3U8966",
+          "departs": "16:40",
+          "arrives": "20:10",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "7"
+        },
+        {
+          "airline": "EU",
+          "number": "EU6668",
+          "departs": "19:25",
+          "arrives": "22:50",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "123457"
+        },
+        {
+          "airline": "3U",
+          "number": "3U8968",
+          "departs": "20:00",
+          "arrives": "23:25",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "4567"
+        },
+        {
+          "airline": "EU",
+          "number": "EU6678",
+          "departs": "21:05",
+          "arrives": "00:30",
+          "arrivalDay": 1,
+          "type": "A320",
+          "days": "1357"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5419",
+          "departs": "21:25",
+          "arrives": "00:55",
+          "arrivalDay": 1,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4536",
+          "departs": "21:30",
+          "arrives": "00:55",
+          "arrivalDay": 1,
+          "type": "A21N",
+          "days": "4"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4536",
+          "departs": "21:30",
+          "arrives": "01:00",
+          "arrivalDay": 1,
+          "type": "A21N",
+          "days": "6"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4536",
+          "departs": "22:00",
+          "arrives": "01:20",
+          "arrivalDay": 1,
+          "type": "A320",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4536",
+          "departs": "22:00",
+          "arrives": "01:20",
+          "arrivalDay": 1,
+          "type": "A321",
+          "days": "7"
+        }
+      ]
+    },
+    {
+      "from": "SHA",
+      "to": "CTU",
+      "complete": false,
+      "sources": [
+        "sha-dep",
+        "sha-ctu-calendar",
+        "caac-w26",
+        "9c-fleet",
+        "mu-fleet",
+        "tv9882",
+        "tv9882-check"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU5401",
+          "departs": "08:15",
+          "arrives": "11:30",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "123567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5401",
+          "departs": "08:15",
+          "arrives": "11:30",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "4"
+        },
+        {
+          "airline": "9C",
+          "number": "9C7685",
+          "departs": "08:50",
+          "arrives": "12:15",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5403",
+          "departs": "09:00",
+          "arrives": "12:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5409",
+          "departs": "11:50",
+          "arrives": "15:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4516",
+          "departs": "11:55",
+          "arrives": "15:30",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "17"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4516",
+          "departs": "11:55",
+          "arrives": "15:30",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "3"
+        },
+        {
+          "airline": "EU",
+          "number": "EU6662",
+          "departs": "13:05",
+          "arrives": "16:20",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "246"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5867",
+          "departs": "14:15",
+          "arrives": "17:30",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "TV",
+          "number": "TV9882",
+          "departs": "14:20",
+          "arrives": "17:25",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "15"
+        },
+        {
+          "airline": "TV",
+          "number": "TV9882",
+          "departs": "14:20",
+          "arrives": "17:35",
+          "arrivalDay": 0,
+          "type": "A319",
+          "days": "2"
+        },
+        {
+          "airline": "TV",
+          "number": "TV9882",
+          "departs": "14:20",
+          "arrives": "17:25",
+          "arrivalDay": 0,
+          "type": "A19N",
+          "days": "37"
+        },
+        {
+          "airline": "TV",
+          "number": "TV9882",
+          "departs": "14:20",
+          "arrives": "17:35",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "4"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5413",
+          "departs": "16:20",
+          "arrives": "19:25",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "1"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5413",
+          "departs": "16:20",
+          "arrives": "19:25",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "2356"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5413",
+          "departs": "16:20",
+          "arrives": "19:25",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "4"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5413",
+          "departs": "16:20",
+          "arrives": "19:25",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "7"
+        },
+        {
+          "airline": "TV",
+          "number": "TV9866",
+          "departs": "17:25",
+          "arrives": "20:50",
+          "arrivalDay": 0,
+          "type": "A19N",
+          "days": "12"
+        },
+        {
+          "airline": "TV",
+          "number": "TV9866",
+          "departs": "17:25",
+          "arrives": "20:50",
+          "arrivalDay": 0,
+          "type": "A319",
+          "days": "34"
+        },
+        {
+          "airline": "TV",
+          "number": "TV9866",
+          "departs": "17:25",
+          "arrives": "20:50",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4496",
+          "departs": "18:10",
+          "arrives": "21:40",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "2456"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4522",
+          "departs": "19:15",
+          "arrives": "23:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4522",
+          "departs": "19:15",
+          "arrives": "22:40",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4522",
+          "departs": "19:15",
+          "arrives": "23:00",
+          "arrivalDay": 0,
+          "type": "A319",
+          "days": "3"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4522",
+          "departs": "19:15",
+          "arrives": "22:40",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "46"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4522",
+          "departs": "19:15",
+          "arrives": "23:00",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4522",
+          "departs": "19:15",
+          "arrives": "23:00",
+          "arrivalDay": 0,
+          "type": "",
+          "days": "7",
+          "body": "wide"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5415",
+          "departs": "19:30",
+          "arrives": "22:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5417",
+          "departs": "21:05",
+          "arrives": "00:20",
+          "arrivalDay": 1,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5447",
+          "departs": "21:10",
+          "arrives": "00:25",
+          "arrivalDay": 1,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4502",
+          "departs": "21:15",
+          "arrives": "00:35",
+          "arrivalDay": 1,
+          "type": "A21N",
+          "days": "12346"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4502",
+          "departs": "21:15",
+          "arrives": "00:35",
+          "arrivalDay": 1,
+          "type": "",
+          "days": "57",
+          "body": "wide"
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "pvg-dep",
+        "pvg-can-calendar",
+        "caac-w26",
+        "aq1012",
+        "aq1012-alt",
+        "hu7232",
+        "hu7432",
+        "pvg-can-check"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ3549",
+          "departs": "06:55",
+          "arrives": "09:35",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3549",
+          "departs": "06:55",
+          "arrives": "09:35",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "24567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3549",
+          "departs": "06:55",
+          "arrives": "09:35",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "3"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8505",
+          "departs": "07:55",
+          "arrives": "10:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8505",
+          "departs": "08:00",
+          "arrives": "10:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "123467"
+        },
+        {
+          "airline": "HO",
+          "number": "HO2287",
+          "departs": "08:45",
+          "arrives": "11:20",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "134567"
+        },
+        {
+          "airline": "HO",
+          "number": "HO2287",
+          "departs": "08:45",
+          "arrives": "11:20",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "2"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9305",
+          "departs": "09:00",
+          "arrives": "11:35",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "15"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9305",
+          "departs": "09:00",
+          "arrives": "11:35",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "234"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9305",
+          "departs": "09:00",
+          "arrives": "11:35",
+          "arrivalDay": 0,
+          "type": "B38M",
+          "days": "67"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8581",
+          "departs": "09:50",
+          "arrives": "12:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "124567"
+        },
+        {
+          "airline": "AQ",
+          "number": "AQ1006",
+          "departs": "10:20",
+          "arrives": "13:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1357"
+        },
+        {
+          "airline": "AQ",
+          "number": "AQ1006",
+          "departs": "10:50",
+          "arrives": "13:35",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "246"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7432",
+          "departs": "12:05",
+          "arrives": "14:55",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "1234567"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9534",
+          "departs": "12:10",
+          "arrives": "14:40",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5329",
+          "departs": "13:30",
+          "arrives": "16:15",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "13"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5329",
+          "departs": "13:30",
+          "arrives": "16:15",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "5"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5329",
+          "departs": "13:35",
+          "arrives": "16:15",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "2"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5329",
+          "departs": "13:35",
+          "arrives": "16:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "4"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5329",
+          "departs": "13:35",
+          "arrives": "16:15",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "67"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8347",
+          "departs": "15:40",
+          "arrives": "18:20",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "12457"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7232",
+          "departs": "16:30",
+          "arrives": "19:20",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5311",
+          "departs": "16:50",
+          "arrives": "19:30",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "1234567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1865",
+          "departs": "17:05",
+          "arrives": "19:40",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "157"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1865",
+          "departs": "17:05",
+          "arrives": "20:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "2346"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3585",
+          "departs": "17:50",
+          "arrives": "20:35",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "146"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3585",
+          "departs": "17:50",
+          "arrives": "20:35",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "2"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3585",
+          "departs": "17:50",
+          "arrives": "20:35",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "357"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9536",
+          "departs": "18:50",
+          "arrives": "21:45",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "13"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9536",
+          "departs": "18:50",
+          "arrives": "21:45",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "24567"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8565",
+          "departs": "20:10",
+          "arrives": "22:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "2"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8565",
+          "departs": "20:10",
+          "arrives": "22:55",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "46"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8212",
+          "departs": "20:25",
+          "arrives": "23:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "13567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8212",
+          "departs": "20:25",
+          "arrives": "23:15",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "24"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5325",
+          "departs": "21:15",
+          "arrives": "00:10",
+          "arrivalDay": 1,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "AQ",
+          "number": "AQ1012",
+          "departs": "21:20",
+          "arrives": "00:15",
+          "arrivalDay": 1,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3832",
+          "departs": "22:30",
+          "arrives": "01:15",
+          "arrivalDay": 1,
+          "type": "A21N",
+          "days": "137"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3832",
+          "departs": "22:30",
+          "arrives": "01:15",
+          "arrivalDay": 1,
+          "type": "A321",
+          "days": "24"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3832",
+          "departs": "22:30",
+          "arrives": "01:15",
+          "arrivalDay": 1,
+          "type": "B77W",
+          "days": "5"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3832",
+          "departs": "22:30",
+          "arrives": "01:15",
+          "arrivalDay": 1,
+          "type": "B38M",
+          "days": "6"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4538",
+          "departs": "23:05",
+          "arrives": "01:35",
+          "arrivalDay": 1,
+          "type": "A321",
+          "days": "46"
+        }
+      ]
+    },
+    {
+      "from": "SHA",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "sha-dep",
+        "sha-can-calendar",
+        "caac-w26",
+        "9c-fleet",
+        "9c8835",
+        "mu-fleet",
+        "mu5309",
+        "cz-a359"
+      ],
+      "flights": [
+        {
+          "airline": "9C",
+          "number": "9C8835",
+          "departs": "07:20",
+          "arrives": "09:50",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9301",
+          "departs": "07:30",
+          "arrives": "10:05",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "13456"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9301",
+          "departs": "07:30",
+          "arrives": "10:05",
+          "arrivalDay": 0,
+          "type": "B38M",
+          "days": "2"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9301",
+          "departs": "07:30",
+          "arrives": "10:05",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "7"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1855",
+          "departs": "08:00",
+          "arrives": "10:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8543",
+          "departs": "08:30",
+          "arrives": "11:10",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "1234567"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9303",
+          "departs": "08:30",
+          "arrives": "11:05",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3596",
+          "departs": "08:50",
+          "arrives": "11:20",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5309",
+          "departs": "09:30",
+          "arrives": "12:05",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5301",
+          "departs": "10:30",
+          "arrives": "13:05",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "1"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5301",
+          "departs": "10:30",
+          "arrives": "13:05",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "24567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5301",
+          "departs": "10:30",
+          "arrives": "13:05",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "3"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3534",
+          "departs": "10:50",
+          "arrives": "13:20",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "13457"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3534",
+          "departs": "10:50",
+          "arrives": "13:20",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "2"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3534",
+          "departs": "10:50",
+          "arrives": "13:20",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "6"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1857",
+          "departs": "10:55",
+          "arrives": "13:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9309",
+          "departs": "11:30",
+          "arrives": "14:15",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3524",
+          "departs": "11:50",
+          "arrives": "14:20",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "1247"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3524",
+          "departs": "11:50",
+          "arrives": "14:20",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "35"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3524",
+          "departs": "11:50",
+          "arrives": "14:20",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5305",
+          "departs": "12:30",
+          "arrives": "15:10",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "12345"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5305",
+          "departs": "12:30",
+          "arrives": "15:10",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "67"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1838",
+          "departs": "12:35",
+          "arrives": "14:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "9C",
+          "number": "9C6719",
+          "departs": "12:50",
+          "arrives": "15:30",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "9C",
+          "number": "9C6891",
+          "departs": "13:20",
+          "arrives": "16:00",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "1357"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3532",
+          "departs": "13:50",
+          "arrives": "16:20",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "124"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3532",
+          "departs": "13:50",
+          "arrives": "16:20",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "35"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3532",
+          "departs": "13:50",
+          "arrives": "16:30",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "6"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3532",
+          "departs": "13:50",
+          "arrives": "16:20",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "7"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8855",
+          "departs": "14:15",
+          "arrives": "16:55",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "12346"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8855",
+          "departs": "14:15",
+          "arrives": "17:00",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "57"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5307",
+          "departs": "14:30",
+          "arrives": "17:05",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "13567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5307",
+          "departs": "14:30",
+          "arrives": "17:05",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "24"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3538",
+          "departs": "14:50",
+          "arrives": "17:20",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1869",
+          "departs": "14:50",
+          "arrives": "17:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9313",
+          "departs": "15:30",
+          "arrives": "17:55",
+          "arrivalDay": 0,
+          "type": "B38M",
+          "days": "1"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9313",
+          "departs": "15:30",
+          "arrives": "17:55",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "23456"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9313",
+          "departs": "15:30",
+          "arrives": "17:55",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "7"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3540",
+          "departs": "15:50",
+          "arrives": "18:20",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "13457"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3540",
+          "departs": "15:50",
+          "arrives": "18:20",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "2"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3540",
+          "departs": "15:50",
+          "arrives": "18:20",
+          "arrivalDay": 0,
+          "type": "B38M",
+          "days": "6"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9315",
+          "departs": "16:30",
+          "arrives": "18:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9315",
+          "departs": "16:30",
+          "arrives": "18:55",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "234567"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1867",
+          "departs": "16:35",
+          "arrives": "19:05",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "12457"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1867",
+          "departs": "16:35",
+          "arrives": "19:05",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "3"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1867",
+          "departs": "16:35",
+          "arrives": "19:05",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "6"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3526",
+          "departs": "16:50",
+          "arrives": "19:20",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5313",
+          "departs": "16:55",
+          "arrives": "19:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "14"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5313",
+          "departs": "16:55",
+          "arrives": "19:30",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "23567"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1851",
+          "departs": "17:30",
+          "arrives": "20:05",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU9199",
+          "departs": "17:30",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "1234567"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8931",
+          "departs": "18:05",
+          "arrives": "20:30",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5327",
+          "departs": "18:30",
+          "arrives": "21:05",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "124567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5327",
+          "departs": "18:30",
+          "arrives": "21:05",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "3"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3572",
+          "departs": "18:50",
+          "arrives": "21:20",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "12"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3572",
+          "departs": "18:50",
+          "arrives": "21:20",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "3457"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3572",
+          "departs": "18:50",
+          "arrives": "21:20",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "6"
+        },
+        {
+          "airline": "CA",
+          "number": "CA4054",
+          "departs": "18:55",
+          "arrives": "21:35",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1357"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5315",
+          "departs": "19:35",
+          "arrives": "21:55",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "12345"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5315",
+          "departs": "19:35",
+          "arrives": "21:55",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "67"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3504",
+          "departs": "19:50",
+          "arrives": "22:30",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "1367"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3504",
+          "departs": "19:50",
+          "arrives": "22:30",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "25"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3504",
+          "departs": "19:50",
+          "arrives": "22:30",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "4"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1830",
+          "departs": "19:55",
+          "arrives": "22:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5317",
+          "departs": "20:30",
+          "arrives": "23:05",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "1234567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3546",
+          "departs": "20:50",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "1367"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3546",
+          "departs": "20:50",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "245"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8929",
+          "departs": "21:30",
+          "arrives": "00:10",
+          "arrivalDay": 1,
+          "type": "A21N",
+          "days": "246"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1853",
+          "departs": "21:30",
+          "arrives": "00:10",
+          "arrivalDay": 1,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8929",
+          "departs": "21:50",
+          "arrives": "00:30",
+          "arrivalDay": 1,
+          "type": "A21N",
+          "days": "1357"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3582",
+          "departs": "21:50",
+          "arrives": "00:30",
+          "arrivalDay": 1,
+          "type": "B738",
+          "days": "1"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3582",
+          "departs": "21:50",
+          "arrives": "00:30",
+          "arrivalDay": 1,
+          "type": "A21N",
+          "days": "2457"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3582",
+          "departs": "21:50",
+          "arrives": "00:30",
+          "arrivalDay": 1,
+          "type": "A320",
+          "days": "36"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5319",
+          "departs": "22:05",
+          "arrives": "00:40",
+          "arrivalDay": 1,
+          "type": "A359",
+          "days": "123"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5319",
+          "departs": "22:05",
+          "arrives": "00:40",
+          "arrivalDay": 1,
+          "type": "A332",
+          "days": "67"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5319",
+          "departs": "22:30",
+          "arrives": "01:15",
+          "arrivalDay": 1,
+          "type": "A332",
+          "days": "4"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5319",
+          "departs": "22:30",
+          "arrives": "01:05",
+          "arrivalDay": 1,
+          "type": "A332",
+          "days": "5"
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "SZX",
+      "complete": true,
+      "sources": [
+        "pvg-dep",
+        "pvg-szx-calendar",
+        "caac-w26",
+        "mu-fleet",
+        "zh-fleet",
+        "hu7728"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA1893",
+          "departs": "07:55",
+          "arrives": "10:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7726",
+          "departs": "08:55",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5331",
+          "departs": "09:00",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "157"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5331",
+          "departs": "09:00",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "23"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5331",
+          "departs": "09:00",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "4"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5331",
+          "departs": "09:00",
+          "arrives": "11:40",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "6"
+        },
+        {
+          "airline": "Y8",
+          "number": "Y87566",
+          "departs": "10:30",
+          "arrives": "13:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1357"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7722",
+          "departs": "11:15",
+          "arrives": "14:05",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "245"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9512",
+          "departs": "12:15",
+          "arrives": "14:50",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "13567"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9512",
+          "departs": "12:15",
+          "arrives": "14:50",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "24"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9514",
+          "departs": "13:20",
+          "arrives": "15:55",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "35"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9514",
+          "departs": "13:25",
+          "arrives": "16:10",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "1246"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9514",
+          "departs": "13:25",
+          "arrives": "16:10",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "7"
+        },
+        {
+          "airline": "Y8",
+          "number": "Y87566",
+          "departs": "13:30",
+          "arrives": "16:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "246"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5343",
+          "departs": "15:00",
+          "arrives": "17:50",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "123457"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5343",
+          "departs": "15:00",
+          "arrives": "17:50",
+          "arrivalDay": 0,
+          "type": "C919",
+          "days": "6"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9516",
+          "departs": "16:10",
+          "arrives": "18:50",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "26"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9516",
+          "departs": "16:10",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "47"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8579",
+          "departs": "16:55",
+          "arrives": "20:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "5"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8579",
+          "departs": "17:00",
+          "arrives": "20:00",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "1"
+        },
+        {
+          "airline": "CA",
+          "number": "CA8579",
+          "departs": "17:00",
+          "arrives": "20:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "23467"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7724",
+          "departs": "17:00",
+          "arrives": "19:45",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "34567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ6752",
+          "departs": "18:15",
+          "arrives": "21:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1357"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ6752",
+          "departs": "18:15",
+          "arrives": "21:00",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "246"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9520",
+          "departs": "18:15",
+          "arrives": "21:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9522",
+          "departs": "19:15",
+          "arrives": "22:15",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "135"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9522",
+          "departs": "19:15",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "24"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9522",
+          "departs": "19:15",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "6"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9522",
+          "departs": "19:15",
+          "arrives": "22:15",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "7"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8206",
+          "departs": "19:45",
+          "arrives": "22:25",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ6756",
+          "departs": "19:55",
+          "arrives": "22:45",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "3"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ6756",
+          "departs": "20:30",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "126"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ6756",
+          "departs": "20:30",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "4"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ6756",
+          "departs": "20:30",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "57"
+        },
+        {
+          "airline": "HU",
+          "number": "HU7728",
+          "departs": "20:30",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "123457"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9526",
+          "departs": "20:40",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1356"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9526",
+          "departs": "20:40",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "2"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9526",
+          "departs": "20:40",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "47"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9528",
+          "departs": "22:05",
+          "arrives": "00:40",
+          "arrivalDay": 1,
+          "type": "A320",
+          "days": "12357"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9528",
+          "departs": "22:05",
+          "arrives": "00:40",
+          "arrivalDay": 1,
+          "type": "B738",
+          "days": "46"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5359",
+          "departs": "22:10",
+          "arrives": "01:15",
+          "arrivalDay": 1,
+          "type": "A321",
+          "days": "1234567"
+        }
+      ]
+    },
+    {
+      "from": "SHA",
+      "to": "SZX",
+      "complete": true,
+      "sources": [
+        "sha-dep",
+        "sha-szx-calendar",
+        "caac-w26",
+        "9c-fleet",
+        "zh-fleet",
+        "zh9510",
+        "y87577",
+        "y87588"
+      ],
+      "flights": [
+        {
+          "airline": "9C",
+          "number": "9C8917",
+          "departs": "07:30",
+          "arrives": "10:10",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8917",
+          "departs": "07:30",
+          "arrives": "10:10",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5345",
+          "departs": "07:30",
+          "arrives": "10:05",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "MF",
+          "number": "MF8371",
+          "departs": "07:45",
+          "arrives": "10:30",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3590",
+          "departs": "07:55",
+          "arrives": "10:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "123456"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3590",
+          "departs": "07:55",
+          "arrives": "10:30",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "7"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1881",
+          "departs": "08:15",
+          "arrives": "10:35",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "123467"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1881",
+          "departs": "08:15",
+          "arrives": "10:35",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "5"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9331",
+          "departs": "08:30",
+          "arrives": "11:00",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "1234567"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9530",
+          "departs": "09:05",
+          "arrives": "11:30",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "123457"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9530",
+          "departs": "09:05",
+          "arrives": "11:30",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "6"
+        },
+        {
+          "airline": "MF",
+          "number": "MF8377",
+          "departs": "09:20",
+          "arrives": "11:55",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5333",
+          "departs": "09:25",
+          "arrives": "11:50",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "12567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5333",
+          "departs": "09:25",
+          "arrives": "11:50",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "3"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5333",
+          "departs": "09:25",
+          "arrives": "11:50",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "4"
+        },
+        {
+          "airline": "9C",
+          "number": "9C7519",
+          "departs": "09:35",
+          "arrives": "12:20",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "135"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1883",
+          "departs": "09:45",
+          "arrives": "12:05",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "12457"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1883",
+          "departs": "09:45",
+          "arrives": "12:05",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "3"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1883",
+          "departs": "09:45",
+          "arrives": "12:05",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5335",
+          "departs": "10:00",
+          "arrives": "12:35",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "1234567"
+        },
+        {
+          "airline": "9C",
+          "number": "9C7519",
+          "departs": "10:05",
+          "arrives": "12:45",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "7"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3576",
+          "departs": "10:10",
+          "arrives": "12:40",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "17"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3576",
+          "departs": "10:10",
+          "arrives": "12:40",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "2345"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3576",
+          "departs": "10:10",
+          "arrives": "12:40",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "6"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8881",
+          "departs": "10:50",
+          "arrives": "13:35",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "123457"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8881",
+          "departs": "11:05",
+          "arrives": "13:35",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "6"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3966",
+          "departs": "11:30",
+          "arrives": "14:00",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "1236"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3966",
+          "departs": "11:30",
+          "arrives": "13:55",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "4"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3966",
+          "departs": "11:30",
+          "arrives": "14:00",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "5"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3966",
+          "departs": "11:30",
+          "arrives": "14:00",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "7"
+        },
+        {
+          "airline": "FM",
+          "number": "FM9333",
+          "departs": "11:30",
+          "arrives": "14:00",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9502",
+          "departs": "11:40",
+          "arrives": "14:15",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "134567"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9502",
+          "departs": "11:40",
+          "arrives": "14:15",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "2"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5337",
+          "departs": "12:00",
+          "arrives": "14:40",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3554",
+          "departs": "12:30",
+          "arrives": "15:00",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "134"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3554",
+          "departs": "12:30",
+          "arrives": "14:55",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "2"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3554",
+          "departs": "12:30",
+          "arrives": "15:00",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "567"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9504",
+          "departs": "12:35",
+          "arrives": "14:55",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "1246"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9504",
+          "departs": "12:35",
+          "arrives": "14:55",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "357"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5339",
+          "departs": "13:00",
+          "arrives": "15:40",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "1234567"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8775",
+          "departs": "13:05",
+          "arrives": "15:50",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "MF",
+          "number": "MF8377",
+          "departs": "13:55",
+          "arrives": "16:35",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5341",
+          "departs": "13:55",
+          "arrives": "16:40",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "1257"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5341",
+          "departs": "13:55",
+          "arrives": "16:40",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "346"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3256",
+          "departs": "14:30",
+          "arrives": "17:10",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3256",
+          "departs": "14:30",
+          "arrives": "17:10",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "257"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3256",
+          "departs": "14:30",
+          "arrives": "17:10",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "346"
+        },
+        {
+          "airline": "MF",
+          "number": "MF8317",
+          "departs": "15:05",
+          "arrives": "17:45",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1885",
+          "departs": "15:10",
+          "arrives": "17:35",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "123467"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1885",
+          "departs": "15:10",
+          "arrives": "17:35",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "5"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3552",
+          "departs": "15:30",
+          "arrives": "18:10",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "13456"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3552",
+          "departs": "15:30",
+          "arrives": "18:10",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "2"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3552",
+          "departs": "15:30",
+          "arrives": "17:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "7"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9506",
+          "departs": "15:35",
+          "arrives": "18:10",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5349",
+          "departs": "15:55",
+          "arrives": "18:30",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3562",
+          "departs": "16:30",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "1"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3562",
+          "departs": "16:30",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "236"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3562",
+          "departs": "16:30",
+          "arrives": "19:15",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "47"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3562",
+          "departs": "16:30",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "5"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5351",
+          "departs": "17:00",
+          "arrives": "19:45",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "1234567"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8949",
+          "departs": "17:15",
+          "arrives": "19:50",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1789",
+          "departs": "17:25",
+          "arrives": "19:55",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "135"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1789",
+          "departs": "17:25",
+          "arrives": "20:00",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "2"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1789",
+          "departs": "17:25",
+          "arrives": "20:00",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "467"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3558",
+          "departs": "17:30",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3558",
+          "departs": "17:30",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "235"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3558",
+          "departs": "17:30",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "47"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3558",
+          "departs": "17:30",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "6"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9508",
+          "departs": "17:45",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1887",
+          "departs": "18:05",
+          "arrives": "20:35",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "125"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1887",
+          "departs": "18:05",
+          "arrives": "20:35",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "34"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1887",
+          "departs": "18:05",
+          "arrives": "20:35",
+          "arrivalDay": 0,
+          "type": "B789",
+          "days": "67"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3626",
+          "departs": "18:30",
+          "arrives": "21:15",
+          "arrivalDay": 0,
+          "type": "A20N",
+          "days": "15"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3626",
+          "departs": "18:30",
+          "arrives": "21:15",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "2"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3626",
+          "departs": "18:30",
+          "arrives": "21:15",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "3"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3626",
+          "departs": "18:30",
+          "arrives": "21:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "47"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3626",
+          "departs": "18:30",
+          "arrives": "21:15",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5353",
+          "departs": "18:30",
+          "arrives": "21:15",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "1234567"
+        },
+        {
+          "airline": "MF",
+          "number": "MF8331",
+          "departs": "18:45",
+          "arrives": "21:30",
+          "arrivalDay": 0,
+          "type": "B738",
+          "days": "1234567"
+        },
+        {
+          "airline": "9C",
+          "number": "9C7519",
+          "departs": "19:10",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "type": "A320",
+          "days": "246"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3564",
+          "departs": "19:30",
+          "arrives": "22:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "157"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3564",
+          "departs": "19:30",
+          "arrives": "22:15",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "23"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3564",
+          "departs": "19:30",
+          "arrives": "22:10",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "4"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3564",
+          "departs": "19:30",
+          "arrives": "22:15",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "6"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5355",
+          "departs": "19:30",
+          "arrives": "21:55",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3588",
+          "departs": "20:30",
+          "arrives": "22:55",
+          "arrivalDay": 0,
+          "type": "B77W",
+          "days": "1234567"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5357",
+          "departs": "20:30",
+          "arrives": "23:10",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "146"
+        },
+        {
+          "airline": "MU",
+          "number": "MU5357",
+          "departs": "20:30",
+          "arrives": "23:10",
+          "arrivalDay": 0,
+          "type": "A332",
+          "days": "2357"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9510",
+          "departs": "20:40",
+          "arrives": "23:15",
+          "arrivalDay": 0,
+          "type": "A359",
+          "days": "1"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9510",
+          "departs": "20:40",
+          "arrives": "23:15",
+          "arrivalDay": 0,
+          "type": "A21N",
+          "days": "256"
+        },
+        {
+          "airline": "ZH",
+          "number": "ZH9510",
+          "departs": "20:40",
+          "arrives": "23:15",
+          "arrivalDay": 0,
+          "type": "A333",
+          "days": "347"
+        },
+        {
+          "airline": "CA",
+          "number": "CA1862",
+          "departs": "21:15",
+          "arrives": "23:45",
+          "arrivalDay": 0,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "9C",
+          "number": "9C8955",
+          "departs": "21:30",
+          "arrives": "00:20",
+          "arrivalDay": 1,
+          "type": "A21N",
+          "days": "1234567"
+        },
+        {
+          "airline": "Y8",
+          "number": "Y87588",
+          "departs": "21:30",
+          "arrives": "00:05",
+          "arrivalDay": 1,
+          "type": "B738",
+          "days": "6"
+        },
+        {
+          "airline": "HO",
+          "number": "HO1889",
+          "departs": "21:35",
+          "arrives": "00:10",
+          "arrivalDay": 1,
+          "type": "A321",
+          "days": "1234567"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3567",
+          "departs": "22:30",
+          "arrives": "01:00",
+          "arrivalDay": 1,
+          "type": "A333",
+          "days": "1356"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3567",
+          "departs": "22:30",
+          "arrives": "01:15",
+          "arrivalDay": 1,
+          "type": "A21N",
+          "days": "2"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3567",
+          "departs": "22:30",
+          "arrives": "01:15",
+          "arrivalDay": 1,
+          "type": "A333",
+          "days": "4"
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3567",
+          "departs": "22:30",
+          "arrives": "00:55",
+          "arrivalDay": 1,
+          "type": "A333",
+          "days": "7"
+        },
+        {
+          "airline": "Y8",
+          "number": "Y87577",
+          "departs": "22:45",
+          "arrives": "01:15",
+          "arrivalDay": 1,
+          "type": "B738",
+          "days": "6"
+        }
+      ]
+    }
+  ]
+}

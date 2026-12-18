@@ -1,0 +1,935 @@
+{
+  "week": "2026-12-14",
+  "routes": [
+    {
+      "from": "TPE",
+      "to": "LAX",
+      "complete": true,
+      "sources": [
+        "tpew-df-tpe-lax",
+        "tpew-br",
+        "tpew-fi-br6",
+        "tpew-lax",
+        "tpew-fi-br12",
+        "tpew-fi-jx2",
+        "tpew-jx",
+        "tpew-fi-ci8",
+        "tpew-fi-br16"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "number": "BR6",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "11:20",
+          "arrives": "07:00",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-br",
+            "tpew-fi-br6",
+            "tpew-lax"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR12",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "19:40",
+          "arrives": "15:20",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-br",
+            "tpew-fi-br12",
+            "tpew-lax"
+          ]
+        },
+        {
+          "airline": "JX",
+          "number": "JX2",
+          "days": "1234567",
+          "type": "A35K",
+          "departs": "23:40",
+          "arrives": "19:05",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-fi-jx2",
+            "tpew-jx",
+            "tpew-lax"
+          ]
+        },
+        {
+          "airline": "CI",
+          "number": "CI8",
+          "days": "12",
+          "type": "A359",
+          "departs": "23:50",
+          "arrives": "19:25",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-fi-ci8",
+            "tpew-lax"
+          ]
+        },
+        {
+          "airline": "CI",
+          "number": "CI8",
+          "days": "34567",
+          "type": "B77W",
+          "departs": "23:50",
+          "arrives": "19:25",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-fi-ci8",
+            "tpew-lax"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR16",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "23:55",
+          "arrives": "19:35",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-br",
+            "tpew-fi-br16",
+            "tpew-lax"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "LAX",
+      "to": "TPE",
+      "complete": true,
+      "sources": [
+        "tpew-df-lax-tpe",
+        "tpew-br",
+        "tpew-fi-br5",
+        "tpew-fi-br11",
+        "tpew-fi-ci7",
+        "tpew-jx1",
+        "tpew-fi-jx1",
+        "tpew-jx",
+        "tpew-br15",
+        "tpew-fi-br15"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "number": "BR5",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "10:40",
+          "arrives": "17:20",
+          "arrivalDay": 1,
+          "sources": [
+            "tpew-br",
+            "tpew-fi-br5"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR11",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "22:35",
+          "arrives": "05:15",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-br",
+            "tpew-fi-br11"
+          ]
+        },
+        {
+          "airline": "CI",
+          "number": "CI7",
+          "days": "12",
+          "type": "A359",
+          "departs": "22:40",
+          "arrives": "05:20",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-fi-ci7"
+          ]
+        },
+        {
+          "airline": "CI",
+          "number": "CI7",
+          "days": "34567",
+          "type": "B77W",
+          "departs": "22:40",
+          "arrives": "05:20",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-fi-ci7"
+          ]
+        },
+        {
+          "airline": "JX",
+          "number": "JX1",
+          "days": "1234567",
+          "type": "A35K",
+          "departs": "22:50",
+          "arrives": "05:30",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-jx1",
+            "tpew-fi-jx1",
+            "tpew-jx"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR15",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "23:00",
+          "arrives": "05:40",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-br",
+            "tpew-br15",
+            "tpew-fi-br15"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "SFO",
+      "complete": true,
+      "sources": [
+        "tpew-df-tpe-sfo",
+        "tpew-jxsfo",
+        "tpew-sfo",
+        "tpew-fi-jx12",
+        "tpew-jx",
+        "tpew-fi-ua872",
+        "tpew-br",
+        "tpew-fi-br8",
+        "tpew-fi-br18",
+        "tpew-fi-ua852",
+        "tpew-ua772",
+        "tpew-br28",
+        "tpew-fi-br28",
+        "tpew-fi-ci4"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX12",
+          "days": "12357",
+          "type": "A35K",
+          "departs": "00:05",
+          "arrives": "19:10",
+          "arrivalDay": -1,
+          "sources": [
+            "tpew-jxsfo",
+            "tpew-sfo",
+            "tpew-fi-jx12",
+            "tpew-jx"
+          ]
+        },
+        {
+          "airline": "JX",
+          "number": "JX12",
+          "days": "46",
+          "type": "A359",
+          "departs": "00:05",
+          "arrives": "19:10",
+          "arrivalDay": -1,
+          "sources": [
+            "tpew-jxsfo",
+            "tpew-sfo",
+            "tpew-fi-jx12"
+          ]
+        },
+        {
+          "airline": "UA",
+          "number": "UA872",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "11:10",
+          "arrives": "06:45",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-sfo",
+            "tpew-fi-ua872"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR8",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "11:30",
+          "arrives": "06:40",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-br",
+            "tpew-sfo",
+            "tpew-fi-br8"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR18",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "19:50",
+          "arrives": "15:00",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-br",
+            "tpew-sfo",
+            "tpew-fi-br18"
+          ]
+        },
+        {
+          "airline": "UA",
+          "number": "UA852",
+          "days": "1234567",
+          "type": "B772",
+          "departs": "23:20",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-sfo",
+            "tpew-fi-ua852",
+            "tpew-ua772"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR28",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "23:30",
+          "arrives": "18:40",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-br",
+            "tpew-sfo",
+            "tpew-br28",
+            "tpew-fi-br28"
+          ]
+        },
+        {
+          "airline": "CI",
+          "number": "CI4",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "23:45",
+          "arrives": "18:45",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-sfo",
+            "tpew-fi-ci4"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SFO",
+      "to": "TPE",
+      "complete": true,
+      "sources": [
+        "tpew-df-sfo-tpe",
+        "tpew-br",
+        "tpew-sfo",
+        "tpew-fi-br7",
+        "tpew-fi-ua871",
+        "tpew-fi-ua853",
+        "tpew-ua772",
+        "tpew-jxsfo",
+        "tpew-jx11",
+        "tpew-fi-jx11",
+        "tpew-jx",
+        "tpew-br27",
+        "tpew-fi-br27",
+        "tpew-ci3",
+        "tpew-fi-ci3",
+        "tpew-fi-br17"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "number": "BR7",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "12:00",
+          "arrives": "18:00",
+          "arrivalDay": 1,
+          "sources": [
+            "tpew-br",
+            "tpew-sfo",
+            "tpew-fi-br7"
+          ]
+        },
+        {
+          "airline": "UA",
+          "number": "UA871",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "13:35",
+          "arrives": "19:50",
+          "arrivalDay": 1,
+          "sources": [
+            "tpew-sfo",
+            "tpew-fi-ua871"
+          ]
+        },
+        {
+          "airline": "UA",
+          "number": "UA853",
+          "days": "1234567",
+          "type": "B772",
+          "departs": "23:10",
+          "arrives": "05:45",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-sfo",
+            "tpew-fi-ua853",
+            "tpew-ua772"
+          ]
+        },
+        {
+          "airline": "JX",
+          "number": "JX11",
+          "days": "12467",
+          "type": "A35K",
+          "departs": "23:10",
+          "arrives": "05:15",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-jxsfo",
+            "tpew-sfo",
+            "tpew-jx11",
+            "tpew-fi-jx11",
+            "tpew-jx"
+          ]
+        },
+        {
+          "airline": "JX",
+          "number": "JX11",
+          "days": "35",
+          "type": "A359",
+          "departs": "23:10",
+          "arrives": "05:15",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-jxsfo",
+            "tpew-sfo",
+            "tpew-jx11",
+            "tpew-fi-jx11"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR27",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "23:30",
+          "arrives": "05:40",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-br",
+            "tpew-sfo",
+            "tpew-br27",
+            "tpew-fi-br27"
+          ]
+        },
+        {
+          "airline": "CI",
+          "number": "CI3",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "23:40",
+          "arrives": "05:45",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-sfo",
+            "tpew-ci3",
+            "tpew-fi-ci3"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR17",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "23:50",
+          "arrives": "06:00",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-br",
+            "tpew-sfo",
+            "tpew-fi-br17"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "SEA",
+      "complete": true,
+      "sources": [
+        "tpew-df-tpe-sea",
+        "tpew-dl",
+        "tpew-fi-dl68",
+        "tpew-fi-jx32",
+        "tpew-br",
+        "tpew-fi-br24",
+        "tpew-fi-ci22",
+        "tpew-fi-br26"
+      ],
+      "flights": [
+        {
+          "airline": "DL",
+          "number": "DL68",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "10:55",
+          "arrives": "05:35",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-dl",
+            "tpew-fi-dl68"
+          ]
+        },
+        {
+          "airline": "JX",
+          "number": "JX32",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "20:30",
+          "arrives": "15:05",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-fi-jx32"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR24",
+          "days": "246",
+          "type": "B78X",
+          "departs": "23:00",
+          "arrives": "17:30",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-br",
+            "tpew-fi-br24"
+          ]
+        },
+        {
+          "airline": "CI",
+          "number": "CI22",
+          "days": "12467",
+          "type": "A359",
+          "departs": "23:35",
+          "arrives": "18:10",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-fi-ci22"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR26",
+          "days": "1234567",
+          "type": "B78X",
+          "departs": "23:40",
+          "arrives": "18:10",
+          "arrivalDay": 0,
+          "sources": [
+            "tpew-br",
+            "tpew-fi-br26"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SEA",
+      "to": "TPE",
+      "complete": true,
+      "sources": [
+        "tpew-df-sea-tpe",
+        "tpew-ci21",
+        "tpew-fi-ci21",
+        "tpew-br",
+        "tpew-br25-shift",
+        "tpew-br25",
+        "tpew-fi-br25",
+        "tpew-dl",
+        "tpew-sea",
+        "tpew-dl69",
+        "tpew-fi-dl69",
+        "tpew-fi-br23",
+        "tpew-br1025-check",
+        "tpew-br1025",
+        "tpew-fi-jx31"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI21",
+          "days": "12357",
+          "type": "A359",
+          "departs": "00:10",
+          "arrives": "05:20",
+          "arrivalDay": 1,
+          "sources": [
+            "tpew-ci21",
+            "tpew-fi-ci21"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR25",
+          "days": "1567",
+          "type": "B78X",
+          "departs": "00:10",
+          "arrives": "05:20",
+          "arrivalDay": 1,
+          "sources": [
+            "tpew-br",
+            "tpew-br25-shift",
+            "tpew-br25",
+            "tpew-fi-br25"
+          ]
+        },
+        {
+          "airline": "DL",
+          "number": "DL69",
+          "days": "12345",
+          "type": "A359",
+          "departs": "15:00",
+          "arrives": "20:30",
+          "arrivalDay": 1,
+          "sources": [
+            "tpew-dl",
+            "tpew-sea",
+            "tpew-dl69",
+            "tpew-fi-dl69"
+          ]
+        },
+        {
+          "airline": "DL",
+          "number": "DL69",
+          "days": "67",
+          "type": "A359",
+          "departs": "14:55",
+          "arrives": "20:30",
+          "arrivalDay": 1,
+          "sources": [
+            "tpew-dl",
+            "tpew-sea",
+            "tpew-dl69",
+            "tpew-fi-dl69"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR23",
+          "days": "246",
+          "type": "B78X",
+          "departs": "23:30",
+          "arrives": "04:40",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-br",
+            "tpew-fi-br23"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR1025",
+          "days": "1",
+          "type": "B78X",
+          "departs": "23:40",
+          "arrives": "04:50",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-br",
+            "tpew-br1025-check",
+            "tpew-br1025"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR25",
+          "days": "23",
+          "type": "B78X",
+          "departs": "23:40",
+          "arrives": "04:50",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-br",
+            "tpew-br25-shift",
+            "tpew-br25",
+            "tpew-fi-br25"
+          ]
+        },
+        {
+          "airline": "JX",
+          "number": "JX31",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "23:45",
+          "arrives": "04:55",
+          "arrivalDay": 2,
+          "sources": [
+            "tpew-fi-jx31"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "tpew-ci3": {
+      "title": "FlightStats · CI3 · 18 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/CI/3?date=18&flightId=1425629316&month=12&year=2026"
+    },
+    "tpew-ci21": {
+      "title": "FlightStats · CI21 · 18 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/CI/21?date=18&flightId=1425629305&month=12&year=2026"
+    },
+    "tpew-jx1": {
+      "title": "AirNav Radar · JX1 · 17 Dec",
+      "url": "https://www.airnavradar.com/data/flights/JX1/2974817046"
+    },
+    "tpew-jx11": {
+      "title": "AirNav Radar · JX11 · 18 Dec",
+      "url": "https://www.airnavradar.com/data/flights/JX11/3006762806"
+    },
+    "tpew-jxsfo": {
+      "title": "AeroRoutes · STARLUX · SFO · W26/27",
+      "url": "https://www.aeroroutes.com/eng/260930-jxnw26us"
+    },
+    "tpew-br": {
+      "title": "EVA Air · 2026 · LAX / SEA / SFO",
+      "url": "https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/flight/2026usaxmas.html"
+    },
+    "tpew-sfo": {
+      "title": "San Francisco International Airport · Asia",
+      "url": "https://www.flysfo.com/nonstop/where-we-fly-asia"
+    },
+    "tpew-dl": {
+      "title": "Delta · Dec 2026 · pp. 4, 9",
+      "url": "https://www.deltacargo.com/content/dam/cargo/images/pdf/December2026InternationalFlightSchedule.pdf"
+    },
+    "tpew-sea": {
+      "title": "Port of Seattle · DL69 · 18–19 Dec",
+      "url": "https://www.portseattle.org/sea/flight-status?airline=&arr_or_depart=D&arrive_city=&datetime_end=&datetime_start=&depart_city=&flightNo=&flight_date=&orderby=City&page=38"
+    },
+    "tpew-dl69": {
+      "title": "FlightStats · DL69",
+      "url": "https://www.flightstats.com/v2/flight-tracker/DL/69"
+    },
+    "tpew-br15": {
+      "title": "FlightStats · BR15 · 18 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/BR/15?date=18&flightId=1425626588&month=12&year=2026"
+    },
+    "tpew-br27": {
+      "title": "FlightStats · BR27 · 15 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/BR/027"
+    },
+    "tpew-br28": {
+      "title": "Flightera · BR28 · 15 Dec",
+      "url": "https://www.flightera.net/en/flight_details/EVA%2BAirways-Taipei-San%2BFrancisco/BR28/RCTP/2026-12-15"
+    },
+    "tpew-br25": {
+      "title": "FlightStats · BR25 · 15 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/BR/25?date=15&flightId=1425136306&month=12&year=2026"
+    },
+    "tpew-br25-shift": {
+      "title": "PlaneMapper · BR25 · 15–16 Dec",
+      "url": "https://www.planemapper.com/flights/BR25"
+    },
+    "tpew-br1025": {
+      "title": "AirNav Radar · BR1025 · 14 Dec",
+      "url": "https://www.airnavradar.com/data/flights/BR1025"
+    },
+    "tpew-br1025-check": {
+      "title": "AirportOverview · BR1025 · 14 Dec",
+      "url": "https://www.airportoverview.com/flights/track/BR/1025"
+    },
+    "tpew-ua772": {
+      "title": "AeroLOPA · United · B772",
+      "url": "https://www.aerolopa.com/routes/ua/boeing-777-200"
+    },
+    "tpew-lax": {
+      "title": "Aviability · TPE–LAX · 17 Dec",
+      "url": "https://aviability.com/en/route/tpe-taipei-taoyuan/lax-los-angeles/available-flights"
+    },
+    "tpew-jx": {
+      "title": "STARLUX · A350-1000",
+      "url": "https://www.starlux-airlines.com/en-US/experience/walk-into-starlux/our-fleet/a350-1000"
+    },
+    "tpew-df-tpe-lax": {
+      "title": "DirectFlights · TPE-LAX",
+      "url": "https://www.directflights.com/TPE-LAX"
+    },
+    "tpew-fi-br6": {
+      "title": "Flight.info · BR6",
+      "url": "https://www.flight.info/BR6"
+    },
+    "tpew-fi-br12": {
+      "title": "Flight.info · BR12",
+      "url": "https://www.flight.info/BR12"
+    },
+    "tpew-fi-jx2": {
+      "title": "Flight.info · JX2",
+      "url": "https://www.flight.info/JX2"
+    },
+    "tpew-fi-ci8": {
+      "title": "Flight.info · CI8",
+      "url": "https://www.flight.info/CI8"
+    },
+    "tpew-fi-br16": {
+      "title": "Flight.info · BR16",
+      "url": "https://www.flight.info/BR16"
+    },
+    "tpew-df-lax-tpe": {
+      "title": "DirectFlights · LAX-TPE",
+      "url": "https://www.directflights.com/LAX-TPE"
+    },
+    "tpew-fi-br5": {
+      "title": "Flight.info · BR5",
+      "url": "https://www.flight.info/BR5"
+    },
+    "tpew-fi-br11": {
+      "title": "Flight.info · BR11",
+      "url": "https://www.flight.info/BR11"
+    },
+    "tpew-fi-ci7": {
+      "title": "Flight.info · CI7",
+      "url": "https://www.flight.info/CI7"
+    },
+    "tpew-fi-jx1": {
+      "title": "Flight.info · JX1",
+      "url": "https://www.flight.info/JX1"
+    },
+    "tpew-fi-br15": {
+      "title": "Flight.info · BR15",
+      "url": "https://www.flight.info/BR15"
+    },
+    "tpew-df-tpe-sfo": {
+      "title": "DirectFlights · TPE-SFO",
+      "url": "https://www.directflights.com/TPE-SFO"
+    },
+    "tpew-fi-jx12": {
+      "title": "Flight.info · JX12",
+      "url": "https://www.flight.info/JX12"
+    },
+    "tpew-fi-ua872": {
+      "title": "Flight.info · UA872",
+      "url": "https://www.flight.info/UA872"
+    },
+    "tpew-fi-br8": {
+      "title": "Flight.info · BR8",
+      "url": "https://www.flight.info/BR8"
+    },
+    "tpew-fi-br18": {
+      "title": "Flight.info · BR18",
+      "url": "https://www.flight.info/BR18"
+    },
+    "tpew-fi-ua852": {
+      "title": "Flight.info · UA852",
+      "url": "https://www.flight.info/UA852"
+    },
+    "tpew-fi-br28": {
+      "title": "Flight.info · BR28",
+      "url": "https://www.flight.info/BR28"
+    },
+    "tpew-fi-ci4": {
+      "title": "Flight.info · CI4",
+      "url": "https://www.flight.info/CI4"
+    },
+    "tpew-df-sfo-tpe": {
+      "title": "DirectFlights · SFO-TPE",
+      "url": "https://www.directflights.com/SFO-TPE"
+    },
+    "tpew-fi-br7": {
+      "title": "Flight.info · BR7",
+      "url": "https://www.flight.info/BR7"
+    },
+    "tpew-fi-ua871": {
+      "title": "Flight.info · UA871",
+      "url": "https://www.flight.info/UA871"
+    },
+    "tpew-fi-ua853": {
+      "title": "Flight.info · UA853",
+      "url": "https://www.flight.info/UA853"
+    },
+    "tpew-fi-jx11": {
+      "title": "Flight.info · JX11",
+      "url": "https://www.flight.info/JX11"
+    },
+    "tpew-fi-br27": {
+      "title": "Flight.info · BR27",
+      "url": "https://www.flight.info/BR27"
+    },
+    "tpew-fi-ci3": {
+      "title": "Flight.info · CI3",
+      "url": "https://www.flight.info/CI3"
+    },
+    "tpew-fi-br17": {
+      "title": "Flight.info · BR17",
+      "url": "https://www.flight.info/BR17"
+    },
+    "tpew-df-tpe-sea": {
+      "title": "DirectFlights · TPE-SEA",
+      "url": "https://www.directflights.com/TPE-SEA"
+    },
+    "tpew-fi-dl68": {
+      "title": "Flight.info · DL68",
+      "url": "https://www.flight.info/DL68"
+    },
+    "tpew-fi-jx32": {
+      "title": "Flight.info · JX32",
+      "url": "https://www.flight.info/JX32"
+    },
+    "tpew-fi-br24": {
+      "title": "Flight.info · BR24",
+      "url": "https://www.flight.info/BR24"
+    },
+    "tpew-fi-ci22": {
+      "title": "Flight.info · CI22",
+      "url": "https://www.flight.info/CI22"
+    },
+    "tpew-fi-br26": {
+      "title": "Flight.info · BR26",
+      "url": "https://www.flight.info/BR26"
+    },
+    "tpew-df-sea-tpe": {
+      "title": "DirectFlights · SEA-TPE",
+      "url": "https://www.directflights.com/SEA-TPE"
+    },
+    "tpew-fi-ci21": {
+      "title": "Flight.info · CI21",
+      "url": "https://www.flight.info/CI21"
+    },
+    "tpew-fi-br25": {
+      "title": "Flight.info · BR25",
+      "url": "https://www.flight.info/BR25"
+    },
+    "tpew-fi-dl69": {
+      "title": "Flight.info · DL69",
+      "url": "https://www.flight.info/DL69"
+    },
+    "tpew-fi-br23": {
+      "title": "Flight.info · BR23",
+      "url": "https://www.flight.info/BR23"
+    },
+    "tpew-fi-jx31": {
+      "title": "Flight.info · JX31",
+      "url": "https://www.flight.info/JX31"
+    }
+  }
+}

@@ -1,0 +1,940 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "vaSyd": {
+      "title": "Virgin Australia · Sydney to Melbourne",
+      "url": "https://www.virginaustralia.com/en-au/flights-from-sydney-to-melbourne"
+    },
+    "vaMel": {
+      "title": "Virgin Australia · Melbourne to Sydney",
+      "url": "https://www.virginaustralia.com/en-au/flights-from-melbourne-to-sydney"
+    },
+    "vaFleet": {
+      "title": "Virgin Australia · Melbourne aircraft",
+      "url": "https://www.virginaustralia.com/en-au/flights-to-melbourne"
+    },
+    "depSyd": {
+      "title": "FlightsFrom · SYD · 14–20 Dec 2026",
+      "url": "https://www.flightsfrom.com/SYD/departures?departureDate=2026-12-14"
+    },
+    "depMel": {
+      "title": "FlightsFrom · MEL · 14–20 Dec 2026",
+      "url": "https://www.flightsfrom.com/MEL/departures?departureDate=2026-12-14"
+    },
+    "calSyd": {
+      "title": "FlyTeam · SYD–MEL · December 2026",
+      "url": "https://flyteam.jp/en/airline_route/syd_mel/flight_schedule/2026/12"
+    },
+    "calMel": {
+      "title": "FlyTeam · MEL–SYD · December 2026",
+      "url": "https://flyteam.jp/en/airline_route/mel_syd/flight_schedule"
+    },
+    "ex800": {
+      "title": "Flight.info · VA800",
+      "url": "https://www.flight.info/VA800"
+    },
+    "ex804": {
+      "title": "FlightStats · VA804 · 14 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/VA/804?date=14&flightId=1425021044&month=12&year=2026"
+    },
+    "ex803": {
+      "title": "FlightStats · VA803 · 16 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/VA/803?date=16&flightId=1425362767&month=12&year=2026"
+    }
+  },
+  "routes": [
+    {
+      "from": "SYD",
+      "to": "MEL",
+      "complete": false,
+      "sources": [
+        "vaSyd",
+        "depSyd",
+        "calSyd",
+        "vaFleet",
+        "ex800",
+        "ex804"
+      ],
+      "flights": [
+        {
+          "airline": "VA",
+          "number": "VA800",
+          "days": "13",
+          "type": "B737",
+          "departs": "06:00",
+          "arrives": "07:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA800",
+          "days": "24",
+          "type": "B38M",
+          "departs": "06:00",
+          "arrives": "07:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA800",
+          "days": "567",
+          "type": "B738",
+          "departs": "06:00",
+          "arrives": "07:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA804",
+          "days": "145",
+          "type": "B738",
+          "departs": "06:30",
+          "arrives": "08:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA808",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "07:00",
+          "arrives": "08:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA810",
+          "days": "12345",
+          "type": "B738",
+          "departs": "07:15",
+          "arrives": "08:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA812",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "07:30",
+          "arrives": "09:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA816",
+          "days": "1",
+          "type": "B738",
+          "departs": "08:00",
+          "arrives": "09:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA816",
+          "days": "234567",
+          "type": "B38M",
+          "departs": "08:00",
+          "arrives": "09:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA820",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "08:30",
+          "arrives": "10:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA824",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "09:00",
+          "arrives": "10:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA826",
+          "days": "123",
+          "type": "B737",
+          "departs": "09:30",
+          "arrives": "11:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA826",
+          "days": "4567",
+          "type": "B738",
+          "departs": "09:30",
+          "arrives": "11:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA830",
+          "days": "16",
+          "type": "B38M",
+          "departs": "10:00",
+          "arrives": "11:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA830",
+          "days": "23457",
+          "type": "B738",
+          "departs": "10:00",
+          "arrives": "11:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA832",
+          "days": "1457",
+          "type": "B738",
+          "departs": "10:30",
+          "arrives": "12:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA834",
+          "days": "134567",
+          "type": "B738",
+          "departs": "11:00",
+          "arrives": "12:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA834",
+          "days": "2",
+          "type": "B38M",
+          "departs": "11:00",
+          "arrives": "12:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA836",
+          "days": "4567",
+          "type": "B738",
+          "departs": "11:30",
+          "arrives": "13:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA838",
+          "days": "12357",
+          "type": "B738",
+          "departs": "12:00",
+          "arrives": "13:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA838",
+          "days": "46",
+          "type": "B38M",
+          "departs": "12:00",
+          "arrives": "13:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA842",
+          "days": "123456",
+          "type": "B738",
+          "departs": "13:00",
+          "arrives": "14:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA842",
+          "days": "7",
+          "type": "B737",
+          "departs": "13:00",
+          "arrives": "14:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA846",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "14:00",
+          "arrives": "15:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA850",
+          "days": "4567",
+          "type": "B738",
+          "departs": "15:00",
+          "arrives": "16:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA858",
+          "days": "157",
+          "type": "B38M",
+          "departs": "16:00",
+          "arrives": "17:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA858",
+          "days": "2346",
+          "type": "B738",
+          "departs": "16:00",
+          "arrives": "17:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA862",
+          "days": "157",
+          "type": "B738",
+          "departs": "16:30",
+          "arrives": "18:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA866",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "17:00",
+          "arrives": "18:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA870",
+          "days": "145",
+          "type": "B737",
+          "departs": "17:30",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA870",
+          "days": "7",
+          "type": "B738",
+          "departs": "17:30",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA874",
+          "days": "15",
+          "type": "B38M",
+          "departs": "18:00",
+          "arrives": "19:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA874",
+          "days": "23",
+          "type": "B737",
+          "departs": "18:00",
+          "arrives": "19:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA874",
+          "days": "47",
+          "type": "B738",
+          "departs": "18:00",
+          "arrives": "19:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA876",
+          "days": "45",
+          "type": "B738",
+          "departs": "18:15",
+          "arrives": "19:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA876",
+          "days": "7",
+          "type": "B38M",
+          "departs": "18:15",
+          "arrives": "19:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA878",
+          "days": "123457",
+          "type": "B738",
+          "departs": "18:30",
+          "arrives": "20:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA882",
+          "days": "13457",
+          "type": "B738",
+          "departs": "19:00",
+          "arrives": "20:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA882",
+          "days": "26",
+          "type": "B38M",
+          "departs": "19:00",
+          "arrives": "20:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA884",
+          "days": "457",
+          "type": "B738",
+          "departs": "19:15",
+          "arrives": "20:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA886",
+          "days": "345",
+          "type": "B738",
+          "departs": "19:30",
+          "arrives": "21:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA886",
+          "days": "7",
+          "type": "B38M",
+          "departs": "19:30",
+          "arrives": "21:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA888",
+          "days": "5",
+          "type": "B738",
+          "departs": "20:00",
+          "arrives": "21:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA888",
+          "days": "7",
+          "type": "B38M",
+          "departs": "20:00",
+          "arrives": "21:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA898",
+          "days": "123457",
+          "type": "B38M",
+          "departs": "21:30",
+          "arrives": "23:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "SYD",
+      "complete": false,
+      "sources": [
+        "vaMel",
+        "depMel",
+        "calMel",
+        "vaFleet",
+        "ex803"
+      ],
+      "flights": [
+        {
+          "airline": "VA",
+          "number": "VA803",
+          "days": "1",
+          "type": "B738",
+          "departs": "06:00",
+          "arrives": "07:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA803",
+          "days": "234567",
+          "type": "B38M",
+          "departs": "06:00",
+          "arrives": "07:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA807",
+          "days": "14567",
+          "type": "B738",
+          "departs": "06:30",
+          "arrives": "07:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA811",
+          "days": "123456",
+          "type": "B38M",
+          "departs": "07:00",
+          "arrives": "08:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA811",
+          "days": "7",
+          "type": "B738",
+          "departs": "07:00",
+          "arrives": "08:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA813",
+          "days": "13",
+          "type": "B737",
+          "departs": "07:15",
+          "arrives": "08:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA813",
+          "days": "245",
+          "type": "B738",
+          "departs": "07:15",
+          "arrives": "08:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA815",
+          "days": "1",
+          "type": "B38M",
+          "departs": "07:30",
+          "arrives": "08:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA815",
+          "days": "245",
+          "type": "B737",
+          "departs": "07:30",
+          "arrives": "08:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA815",
+          "days": "367",
+          "type": "B738",
+          "departs": "07:30",
+          "arrives": "08:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA819",
+          "days": "1",
+          "type": "B737",
+          "departs": "08:00",
+          "arrives": "09:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA819",
+          "days": "23457",
+          "type": "B738",
+          "departs": "08:00",
+          "arrives": "09:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA819",
+          "days": "6",
+          "type": "B38M",
+          "departs": "08:00",
+          "arrives": "09:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA823",
+          "days": "134",
+          "type": "B737",
+          "departs": "08:30",
+          "arrives": "09:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA823",
+          "days": "2",
+          "type": "B38M",
+          "departs": "08:30",
+          "arrives": "09:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA823",
+          "days": "567",
+          "type": "B738",
+          "departs": "08:30",
+          "arrives": "09:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA827",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "09:00",
+          "arrives": "10:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA829",
+          "days": "57",
+          "type": "B738",
+          "departs": "09:30",
+          "arrives": "10:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA829",
+          "days": "6",
+          "type": "B38M",
+          "departs": "09:30",
+          "arrives": "10:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA833",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "10:00",
+          "arrives": "11:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA837",
+          "days": "1456",
+          "type": "B738",
+          "departs": "11:00",
+          "arrives": "12:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA837",
+          "days": "7",
+          "type": "B737",
+          "departs": "11:00",
+          "arrives": "12:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA841",
+          "days": "134567",
+          "type": "B738",
+          "departs": "12:00",
+          "arrives": "13:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA841",
+          "days": "2",
+          "type": "B38M",
+          "departs": "12:00",
+          "arrives": "13:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA845",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "13:00",
+          "arrives": "14:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA847",
+          "days": "5",
+          "type": "B738",
+          "departs": "13:30",
+          "arrives": "14:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA849",
+          "days": "134567",
+          "type": "B738",
+          "departs": "14:00",
+          "arrives": "15:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA849",
+          "days": "2",
+          "type": "B38M",
+          "departs": "14:00",
+          "arrives": "15:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA851",
+          "days": "57",
+          "type": "B738",
+          "departs": "14:30",
+          "arrives": "15:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA853",
+          "days": "1",
+          "type": "B38M",
+          "departs": "15:00",
+          "arrives": "16:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA853",
+          "days": "234567",
+          "type": "B738",
+          "departs": "15:00",
+          "arrives": "16:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA855",
+          "days": "123457",
+          "type": "B738",
+          "departs": "15:30",
+          "arrives": "16:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA859",
+          "days": "123456",
+          "type": "B738",
+          "departs": "16:00",
+          "arrives": "17:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA859",
+          "days": "7",
+          "type": "B38M",
+          "departs": "16:00",
+          "arrives": "17:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA863",
+          "days": "457",
+          "type": "B738",
+          "departs": "16:30",
+          "arrives": "17:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA867",
+          "days": "124567",
+          "type": "B738",
+          "departs": "17:00",
+          "arrives": "18:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA867",
+          "days": "3",
+          "type": "B38M",
+          "departs": "17:00",
+          "arrives": "18:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA869",
+          "days": "12345",
+          "type": "B738",
+          "departs": "17:15",
+          "arrives": "18:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA869",
+          "days": "7",
+          "type": "B38M",
+          "departs": "17:15",
+          "arrives": "18:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA871",
+          "days": "12457",
+          "type": "B738",
+          "departs": "17:30",
+          "arrives": "18:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA871",
+          "days": "3",
+          "type": "B38M",
+          "departs": "17:30",
+          "arrives": "18:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA873",
+          "days": "45",
+          "type": "B738",
+          "departs": "17:45",
+          "arrives": "19:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA873",
+          "days": "7",
+          "type": "B38M",
+          "departs": "17:45",
+          "arrives": "19:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA875",
+          "days": "12345",
+          "type": "B738",
+          "departs": "18:00",
+          "arrives": "19:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA875",
+          "days": "7",
+          "type": "B38M",
+          "departs": "18:00",
+          "arrives": "19:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA879",
+          "days": "157",
+          "type": "B38M",
+          "departs": "18:30",
+          "arrives": "19:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA879",
+          "days": "234",
+          "type": "B738",
+          "departs": "18:30",
+          "arrives": "19:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA883",
+          "days": "4567",
+          "type": "B738",
+          "departs": "19:00",
+          "arrives": "20:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA887",
+          "days": "457",
+          "type": "B738",
+          "departs": "19:30",
+          "arrives": "20:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA891",
+          "days": "457",
+          "type": "B738",
+          "departs": "20:00",
+          "arrives": "21:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VA",
+          "number": "VA897",
+          "days": "123457",
+          "type": "B738",
+          "departs": "21:00",
+          "arrives": "22:25",
+          "arrivalDay": 0
+        }
+      ]
+    }
+  ]
+}

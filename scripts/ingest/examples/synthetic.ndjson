@@ -1,0 +1,2 @@
+{"service":"scheduled_passenger","role":"operating","bookable":true,"from":"AAA","to":"BBB","airline":"X1","number":"X1100","date":"2026-12-14","departs":"22:15","arrives":"00:10","arrivalDay":1,"type":"B789","sourceTitle":"Synthetic daily extract","sourceUrl":"https://example.invalid/daily"}
+{"service":"scheduled_passenger","role":"operating","bookable":true,"from":"AAA","to":"BBB","airline":"X1","number":"X1102","date":"2026-12-20","departs":"07:05","type":"A20N","sourceTitle":"Synthetic daily extract","sourceUrl":"https://example.invalid/daily"}

@@ -1,0 +1,447 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "EK-man": {"title":"Emirates · Manchester ↔ Dubai","url":"https://www.emirates.com/uk/english/destinations/man/dxb/flights-from-manchester-to-dubai/"},
+    "EK-edi": {"title":"Emirates · Edinburgh ↔ Dubai","url":"https://www.emirates.com/uk/english/destinations/edi/dxb/flights-from-edinburgh-to-dubai/"},
+    "EK-gla": {"title":"Emirates · Glasgow ↔ Dubai","url":"https://www.emirates.com/uk/english/destinations/gla/dxb/flights-from-glasgow-to-dubai/"},
+    "EK-ncl": {"title":"Emirates · Newcastle ↔ Dubai","url":"https://www.emirates.com/uk/english/destinations/ncl/dxb/flights-from-newcastle-to-dubai/"},
+    "EK-bhx": {"title":"Emirates · Birmingham ↔ Dubai","url":"https://www.emirates.com/uk/english/destinations/bhx/dxb/flights-from-birmingham-to-dubai/"},
+    "EY-lhr": {"title":"Etihad · Heathrow ↔ Abu Dhabi","url":"https://www.etihad.com/en/flights/flights-from-london-to-abu-dhabi"},
+    "EY-man": {"title":"Etihad · Manchester ↔ Abu Dhabi","url":"https://www.etihad.com/en-gb/flights/flights-from-manchester-to-abu-dhabi"},
+    "EY63": {"title":"FlightStats · EY63 · December 2026","url":"https://www.flightstats.com/v2/flight-tracker/EY/63?date=18&flightId=1425641925&month=12&year=2026"},
+    "EY66": {"title":"Flightradar24 · EY66 · December 2026","url":"https://data.flightradar24.com/data/flights/ey66"},
+    "EY75-18": {"title":"FlightStats · EY75 · December 2026","url":"https://www.flightstats.com/v2/flight-tracker/EY/75?date=14&flightId=1424969701&month=12&year=2026"},
+    "EY73": {"title":"Flight.info · EY73","url":"https://www.flight.info/EY73"},
+    "EY74": {"title":"Flight.info · EY74","url":"https://www.flight.info/EY74"},
+    "EY75": {"title":"Flight.info · EY75","url":"https://www.flight.info/EY75"},
+    "EY76": {"title":"Flight.info · EY76","url":"https://www.flight.info/EY76"},
+    "EY78": {"title":"Flight.info · EY78","url":"https://www.flight.info/EY78"},
+    "G9-shj": {"title":"Air Arabia · Sharjah ↔ London Gatwick · A321neo LR","url":"https://press.airarabia.com/air-arabia-commences-non-stop-flights-between-sharjah-and-london-gatwick/"},
+    "G9-holiday": {"title":"AeroRoutes · G9267 and G9268 from 15 Dec 2026","url":"https://www.aeroroutes.com/eng/260907-g9nw26lgw"},
+    "G9267": {"title":"FlightStats · G9267 · 16 Dec 2026","url":"https://www.flightstats.com/v2/flight-tracker/G9/267?date=16&flightId=1425319466&month=12&year=2026"},
+    "calendar-dxb-man": {"title":"FlyTeam · DXB-MAN · December 2026","url":"https://flyteam.jp/en/airline_route/dxb_man/flight_schedule/2026/12"},
+    "calendar-man-dxb": {"title":"FlyTeam · MAN-DXB · December 2026","url":"https://flyteam.jp/en/airline_route/man_dxb/flight_schedule/2026/12"},
+    "calendar-dxb-bhx": {"title":"FlyTeam · DXB-BHX · December 2026","url":"https://flyteam.jp/en/airline_route/dxb_bhx/flight_schedule/2026/12"},
+    "calendar-bhx-dxb": {"title":"FlyTeam · BHX-DXB · December 2026","url":"https://flyteam.jp/en/airline_route/bhx_dxb/flight_schedule/2026/12"},
+    "calendar-dxb-gla": {"title":"FlyTeam · DXB-GLA · December 2026","url":"https://flyteam.jp/en/airline_route/dxb_gla/flight_schedule/2026/12"},
+    "calendar-gla-dxb": {"title":"FlyTeam · GLA-DXB · December 2026","url":"https://flyteam.jp/en/airline_route/gla_dxb/flight_schedule/2026/12"},
+    "calendar-dxb-edi": {"title":"FlyTeam · DXB-EDI · December 2026","url":"https://flyteam.jp/en/airline_route/dxb_edi/flight_schedule/2026/12"},
+    "calendar-edi-dxb": {"title":"FlyTeam · EDI-DXB · December 2026","url":"https://flyteam.jp/en/airline_route/edi_dxb/flight_schedule/2026/12"},
+    "calendar-dxb-ncl": {"title":"FlyTeam · DXB-NCL · December 2026","url":"https://flyteam.jp/en/airline_route/dxb_ncl/flight_schedule/2026/12"},
+    "calendar-ncl-dxb": {"title":"FlyTeam · NCL-DXB · December 2026","url":"https://flyteam.jp/en/airline_route/ncl_dxb/flight_schedule/2026/12"},
+    "calendar-auh-lhr": {"title":"FlyTeam · AUH-LHR · December 2026","url":"https://flyteam.jp/en/airline_route/auh_lhr/flight_schedule/2026/12"},
+    "calendar-lhr-auh": {"title":"FlyTeam · LHR-AUH · December 2026","url":"https://flyteam.jp/en/airline_route/lhr_auh/flight_schedule/2026/12"},
+    "calendar-auh-man": {"title":"FlyTeam · AUH-MAN · December 2026","url":"https://flyteam.jp/en/airline_route/auh_man/flight_schedule/2026/12"},
+    "calendar-man-auh": {"title":"FlyTeam · MAN-AUH · December 2026","url":"https://flyteam.jp/en/airline_route/man_auh/flight_schedule/2026/12"},
+    "calendar-shj-lgw": {"title":"FlyTeam · SHJ-LGW · December 2026","url":"https://flyteam.jp/en/airline_route/shj_lgw/flight_schedule/2026/12"},
+    "calendar-lgw-shj": {"title":"FlyTeam · LGW-SHJ · December 2026","url":"https://flyteam.jp/en/airline_route/lgw_shj/flight_schedule/2026/12"},
+    "AA-in": {"title":"American Airlines · December 2026 · US inbound","url":"https://www.aacargo.com/downloads/schedule/USInboundDec_2026.pdf#page=3"},
+    "AA-out": {"title":"American Airlines · December 2026 · US outbound","url":"https://www.aacargo.com/downloads/schedule/USOutboundDec2026.pdf#page=3"},
+    "DL": {"title":"Delta · December 2026 · international schedule","url":"https://www.deltacargo.com/content/dam/cargo/images/pdf/December2026InternationalFlightSchedule.pdf"},
+    "B62220": {"title":"Flight.info · B62220 · timetable","url":"https://www.flight.info/B62220"},
+    "B61107": {"title":"Flight.info · B61107 · timetable","url":"https://www.flight.info/B61107"},
+    "BA115": {"title":"Flight.info · BA115 · timetable","url":"https://www.flight.info/BA115"},
+    "VS3": {"title":"Flight.info · VS3 · timetable","url":"https://www.flight.info/VS3"},
+    "VS46": {"title":"Flight.info · VS46 · timetable","url":"https://www.flight.info/VS46"},
+    "UA905": {"title":"Flight.info · UA905 · timetable","url":"https://www.flight.info/UA905"},
+    "UA147": {"title":"Flight.info · UA147 · timetable","url":"https://www.flight.info/UA147"},
+    "BA185": {"title":"Flight.info · BA185 · timetable","url":"https://www.flight.info/BA185"},
+    "BA189": {"title":"Flight.info · BA189 · timetable","url":"https://www.flight.info/BA189"},
+    "UA14": {"title":"Flight.info · UA14 · timetable","url":"https://www.flight.info/UA14"},
+    "BA184": {"title":"Flight.info · BA184 · timetable","url":"https://www.flight.info/BA184"},
+    "BA188": {"title":"Flight.info · BA188 · timetable","url":"https://www.flight.info/BA188"},
+    "BA104": {"title":"Flight.info · BA104 · timetable","url":"https://www.flight.info/BA104"},
+    "BA105": {"title":"Flight.info · BA105 · timetable","url":"https://www.flight.info/BA105"},
+    "EK-lhr": {"title":"Emirates · Dubai ↔ Heathrow","url":"https://www.emirates.com/uk/english/destinations/dxb/lhr/flights-from-dubai-to-london-heathrow/"},
+    "EK-lgw": {"title":"Emirates · Dubai ↔ Gatwick","url":"https://www.emirates.com/uk/english/destinations/dxb/lgw/flights-from-dubai-to-london-gatwick/"},
+    "EK-stn": {"title":"Emirates · Stansted ↔ Dubai","url":"https://www.emirates.com/ae/english/destinations/stn/dxb/flights-from-london-stansted-to-dubai/"},
+    "EK69": {"title":"Emirates · A350 service EK69/70","url":"https://www.emirates.com/media-centre/emirates-to-add-fourth-daily-flight-to-london-gatwick/"},
+    "EK41": {"title":"Avionio · EK41 · 17 Dec 2026","url":"https://www.avionio.com/en/flight/ek-41"},
+    "EK42": {"title":"AirNav Radar · EK42 · 17 Dec 2026","url":"https://www.airnavradar.com/data/flights/EK42"},
+    "calendar-lhr-jfk": {"title":"FlyTeam · LHR-JFK · December 2026","url":"https://flyteam.jp/en/airline_route/lhr_jfk/flight_schedule/2026/12"},
+    "fi-lhr-jfk": {"title":"Flightinformation · LHR-JFK","url":"https://www.flightinformation.com/index.php/LHR-JFK"},
+    "calendar-jfk-lhr": {"title":"FlyTeam · JFK-LHR · December 2026","url":"https://flyteam.jp/en/airline_route/jfk_lhr/flight_schedule/2026/12"},
+    "fi-jfk-lhr": {"title":"Flightinformation · JFK-LHR","url":"https://www.flightinformation.com/JFK-LHR"},
+    "calendar-lhr-ewr": {"title":"FlyTeam · LHR-EWR · December 2026","url":"https://flyteam.jp/en/airline_route/lhr_ewr/flight_schedule/2026/12"},
+    "fi-lhr-ewr": {"title":"Flightinformation · LHR-EWR","url":"https://www.flightinformation.com/LHR-EWR"},
+    "calendar-ewr-lhr": {"title":"FlyTeam · EWR-LHR · December 2026","url":"https://flyteam.jp/en/airline_route/ewr_lhr/flight_schedule/2026/12"},
+    "fi-ewr-lhr": {"title":"Flightinformation · EWR-LHR","url":"https://www.flightinformation.com/EWR-LHR"},
+    "calendar-dxb-lhr": {"title":"FlyTeam · DXB-LHR · December 2026","url":"https://flyteam.jp/en/airline_route/dxb_lhr/flight_schedule/2026/12"},
+    "calendar-lhr-dxb": {"title":"FlyTeam · LHR-DXB · December 2026","url":"https://flyteam.jp/en/airline_route/lhr_dxb/flight_schedule/2026/12"},
+    "calendar-dxb-lgw": {"title":"FlyTeam · DXB-LGW · December 2026","url":"https://flyteam.jp/en/airline_route/dxb_lgw/flight_schedule/2026/12"},
+    "calendar-lgw-dxb": {"title":"FlyTeam · LGW-DXB · December 2026","url":"https://flyteam.jp/en/airline_route/lgw_dxb/flight_schedule/2026/12"},
+    "calendar-dxb-stn": {"title":"FlyTeam · DXB-STN · December 2026","url":"https://flyteam.jp/en/airline_route/dxb_stn/flight_schedule/2026/12"},
+    "calendar-stn-dxb": {"title":"FlyTeam · STN-DXB · December 2026","url":"https://flyteam.jp/en/airline_route/stn_dxb/flight_schedule/2026/12"}
+  },
+  "routes": [
+    {
+      "from": "DXB",
+      "to": "MAN",
+      "complete": true,
+      "sources": ["calendar-dxb-man","EK-man"],
+      "flights": [
+        {"airline":"EK","number":"EK21","days":"1234567","type":"A388","departs":"02:25","arrives":"06:35","arrivalDay":0},
+        {"airline":"EK","number":"EK17","days":"1234567","type":"A388","departs":"07:10","arrives":"11:15","arrivalDay":0},
+        {"airline":"EK","number":"EK19","days":"1234567","type":"A388","departs":"14:25","arrives":"18:35","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "MAN",
+      "to": "DXB",
+      "complete": true,
+      "sources": ["calendar-man-dxb","EK-man"],
+      "flights": [
+        {"airline":"EK","number":"EK22","days":"1234567","type":"A388","departs":"08:50","arrives":"19:55","arrivalDay":0},
+        {"airline":"EK","number":"EK18","days":"1234567","type":"A388","departs":"13:20","arrives":"00:35","arrivalDay":1},
+        {"airline":"EK","number":"EK20","days":"1234567","type":"A388","departs":"20:40","arrives":"07:55","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "DXB",
+      "to": "BHX",
+      "complete": true,
+      "sources": ["calendar-dxb-bhx","EK-bhx"],
+      "flights": [
+        {"airline":"EK","number":"EK39","days":"1234567","type":"A388","departs":"07:40","arrives":"11:40","arrivalDay":0},
+        {"airline":"EK","number":"EK37","days":"1234567","type":"B77W","departs":"14:50","arrives":"18:45","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "BHX",
+      "to": "DXB",
+      "complete": true,
+      "sources": ["calendar-bhx-dxb","EK-bhx"],
+      "flights": [
+        {"airline":"EK","number":"EK40","days":"1234567","type":"A388","departs":"13:45","arrives":"00:50","arrivalDay":1},
+        {"airline":"EK","number":"EK38","days":"1234567","type":"B77W","departs":"20:50","arrives":"07:50","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "DXB",
+      "to": "GLA",
+      "complete": true,
+      "sources": ["calendar-dxb-gla","EK-gla"],
+      "flights": [
+        {"airline":"EK","number":"EK27","days":"1234567","type":"A388","departs":"07:15","arrives":"11:30","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "GLA",
+      "to": "DXB",
+      "complete": true,
+      "sources": ["calendar-gla-dxb","EK-gla"],
+      "flights": [
+        {"airline":"EK","number":"EK28","days":"1234567","type":"A388","departs":"13:35","arrives":"00:55","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "DXB",
+      "to": "EDI",
+      "complete": true,
+      "sources": ["calendar-dxb-edi","EK-edi"],
+      "flights": [
+        {"airline":"EK","number":"EK23","days":"1234567","type":"A359","departs":"14:40","arrives":"18:55","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "EDI",
+      "to": "DXB",
+      "complete": true,
+      "sources": ["calendar-edi-dxb","EK-edi"],
+      "flights": [
+        {"airline":"EK","number":"EK24","days":"1234567","type":"A359","departs":"20:50","arrives":"08:05","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "DXB",
+      "to": "NCL",
+      "complete": true,
+      "sources": ["calendar-dxb-ncl","EK-ncl"],
+      "flights": [
+        {"airline":"EK","number":"EK35","days":"1234567","type":"B77W","departs":"07:25","arrives":"11:20","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "NCL",
+      "to": "DXB",
+      "complete": true,
+      "sources": ["calendar-ncl-dxb","EK-ncl"],
+      "flights": [
+        {"airline":"EK","number":"EK36","days":"1234567","type":"B77W","departs":"13:15","arrives":"00:25","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "AUH",
+      "to": "LHR",
+      "complete": true,
+      "sources": ["calendar-auh-lhr","EY-lhr","EY63","EY66"],
+      "flights": [
+        {"airline":"EY","number":"EY61","days":"1234567","type":"A388","departs":"02:45","arrives":"06:40","arrivalDay":0},
+        {"airline":"EY","number":"EY63","days":"234567","type":"A388","departs":"08:20","arrives":"12:05","arrivalDay":0},
+        {"airline":"EY","number":"EY63","days":"1","type":"A388","departs":"08:30","arrives":"12:05","arrivalDay":0},
+        {"airline":"EY","number":"EY65","days":"1","type":"A35K","departs":"10:40","arrives":"14:30","arrivalDay":0},
+        {"airline":"EY","number":"EY65","days":"234567","type":"A388","departs":"10:40","arrives":"14:30","arrivalDay":0},
+        {"airline":"EY","number":"EY67","days":"1234567","type":"A388","departs":"14:10","arrives":"18:00","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "LHR",
+      "to": "AUH",
+      "complete": true,
+      "sources": ["calendar-lhr-auh","EY-lhr","EY66"],
+      "flights": [
+        {"airline":"EY","number":"EY62","days":"1234567","type":"A388","departs":"08:40","arrives":"19:40","arrivalDay":0},
+        {"airline":"EY","number":"EY64","days":"1234567","type":"A388","departs":"13:55","arrives":"00:50","arrivalDay":1},
+        {"airline":"EY","number":"EY66","days":"1","type":"A35K","departs":"19:20","arrives":"06:30","arrivalDay":1},
+        {"airline":"EY","number":"EY66","days":"234567","type":"A388","departs":"19:20","arrives":"06:30","arrivalDay":1},
+        {"airline":"EY","number":"EY68","days":"1234567","type":"A388","departs":"20:55","arrives":"07:45","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "AUH",
+      "to": "MAN",
+      "complete": true,
+      "sources": ["calendar-auh-man","EY-man","EY73","EY75","EY75-18"],
+      "flights": [
+        {"airline":"EY","number":"EY77","days":"123456","type":"B77W","departs":"02:10","arrives":"06:15","arrivalDay":0},
+        {"airline":"EY","number":"EY77","days":"7","type":"B77W","departs":"02:15","arrives":"06:15","arrivalDay":0},
+        {"airline":"EY","number":"EY73","days":"24","type":"B789","departs":"08:15","arrives":"12:10","arrivalDay":0},
+        {"airline":"EY","number":"EY73","days":"67","type":"B789","departs":"08:25","arrives":"12:20","arrivalDay":0},
+        {"airline":"EY","number":"EY75","days":"137","type":"B78X","departs":"14:00","arrives":"18:00","arrivalDay":0},
+        {"airline":"EY","number":"EY75","days":"5","type":"B78X","departs":"14:10","arrives":"18:10","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "MAN",
+      "to": "AUH",
+      "complete": true,
+      "sources": ["calendar-man-auh","EY-man","EY74","EY76","EY78"],
+      "flights": [
+        {"airline":"EY","number":"EY78","days":"1234567","type":"B77W","departs":"08:15","arrives":"19:25","arrivalDay":0},
+        {"airline":"EY","number":"EY74","days":"2467","type":"B789","departs":"13:50","arrives":"00:55","arrivalDay":1},
+        {"airline":"EY","number":"EY76","days":"1357","type":"B78X","departs":"19:35","arrives":"06:40","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "SHJ",
+      "to": "LGW",
+      "complete": true,
+      "sources": ["calendar-shj-lgw","G9-shj","G9-holiday","G9267"],
+      "flights": [
+        {"airline":"G9","number":"G9265","days":"6","type":"A21N","departs":"03:20","arrives":"07:20","arrivalDay":0},
+        {"airline":"G9","number":"G9265","days":"123457","type":"A21N","departs":"03:45","arrives":"07:45","arrivalDay":0},
+        {"airline":"G9","number":"G9267","days":"4","type":"A21N","departs":"07:35","arrives":"11:35","arrivalDay":0},
+        {"airline":"G9","number":"G9267","days":"2357","type":"A21N","departs":"07:45","arrives":"11:45","arrivalDay":0},
+        {"airline":"G9","number":"G9267","days":"6","type":"A21N","departs":"08:40","arrives":"12:40","arrivalDay":0},
+        {"airline":"G9","number":"G9258","days":"1234567","type":"A21N","departs":"11:35","arrives":"15:35","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "LGW",
+      "to": "SHJ",
+      "complete": true,
+      "sources": ["calendar-lgw-shj","G9-shj","G9-holiday"],
+      "flights": [
+        {"airline":"G9","number":"G9266","days":"1234567","type":"A21N","departs":"08:45","arrives":"19:55","arrivalDay":0},
+        {"airline":"G9","number":"G9268","days":"4","type":"A21N","departs":"12:35","arrives":"23:45","arrivalDay":0},
+        {"airline":"G9","number":"G9268","days":"2357","type":"A21N","departs":"12:45","arrives":"23:55","arrivalDay":0},
+        {"airline":"G9","number":"G9268","days":"6","type":"A21N","departs":"13:45","arrives":"00:55","arrivalDay":1},
+        {"airline":"G9","number":"G9259","days":"1234567","type":"A21N","departs":"16:40","arrives":"03:50","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "LHR",
+      "to": "JFK",
+      "complete": true,
+      "sources": ["calendar-lhr-jfk","fi-lhr-jfk","AA-in","DL","B62220","BA115","VS3"],
+      "flights": [
+        {"airline":"B6","number":"B62220","days":"234","type":"A21N","departs":"07:25","arrives":"10:38","arrivalDay":0},
+        {"airline":"B6","number":"B62220","days":"7","type":"A21N","departs":"07:45","arrives":"10:58","arrivalDay":0},
+        {"airline":"B6","number":"B62220","days":"156","type":"A21N","departs":"08:05","arrives":"11:20","arrivalDay":0},
+        {"airline":"BA","number":"BA117","days":"1234567","type":"","body":"wide","departs":"08:20","arrives":"11:20","arrivalDay":0},
+        {"airline":"VS","number":"VS3","days":"1234567","type":"A339","departs":"09:05","arrives":"12:25","arrivalDay":0},
+        {"airline":"BA","number":"BA175","days":"1234567","type":"","body":"wide","departs":"09:35","arrives":"12:35","arrivalDay":0},
+        {"airline":"DL","number":"DL2","days":"1234567","type":"B764","departs":"10:10","arrives":"13:27","arrivalDay":0},
+        {"airline":"AA","number":"AA103","days":"1234","type":"B789","departs":"10:15","arrives":"13:15","arrivalDay":0},
+        {"airline":"AA","number":"AA103","days":"567","type":"B77W","departs":"10:15","arrives":"13:20","arrivalDay":0},
+        {"airline":"BA","number":"BA173","days":"123467","type":"","body":"wide","departs":"11:20","arrives":"14:25","arrivalDay":0},
+        {"airline":"BA","number":"BA173","days":"5","type":"B77W","departs":"11:20","arrives":"14:25","arrivalDay":0},
+        {"airline":"VS","number":"VS45","days":"7","type":"A339","departs":"11:25","arrives":"14:45","arrivalDay":0},
+        {"airline":"VS","number":"VS45","days":"1","type":"A35K","departs":"11:35","arrives":"14:55","arrivalDay":0},
+        {"airline":"VS","number":"VS45","days":"256","type":"A339","departs":"11:35","arrives":"14:55","arrivalDay":0},
+        {"airline":"VS","number":"VS45","days":"34","type":"A333","departs":"11:35","arrives":"14:55","arrivalDay":0},
+        {"airline":"B6","number":"B620","days":"1234567","type":"A21N","departs":"12:20","arrives":"15:47","arrivalDay":0},
+        {"airline":"BA","number":"BA177","days":"1234567","type":"","body":"wide","departs":"12:55","arrives":"16:00","arrivalDay":0},
+        {"airline":"BA","number":"BA115","days":"1","type":"","body":"wide","departs":"14:15","arrives":"17:20","arrivalDay":0},
+        {"airline":"BA","number":"BA115","days":"23","type":"B77W","departs":"14:15","arrives":"17:20","arrivalDay":0},
+        {"airline":"BA","number":"BA115","days":"4567","type":"B78X","departs":"14:15","arrives":"17:20","arrivalDay":0},
+        {"airline":"AA","number":"AA107","days":"123","type":"B77W","departs":"15:35","arrives":"18:40","arrivalDay":0},
+        {"airline":"AA","number":"AA107","days":"4567","type":"B77W","departs":"15:35","arrives":"19:00","arrivalDay":0},
+        {"airline":"VS","number":"VS9","days":"1234567","type":"A339","departs":"15:50","arrives":"19:10","arrivalDay":0},
+        {"airline":"DL","number":"DL4","days":"123457","type":"B764","departs":"16:35","arrives":"20:00","arrivalDay":0},
+        {"airline":"DL","number":"DL4","days":"6","type":"B764","departs":"16:35","arrives":"19:59","arrivalDay":0},
+        {"airline":"BA","number":"BA113","days":"12457","type":"B78X","departs":"16:40","arrives":"19:50","arrivalDay":0},
+        {"airline":"BA","number":"BA113","days":"36","type":"B789","departs":"16:40","arrives":"19:50","arrivalDay":0},
+        {"airline":"AA","number":"AA141","days":"123","type":"B772","departs":"17:00","arrives":"20:05","arrivalDay":0},
+        {"airline":"AA","number":"AA141","days":"457","type":"B772","departs":"17:00","arrives":"20:10","arrivalDay":0},
+        {"airline":"BA","number":"BA179","days":"167","type":"B77W","departs":"18:05","arrives":"21:10","arrivalDay":0},
+        {"airline":"BA","number":"BA179","days":"2345","type":"","body":"wide","departs":"18:05","arrives":"21:10","arrivalDay":0},
+        {"airline":"BA","number":"BA183","days":"1234567","type":"","body":"wide","departs":"19:20","arrives":"22:25","arrivalDay":0},
+        {"airline":"VS","number":"VS25","days":"1234567","type":"A339","departs":"20:10","arrives":"23:30","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "JFK",
+      "to": "LHR",
+      "complete": true,
+      "sources": ["calendar-jfk-lhr","fi-jfk-lhr","AA-out","DL","B61107","VS46"],
+      "flights": [
+        {"airline":"VS","number":"VS26","days":"1234567","type":"A339","departs":"08:00","arrives":"20:10","arrivalDay":0},
+        {"airline":"BA","number":"BA178","days":"1234567","type":"","body":"wide","departs":"08:05","arrives":"20:00","arrivalDay":0},
+        {"airline":"B6","number":"B61107","days":"57","type":"A21N","departs":"08:45","arrives":"20:55","arrivalDay":0},
+        {"airline":"B6","number":"B61107","days":"123","type":"A21N","departs":"09:26","arrives":"21:40","arrivalDay":0},
+        {"airline":"B6","number":"B61107","days":"46","type":"A21N","departs":"09:30","arrives":"21:40","arrivalDay":0},
+        {"airline":"AA","number":"AA142","days":"457","type":"B772","departs":"10:00","arrives":"22:10","arrivalDay":0},
+        {"airline":"AA","number":"AA142","days":"123","type":"B772","departs":"10:10","arrives":"22:10","arrivalDay":0},
+        {"airline":"AA","number":"AA100","days":"4567","type":"B77W","departs":"18:00","arrives":"06:20","arrivalDay":1},
+        {"airline":"VS","number":"VS4","days":"12567","type":"A339","departs":"18:00","arrives":"06:20","arrivalDay":1},
+        {"airline":"VS","number":"VS4","days":"34","type":"A333","departs":"18:00","arrives":"06:20","arrivalDay":1},
+        {"airline":"BA","number":"BA112","days":"123467","type":"","body":"wide","departs":"18:10","arrives":"06:15","arrivalDay":1},
+        {"airline":"BA","number":"BA112","days":"5","type":"B77W","departs":"18:10","arrives":"06:15","arrivalDay":1},
+        {"airline":"AA","number":"AA100","days":"123","type":"B77W","departs":"18:25","arrives":"06:20","arrivalDay":1},
+        {"airline":"BA","number":"BA174","days":"1234567","type":"","body":"wide","departs":"18:40","arrives":"06:40","arrivalDay":1},
+        {"airline":"VS","number":"VS46","days":"1","type":"A35K","departs":"19:01","arrives":"07:15","arrivalDay":1},
+        {"airline":"VS","number":"VS46","days":"234567","type":"A339","departs":"19:01","arrives":"07:15","arrivalDay":1},
+        {"airline":"BA","number":"BA176","days":"1234567","type":"","body":"wide","departs":"19:05","arrives":"07:05","arrivalDay":1},
+        {"airline":"DL","number":"DL1","days":"1234567","type":"B764","departs":"20:00","arrives":"08:05","arrivalDay":1},
+        {"airline":"BA","number":"BA116","days":"1","type":"","body":"wide","departs":"20:05","arrives":"08:10","arrivalDay":1},
+        {"airline":"BA","number":"BA116","days":"23","type":"B77W","departs":"20:05","arrives":"08:10","arrivalDay":1},
+        {"airline":"BA","number":"BA116","days":"4567","type":"B78X","departs":"20:05","arrives":"08:10","arrivalDay":1},
+        {"airline":"BA","number":"BA172","days":"1234567","type":"","body":"wide","departs":"20:40","arrives":"08:35","arrivalDay":1},
+        {"airline":"AA","number":"AA104","days":"4567","type":"B77W","departs":"21:00","arrives":"09:15","arrivalDay":1},
+        {"airline":"B6","number":"B67","days":"1234567","type":"A21N","departs":"21:03","arrives":"09:30","arrivalDay":1},
+        {"airline":"VS","number":"VS10","days":"1234567","type":"A339","departs":"21:10","arrives":"09:25","arrivalDay":1},
+        {"airline":"AA","number":"AA104","days":"123","type":"B789","departs":"21:15","arrives":"09:15","arrivalDay":1},
+        {"airline":"BA","number":"BA114","days":"12457","type":"B78X","departs":"21:50","arrives":"09:45","arrivalDay":1},
+        {"airline":"BA","number":"BA114","days":"36","type":"B789","departs":"21:50","arrives":"09:45","arrivalDay":1},
+        {"airline":"DL","number":"DL3","days":"1234567","type":"B764","departs":"22:20","arrives":"10:30","arrivalDay":1},
+        {"airline":"BA","number":"BA182","days":"167","type":"B77W","departs":"23:20","arrives":"11:10","arrivalDay":1},
+        {"airline":"BA","number":"BA182","days":"2345","type":"","body":"wide","departs":"23:20","arrives":"11:10","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "LHR",
+      "to": "EWR",
+      "complete": true,
+      "sources": ["calendar-lhr-ewr","fi-lhr-ewr","UA905","UA147","BA185","BA189"],
+      "flights": [
+        {"airline":"UA","number":"UA123","days":"1234567","type":"B789","departs":"08:00","arrives":"10:50","arrivalDay":0},
+        {"airline":"UA","number":"UA905","days":"123456","type":"B763","departs":"09:10","arrives":"12:40","arrivalDay":0},
+        {"airline":"BA","number":"BA185","days":"1234567","type":"","body":"wide","departs":"10:40","arrives":"13:50","arrivalDay":0},
+        {"airline":"UA","number":"UA17","days":"1234567","type":"","body":"wide","departs":"12:00","arrives":"15:15","arrivalDay":0},
+        {"airline":"UA","number":"UA147","days":"46","type":"B763","departs":"12:45","arrives":"16:15","arrivalDay":0},
+        {"airline":"UA","number":"UA147","days":"12357","type":"B763","departs":"12:50","arrives":"16:20","arrivalDay":0},
+        {"airline":"UA","number":"UA15","days":"1234567","type":"B763","departs":"15:10","arrives":"18:45","arrivalDay":0},
+        {"airline":"BA","number":"BA189","days":"1234567","type":"","body":"wide","departs":"16:25","arrives":"19:35","arrivalDay":0},
+        {"airline":"UA","number":"UA921","days":"1234567","type":"B763","departs":"18:00","arrives":"21:30","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "EWR",
+      "to": "LHR",
+      "complete": true,
+      "sources": ["calendar-ewr-lhr","fi-ewr-lhr","UA14","BA184","BA188"],
+      "flights": [
+        {"airline":"UA","number":"UA934","days":"1234567","type":"B763","departs":"08:20","arrives":"20:35","arrivalDay":0},
+        {"airline":"UA","number":"UA122","days":"1234567","type":"B789","departs":"09:25","arrives":"21:20","arrivalDay":0},
+        {"airline":"UA","number":"UA16","days":"1234567","type":"B763","departs":"18:00","arrives":"06:20","arrivalDay":1},
+        {"airline":"BA","number":"BA184","days":"1234567","type":"","body":"wide","departs":"18:30","arrives":"06:30","arrivalDay":1},
+        {"airline":"UA","number":"UA14","days":"123457","type":"B763","departs":"20:00","arrives":"08:25","arrivalDay":1},
+        {"airline":"UA","number":"UA904","days":"1234567","type":"","body":"wide","departs":"21:00","arrives":"09:10","arrivalDay":1},
+        {"airline":"BA","number":"BA188","days":"1234567","type":"","body":"wide","departs":"21:35","arrives":"09:30","arrivalDay":1},
+        {"airline":"UA","number":"UA940","days":"1234567","type":"B763","departs":"22:00","arrives":"10:25","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "DXB",
+      "to": "LHR",
+      "complete": true,
+      "sources": ["calendar-dxb-lhr","EK-lhr","BA104","EK41"],
+      "flights": [
+        {"airline":"EK","number":"EK7","days":"1234567","type":"A388","departs":"03:10","arrives":"07:10","arrivalDay":0},
+        {"airline":"EK","number":"EK1","days":"1234567","type":"A388","departs":"07:45","arrives":"11:40","arrivalDay":0},
+        {"airline":"EK","number":"EK29","days":"1234567","type":"A388","departs":"09:40","arrives":"13:50","arrivalDay":0},
+        {"airline":"BA","number":"BA104","days":"1234567","type":"B78X","departs":"10:00","arrives":"14:55","arrivalDay":0},
+        {"airline":"EK","number":"EK31","days":"1234567","type":"A388","departs":"12:10","arrives":"16:10","arrivalDay":0},
+        {"airline":"EK","number":"EK41","days":"236","type":"B77W","departs":"12:30","arrives":"16:40","arrivalDay":0},
+        {"airline":"EK","number":"EK41","days":"17","type":"B77W","departs":"13:45","arrives":"17:55","arrivalDay":0},
+        {"airline":"EK","number":"EK3","days":"1234567","type":"A388","departs":"14:30","arrives":"18:20","arrivalDay":0},
+        {"airline":"EK","number":"EK41","days":"4","type":"B77W","departs":"15:00","arrives":"19:10","arrivalDay":0},
+        {"airline":"EK","number":"EK5","days":"1234567","type":"A388","departs":"16:05","arrives":"20:00","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "LHR",
+      "to": "DXB",
+      "complete": true,
+      "sources": ["calendar-lhr-dxb","EK-lhr","BA105","EK42"],
+      "flights": [
+        {"airline":"EK","number":"EK8","days":"1234567","type":"A388","departs":"09:10","arrives":"20:00","arrivalDay":0},
+        {"airline":"EK","number":"EK2","days":"1234567","type":"A388","departs":"13:40","arrives":"00:45","arrivalDay":1},
+        {"airline":"EK","number":"EK30","days":"1234567","type":"A388","departs":"15:50","arrives":"02:40","arrivalDay":1},
+        {"airline":"EK","number":"EK42","days":"236","type":"B77W","departs":"18:20","arrives":"05:25","arrivalDay":1},
+        {"airline":"EK","number":"EK32","days":"1234567","type":"A388","departs":"19:00","arrives":"05:55","arrivalDay":1},
+        {"airline":"EK","number":"EK42","days":"17","type":"B77W","departs":"20:00","arrives":"07:05","arrivalDay":1},
+        {"airline":"BA","number":"BA105","days":"134567","type":"B78X","departs":"20:00","arrives":"07:45","arrivalDay":1},
+        {"airline":"BA","number":"BA105","days":"2","type":"B78X","departs":"20:05","arrives":"07:45","arrivalDay":1},
+        {"airline":"EK","number":"EK4","days":"1234567","type":"A388","departs":"20:20","arrives":"07:20","arrivalDay":1},
+        {"airline":"EK","number":"EK42","days":"4","type":"B77W","departs":"21:55","arrives":"09:00","arrivalDay":1},
+        {"airline":"EK","number":"EK6","days":"1234567","type":"A388","departs":"22:00","arrives":"08:45","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "DXB",
+      "to": "LGW",
+      "complete": true,
+      "sources": ["calendar-dxb-lgw","EK-lgw","EK69"],
+      "flights": [
+        {"airline":"EK","number":"EK11","days":"1234567","type":"A388","departs":"02:50","arrives":"06:40","arrivalDay":0},
+        {"airline":"EK","number":"EK15","days":"1234567","type":"A388","departs":"07:40","arrives":"11:40","arrivalDay":0},
+        {"airline":"EK","number":"EK9","days":"1234567","type":"A388","departs":"14:25","arrives":"18:25","arrivalDay":0},
+        {"airline":"EK","number":"EK69","days":"1234567","type":"A359","departs":"17:05","arrives":"20:50","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "LGW",
+      "to": "DXB",
+      "complete": true,
+      "sources": ["calendar-lgw-dxb","EK-lgw","EK69"],
+      "flights": [
+        {"airline":"EK","number":"EK12","days":"1234567","type":"A388","departs":"09:40","arrives":"20:30","arrivalDay":0},
+        {"airline":"EK","number":"EK16","days":"1234567","type":"A388","departs":"13:40","arrives":"00:40","arrivalDay":1},
+        {"airline":"EK","number":"EK10","days":"1234567","type":"A388","departs":"20:25","arrives":"07:20","arrivalDay":1},
+        {"airline":"EK","number":"EK70","days":"1234567","type":"A359","departs":"23:55","arrives":"11:00","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "DXB",
+      "to": "STN",
+      "complete": true,
+      "sources": ["calendar-dxb-stn","EK-stn"],
+      "flights": [
+        {"airline":"EK","number":"EK65","days":"1234567","type":"B77W","departs":"08:15","arrives":"12:05","arrivalDay":0},
+        {"airline":"EK","number":"EK67","days":"1234567","type":"B77W","departs":"14:30","arrives":"18:15","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "STN",
+      "to": "DXB",
+      "complete": true,
+      "sources": ["calendar-stn-dxb","EK-stn"],
+      "flights": [
+        {"airline":"EK","number":"EK66","days":"1234567","type":"B77W","departs":"14:05","arrives":"01:00","arrivalDay":1},
+        {"airline":"EK","number":"EK68","days":"1234567","type":"B77W","departs":"20:15","arrives":"07:10","arrivalDay":1}
+      ]
+    }
+  ]
+}

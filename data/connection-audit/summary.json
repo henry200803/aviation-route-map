@@ -1,0 +1,49 @@
+{
+  "purpose": "Audit clues only. No proof of ticket sales, passenger continuity or current service.",
+  "source": "https://github.com/MrAirspace/aircraft-flight-schedules/releases/tag/aircraft_flight_schedules_2026_quarter3",
+  "license": "ODbL-1.0",
+  "networkSource": "https://whatflieswhere.com/data/routes",
+  "networkDate": "2026-12-18",
+  "verifiedWeek": "2026-12-14",
+  "observations": {
+    "start": "2026-08-03",
+    "end": "2026-09-27",
+    "weeks": 8
+  },
+  "inputs": {
+    "networkSHA256": "0c8c9c36e9a1484d2197cdf8bfa74bb858639e792048d7f96bd4150b90c7616f",
+    "verifiedPathsSHA256": "5cf982eafdbe7b0c8f22bc6d237709d0e9aeb87822d6ade1725d2f0d73a2aad1",
+    "verifiedThroughPaths": 112,
+    "verifiedNonstopPairs": 1818,
+    "reportedThroughOnly": 1121,
+    "reportingOrigins": 523
+  },
+  "screen": {
+    "eligible_slices": 17929,
+    "circular_runs": 87002,
+    "long_runs": 1,
+    "screened_legs": 3111361,
+    "raw_links": 107113
+  },
+  "candidateRows": 1187,
+  "candidatePaths": 1071,
+  "candidatePairs": 758,
+  "byLegCount": {
+    "2": 1118,
+    "3": 66,
+    "4": 3
+  },
+  "byStatus": {
+    "nonstop_known": 932,
+    "unverified_market": 235,
+    "via_verified": 20
+  },
+  "unverifiedPairs": 206,
+  "unverifiedOrigins": 106,
+  "unverifiedCrossBorder": 32,
+  "unverifiedWithBothSignals": 144,
+  "unverifiedCrossBorderWithBothSignals": 26,
+  "atOriginsReportingZero": 60,
+  "originsAboveReportedCount": 49,
+  "maximumOverlapIfComparable": 106
+}

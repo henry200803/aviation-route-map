@@ -1,0 +1,113 @@
+cityId,cityCode,city,cityZh,iata
+AE-DXB,DXB,Dubai,迪拜,DXB DWC
+AR-BUE,BUE,Buenos Aires,布宜诺斯艾利斯,AEP EZE
+AU-MEL,MEL,Melbourne,墨尔本,MEL AVV MEB MBW
+AU-SYD,,Sydney,悉尼,SYD WSI
+BE-BRU,BRU,Brussels,布鲁塞尔,BRU CRL
+BO-VVI,,Santa Cruz,圣克鲁斯,SRZ VVI
+BR-BHZ,BHZ,Belo Horizonte,贝洛奥里藏特,CNF
+BR-GGF,,Almeirim,阿尔梅林,GGF MEU
+BR-JDF,,Juiz de Fora,茹伊斯迪福拉,JDF IZA
+BR-RIO,RIO,Rio de Janeiro,里约热内卢,GIG SDU
+BR-SAO,SAO,São Paulo,圣保罗,GRU CGH VCP
+BZ-BZE,,Belize City,伯利兹城,TZA BZE
+CA-YAZ,,Tofino,托菲诺,YTP YAZ
+CA-YCD,,Nanaimo,纳奈莫,ZNA YCD
+CA-YMQ,YMQ,Montréal,蒙特利尔,YUL YHU YMX
+CA-YTO,YTO,Toronto,多伦多,YYZ YTZ
+CA-YVR,,Vancouver,温哥华,YVR CXH
+CA-YYJ,,Victoria,维多利亚,YWH YYJ
+CN-BJS,BJS,Beijing,北京,PEK PKX
+CN-BSD,,Baoshan,保山,BSD TCZ
+CN-CKG,,Chongqing,重庆,CKG CQW JIQ WSK WXN
+CN-CTU,,Chengdu,成都,CTU TFU
+CN-DLC,,Dalian,大连,CNI DLC
+CN-GZG,,Garzê,甘孜,DCY GZG KGT
+CN-HEK,,Heihe,黑河,DTU HEK
+CN-HTN,,Hotan,和田,HTN YTW
+CN-KOW,,Ganzhou,赣州,JRJ KOW
+CN-LNJ,,Lincang,临沧,CWJ LNJ
+CN-NAO,,Nanchong,南充,LZG NAO
+CN-RKZ,,Shigatse,日喀则,DDR RKZ
+CN-SHA,SHA,Shanghai,上海,SHA PVG
+CN-SYM,,Pu'er,普洱,JMJ SYM
+CN-TEN,,Tongren,铜仁,DEJ TEN
+CN-ZYI,,Zunyi,遵义,WMT ZYI
+CO-MDE,,Medellín,麦德林,EOH MDE
+CR-SJO,,San José,圣何塞,SJO SYQ
+DE-FRA,,Frankfurt,法兰克福,FRA HHN
+DM-DOM,,Roseau,罗索,DCF DOM
+DO-SDQ,,Santo Domingo,圣多明各,SDQ JBQ
+ES-TCI,TCI,Tenerife,特内里费,TFN TFS
+FR-PAR,PAR,Paris,巴黎,CDG ORY BVA
+GB-BFS,BFS,Belfast,贝尔法斯特,BFS BHD
+GB-GLA,,Glasgow,格拉斯哥,GLA PIK
+GB-LON,LON,London,伦敦,LHR LGW STN LTN LCY SEN
+GB-SDZ,SDZ,Shetland,设得兰群岛,LWK LSI
+GY-GEO,,Georgetown,乔治敦,GEO OGL
+ID-JKT,JKT,Jakarta,雅加达,CGK HLP
+ID-JOG,JOG,Yogyakarta,日惹,JOG YIA
+IN-BOM,,Mumbai,孟买,BOM NMI
+IN-DEL,,New Delhi,新德里,DEL DXN
+IN-GOI,,Goa,果阿,GOI GOX
+IR-THR,THR,Tehran,德黑兰,IKA THR
+IS-REK,REK,Reykjavík,雷克雅未克,KEF RKV
+IT-MIL,MIL,Milan,米兰,MXP LIN BGY
+IT-ROM,ROM,Rome,罗马,FCO CIA
+IT-VCE,,Venice,威尼斯,VCE TSF
+JO-AMM,,Amman,安曼,AMM ADJ
+JP-MMY,,Miyakojima,宫古岛,MMY SHI
+JP-NGO,NGO,Nagoya,名古屋,NGO NKM
+JP-OSA,OSA,Osaka,大阪,KIX ITM UKB
+JP-SPK,SPK,Sapporo,札幌,CTS OKD
+JP-TYO,TYO,Tokyo,东京,HND NRT
+KE-NBO,,Nairobi,内罗毕,NBO WIL
+KR-SEL,SEL,Seoul,首尔,ICN GMP
+LC-SLU,SLU,Saint Lucia,圣卢西亚,SLU UVF
+LK-CMB,,Colombo,科伦坡,CMB RML
+LR-ROB,,Monrovia,蒙罗维亚,ROB MLW
+MX-MEX,,Mexico City,墨西哥城,MEX NLU TLC
+MY-KUL,,Kuala Lumpur,吉隆坡,KUL SZB
+NA-WDH,,Windhoek,温得和克,ERS WDH
+NC-NOU,,Nouméa,努美阿,GEA NOU
+NG-PHC,,Port Harcourt,哈科特港,PHC PHG
+NO-OSL,OSL,Oslo,奥斯陆,OSL TRF
+NP-PKR,,Pokhara,博克拉,PKR PHH
+PA-PTY,,Panama City,巴拿马城,PTY PAC BLB
+PL-WAW,,Warsaw,华沙,WAW WMI
+PR-SJU,,San Juan,圣胡安,SJU SIG
+RO-BUH,BUH,Bucharest,布加勒斯特,OTP BBU
+RU-KJA,,Krasnoyarsk,克拉斯诺亚尔斯克,KJA KCY
+RU-MOW,MOW,Moscow,莫斯科,SVO DME VKO ZIA
+RU-ULY,,Ulyanovsk,乌里扬诺夫斯克,ULY ULV
+SE-STO,STO,Stockholm,斯德哥尔摩,ARN BMA NYO VST
+SG-SIN,,Singapore,新加坡,SIN XSP
+SR-PBM,,Paramaribo,帕拉马里博,PBM ORG
+SV-SAL,,San Salvador,圣萨尔瓦多,SAL ILS
+TH-BKK,BKK,Bangkok,曼谷,BKK DMK
+TR-IST,IST,Istanbul,伊斯坦布尔,IST SAW
+TW-LZN,,Matsu,马祖,LZN MFK
+TW-TPE,TPE,Taipei,台北,TPE TSA
+US-ANC,,Anchorage,安克雷奇,MRI ANC
+US-ATL,,Atlanta,亚特兰大,ATL PDK
+US-CHI,CHI,Chicago,芝加哥,ORD MDW
+US-CMH,,Columbus,哥伦布,CMH LCK
+US-CVG,,Cincinnati,辛辛那提,CVG LUK
+US-DEN,,Denver,丹佛,APA DEN
+US-DFW,DFW,Dallas,达拉斯,DFW DAL DTX
+US-ESD,,Eastsound,伊斯特桑德,WDN ESD
+US-FLL,,Fort Lauderdale,劳德代尔堡,FLL FXE
+US-FRD,,Friday Harbor,星期五港,SSW FRD
+US-GEG,,Spokane,斯波坎,GEG SFF
+US-HOU,HOU,Houston,休斯敦,HOU IAH
+US-LAX,,Los Angeles,洛杉矶,LAX BUR LGB SNA ONT SMO
+US-MCO,,Orlando,奥兰多,MCO SFB
+US-MIA,,Miami,迈阿密,MIA OPF
+US-NYC,NYC,New York,纽约,JFK LGA EWR
+US-PHX,,Phoenix,凤凰城,PHX AZA
+US-SEA,,Seattle,西雅图,SEA BFI PAE
+US-WAS,WAS,Washington,华盛顿,IAD DCA
+VI-STT,,Charlotte Amalie,夏洛特阿马利亚,STT SPB
+VI-STX,,Christiansted,克里斯琴斯特德,STX SSB
+WS-APW,,Apia,阿皮亚,APW FGI
+ZA-JNB,JNB,Johannesburg,约翰内斯堡,JNB HLA

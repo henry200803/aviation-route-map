@@ -1,0 +1,395 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "dfw": {
+      "title": "EVA Air · DFW route announcement",
+      "url": "https://www.evaair.com/en-us/about-eva-air/news/news-releases/2025-10-03-dfw-news.html",
+      "quality": "official",
+      "asOf": "2025-10-03"
+    },
+    "iad": {
+      "title": "EVA Air · IAD route announcement",
+      "url": "https://www.evaair.com/en-sg/about-eva-air/news/news-releases/2026-02-11-evaair-new-route-taipei-to-washington-dc.html",
+      "quality": "official",
+      "asOf": "2026-02-11"
+    },
+    "iah": {
+      "title": "Houston Airports · IAH–TPE",
+      "url": "https://www.fly2houston.com/airport-business/newsroom/articles/item/10-years-7-700-miles-and-one-unshakable-bond/",
+      "quality": "official"
+    },
+    "jfk": {
+      "title": "China Airlines · JFK · CI011/012",
+      "url": "https://www.china-airlines.com/tw/zh/itinerary-booking/add-ons/airport-shuttle?tab=JFK-Tab",
+      "quality": "official"
+    },
+    "fleet": {
+      "title": "EVA Air · 777-300ER",
+      "url": "https://www.evaair.com/en-tw/fly-prepare/our-fleets/passenger-airplanes/777-300ER/",
+      "quality": "official"
+    },
+    "hnd": {
+      "title": "Flight.info · BR31 · JFK–HND–TPE",
+      "url": "https://www.flight.info/BR31",
+      "quality": "secondary"
+    },
+    "icn": {
+      "title": "Flight.info · BR1031 · JFK–ICN–TPE",
+      "url": "https://www.flight.info/BR1031",
+      "quality": "secondary"
+    },
+    "hnd2": {
+      "title": "AirNav Radar · BR31 · 18–20 Dec",
+      "url": "https://www.airnavradar.com/data/flights/BR31/2879587275",
+      "quality": "secondary"
+    },
+    "icn2": {
+      "title": "Trip.com · BR1031 · 18 Dec",
+      "url": "https://www.trip.com/flights/status-br1031/",
+      "quality": "secondary"
+    },
+    "ft-tpe-dfw": {
+      "title": "FlyTeam · TPE → DFW · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/tpe_dfw/flight_schedule/2026/12",
+      "quality": "secondary",
+      "asOf": "2026-12-14"
+    },
+    "fr-br50": {
+      "title": "Flightradar24 · BR50 · 14–20 Dec",
+      "url": "https://www.flightradar24.com/data/flights/br50",
+      "quality": "secondary",
+      "asOf": "2026-12-18"
+    },
+    "ft-dfw-tpe": {
+      "title": "FlyTeam · DFW → TPE · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/dfw_tpe/flight_schedule/2026/12",
+      "quality": "secondary",
+      "asOf": "2026-12-14"
+    },
+    "fr-br49": {
+      "title": "Flightradar24 · BR49 · 14–20 Dec",
+      "url": "https://www.flightradar24.com/data/flights/br49",
+      "quality": "secondary",
+      "asOf": "2026-12-18"
+    },
+    "ft-tpe-iad": {
+      "title": "FlyTeam · TPE → IAD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/tpe_iad/flight_schedule/2026/12",
+      "quality": "secondary",
+      "asOf": "2026-12-14"
+    },
+    "fr-br4": {
+      "title": "Flightradar24 · BR4 · 14–20 Dec",
+      "url": "https://www.flightradar24.com/data/flights/br4",
+      "quality": "secondary",
+      "asOf": "2026-12-18"
+    },
+    "ft-iad-tpe": {
+      "title": "FlyTeam · IAD → TPE · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/iad_tpe/flight_schedule/2026/12",
+      "quality": "secondary",
+      "asOf": "2026-12-14"
+    },
+    "fr-br3": {
+      "title": "Flightradar24 · BR3 · 14–20 Dec",
+      "url": "https://www.flightradar24.com/data/flights/br3",
+      "quality": "secondary",
+      "asOf": "2026-12-18"
+    },
+    "ft-tpe-iah": {
+      "title": "FlyTeam · TPE → IAH · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/tpe_iah/flight_schedule/2026/12",
+      "quality": "secondary",
+      "asOf": "2026-12-14"
+    },
+    "fr-br52": {
+      "title": "Flightradar24 · BR52 · 14–20 Dec",
+      "url": "https://www.flightradar24.com/data/flights/br52",
+      "quality": "secondary",
+      "asOf": "2026-12-18"
+    },
+    "ft-iah-tpe": {
+      "title": "FlyTeam · IAH → TPE · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/iah_tpe/flight_schedule/2026/12",
+      "quality": "secondary",
+      "asOf": "2026-12-14"
+    },
+    "fr-br51": {
+      "title": "Flightradar24 · BR51 · 14–20 Dec",
+      "url": "https://www.flightradar24.com/data/flights/br51",
+      "quality": "secondary",
+      "asOf": "2026-12-18"
+    },
+    "ft-tpe-jfk": {
+      "title": "FlyTeam · TPE → JFK · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/tpe_jfk/flight_schedule/2026/12",
+      "quality": "secondary",
+      "asOf": "2026-12-14"
+    },
+    "fr-ci12": {
+      "title": "Flightradar24 · CI12 · 14–20 Dec",
+      "url": "https://www.flightradar24.com/data/flights/ci12",
+      "quality": "secondary",
+      "asOf": "2026-12-18"
+    },
+    "fr-br32": {
+      "title": "Flightradar24 · BR32 · 14–20 Dec",
+      "url": "https://www.flightradar24.com/data/flights/br32",
+      "quality": "secondary",
+      "asOf": "2026-12-18"
+    },
+    "ft-jfk-tpe": {
+      "title": "FlyTeam · JFK → TPE · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/jfk_tpe/flight_schedule/2026/12",
+      "quality": "secondary",
+      "asOf": "2026-12-14"
+    },
+    "fr-br31": {
+      "title": "Flightradar24 · BR31 · 14–20 Dec",
+      "url": "https://www.flightradar24.com/data/flights/br31",
+      "quality": "secondary",
+      "asOf": "2026-12-18"
+    },
+    "fr-br1031": {
+      "title": "Flightradar24 · BR1031 · 14–20 Dec",
+      "url": "https://www.flightradar24.com/data/flights/br1031",
+      "quality": "secondary",
+      "asOf": "2026-12-18"
+    },
+    "fr-ci11": {
+      "title": "Flightradar24 · CI11 · 14–20 Dec",
+      "url": "https://www.flightradar24.com/data/flights/ci11",
+      "quality": "secondary",
+      "asOf": "2026-12-18"
+    }
+  },
+  "routes": [
+    {
+      "from": "TPE",
+      "to": "DFW",
+      "complete": true,
+      "sources": [
+        "ft-tpe-dfw",
+        "fr-br50",
+        "dfw"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "number": "BR50",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "19:45",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "DFW",
+      "to": "TPE",
+      "complete": true,
+      "sources": [
+        "ft-dfw-tpe",
+        "fr-br49",
+        "dfw"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "number": "BR49",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "23:05",
+          "arrives": "05:25",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "IAD",
+      "complete": true,
+      "sources": [
+        "ft-tpe-iad",
+        "fr-br4",
+        "iad"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "number": "BR4",
+          "days": "1356",
+          "type": "B789",
+          "departs": "19:30",
+          "arrives": "20:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "IAD",
+      "to": "TPE",
+      "complete": true,
+      "sources": [
+        "ft-iad-tpe",
+        "fr-br3",
+        "iad"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "number": "BR3",
+          "days": "1356",
+          "type": "B789",
+          "departs": "23:55",
+          "arrives": "06:05",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "IAH",
+      "complete": true,
+      "sources": [
+        "ft-tpe-iah",
+        "fr-br52",
+        "iah"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "number": "BR52",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "21:20",
+          "arrives": "20:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "IAH",
+      "to": "TPE",
+      "complete": true,
+      "sources": [
+        "ft-iah-tpe",
+        "fr-br51",
+        "iah"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "number": "BR51",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "23:30",
+          "arrives": "06:20",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "JFK",
+      "complete": true,
+      "sources": [
+        "ft-tpe-jfk",
+        "fr-ci12",
+        "fr-br32",
+        "jfk",
+        "fleet"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI12",
+          "days": "2467",
+          "type": "B77W",
+          "departs": "17:35",
+          "arrives": "19:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "BR",
+          "number": "BR32",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "19:20",
+          "arrives": "21:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "JFK",
+      "to": "TPE",
+      "complete": true,
+      "sources": [
+        "ft-jfk-tpe",
+        "fr-br31",
+        "fr-br1031",
+        "fr-ci11",
+        "jfk",
+        "fleet",
+        "hnd",
+        "icn"
+      ],
+      "flights": [
+        {
+          "airline": "BR",
+          "number": "BR31",
+          "days": "1234",
+          "type": "B77W",
+          "departs": "00:05",
+          "arrives": "06:20",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "BR",
+          "number": "BR1031",
+          "days": "57",
+          "type": "B77W",
+          "departs": "00:05",
+          "arrives": "08:45",
+          "arrivalDay": 1,
+          "via": [
+            "ICN"
+          ],
+          "sources": [
+            "fr-br1031",
+            "icn",
+            "icn2"
+          ]
+        },
+        {
+          "airline": "BR",
+          "number": "BR31",
+          "days": "5",
+          "type": "B77W",
+          "departs": "23:35",
+          "arrives": "08:10",
+          "arrivalDay": 2,
+          "via": [
+            "HND"
+          ],
+          "sources": [
+            "fr-br31",
+            "hnd",
+            "hnd2"
+          ]
+        },
+        {
+          "airline": "CI",
+          "number": "CI11",
+          "days": "2467",
+          "type": "B77W",
+          "departs": "23:40",
+          "arrives": "06:00",
+          "arrivalDay": 2
+        }
+      ]
+    }
+  ]
+}

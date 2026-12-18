@@ -1,0 +1,2943 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "mu-lhr": {
+      "title": "China Eastern · Heathrow · 2026-11-27",
+      "url": "https://static.cdsb.com/micropub/Articles/202611/720284d2082d972240cdd619494502b8.html"
+    },
+    "pvg-lhr-track": {
+      "title": "Airportia · PVG → LHR",
+      "url": "https://www.airportia.com/route/shanghai-london-flights-pvg-lhr/"
+    },
+    "ba168": {
+      "title": "Flight.info · BA168",
+      "url": "https://www.flight.info/BA168"
+    },
+    "mu-lgw": {
+      "title": "AeroRoutes · China Eastern 787-9 · PVG ↔ LGW",
+      "url": "https://www.aeroroutes.com/eng/260331-mumay26pvglgw"
+    },
+    "mu201": {
+      "title": "Flightradar24 · MU201 · 2026-12-15",
+      "url": "https://www.flightradar24.com/data/playback/42fb7371"
+    },
+    "mu213": {
+      "title": "Flight.info · MU213",
+      "url": "https://www.flight.info/MU213"
+    },
+    "ft-pvg-lhr": {
+      "title": "FlyTeam · PVG → LHR · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_lhr/flight_schedule/2026/12"
+    },
+    "ft-lhr-pvg": {
+      "title": "FlyTeam · LHR → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/lhr_pvg/flight_schedule/2026/12"
+    },
+    "lnr-lhr-pvg": {
+      "title": "2LNR · LHR → PVG",
+      "url": "https://2lnr.com/routes/lhr-pvg"
+    },
+    "ft-pvg-lgw": {
+      "title": "FlyTeam · PVG → LGW · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_lgw/flight_schedule/2026/12"
+    },
+    "ft-lgw-pvg": {
+      "title": "FlyTeam · LGW → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/lgw_pvg/flight_schedule/2026/12"
+    },
+    "ft-pvg-man": {
+      "title": "FlyTeam · PVG → MAN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_man/flight_schedule/2026/12"
+    },
+    "lnr-pvg-man": {
+      "title": "2LNR · PVG → MAN",
+      "url": "https://2lnr.com/routes/pvg-man"
+    },
+    "ft-man-pvg": {
+      "title": "FlyTeam · MAN → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/man_pvg/flight_schedule/2026/12"
+    },
+    "lnr-man-pvg": {
+      "title": "2LNR · MAN → PVG",
+      "url": "https://2lnr.com/routes/man-pvg"
+    },
+    "af-111": {
+      "title": "FlightStats · AF111 · 2026-12-11 – 17",
+      "url": "https://www.flightstats.com/v2/flight-tracker/AF/111?date=13&flightId=1424762198&month=12&year=2026"
+    },
+    "af-116": {
+      "title": "FlightStats · AF116 · 2026-12-14 – 20",
+      "url": "https://www.flightstats.com/v2/flight-tracker/AF/116?date=19&flightId=1425799004&month=12&year=2026"
+    },
+    "af-china": {
+      "title": "Air France · China winter schedule",
+      "url": "https://www.airfrance.com.cn/en/information/meilleures-offres/local-flash-info-china"
+    },
+    "mu-mrs": {
+      "title": "China Eastern · Marseille · 2024-04-24",
+      "url": "https://global.ceair.com/global/static/Announcement/AnnouncementMessage/chinaeasternnewstest/202404/t20240424_25326.html"
+    },
+    "ft-pvg-cdg": {
+      "title": "FlyTeam · PVG → CDG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_cdg/flight_schedule/2026/12"
+    },
+    "ft-cdg-pvg": {
+      "title": "FlyTeam · CDG → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/cdg_pvg/flight_schedule/2026/12"
+    },
+    "lnr-cdg-pvg": {
+      "title": "2LNR · CDG → PVG",
+      "url": "https://2lnr.com/routes/cdg-pvg"
+    },
+    "ft-pvg-mrs": {
+      "title": "FlyTeam · PVG → MRS · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_mrs/flight_schedule/2026/12"
+    },
+    "lnr-pvg-mrs": {
+      "title": "2LNR · PVG → MRS",
+      "url": "https://2lnr.com/routes/pvg-mrs"
+    },
+    "ft-mrs-pvg": {
+      "title": "FlyTeam · MRS → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/mrs_pvg/flight_schedule/2026/12"
+    },
+    "lnr-mrs-pvg": {
+      "title": "2LNR · MRS → PVG",
+      "url": "https://2lnr.com/routes/mrs-pvg"
+    },
+    "muc-airport": {
+      "title": "Munich Airport · Winter 2026/27",
+      "url": "https://www.munich-airport.de/_b/0000000000000027589260bb66f3c86d/flugplan1.pdf#page=82"
+    },
+    "mu257": {
+      "title": "AirNav Radar · MU257",
+      "url": "https://www.airnavradar.com/data/flights/MU257"
+    },
+    "ca935": {
+      "title": "FlightStats · CA935",
+      "url": "https://www.flightstats.com/v2/flight-tracker/CA/935?date=16&flightId=1425301703&month=12&year=2026"
+    },
+    "ca827": {
+      "title": "Trip.com · CA827",
+      "url": "https://www.trip.com/flights/status-ca827"
+    },
+    "ft-pvg-fra": {
+      "title": "FlyTeam · PVG → FRA · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_fra/flight_schedule/2026/12"
+    },
+    "ft-fra-pvg": {
+      "title": "FlyTeam · FRA → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/fra_pvg/flight_schedule/2026/12"
+    },
+    "lnr-fra-pvg": {
+      "title": "2LNR · FRA → PVG",
+      "url": "https://2lnr.com/routes/fra-pvg"
+    },
+    "ft-pvg-muc": {
+      "title": "FlyTeam · PVG → MUC · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_muc/flight_schedule/2026/12"
+    },
+    "ft-muc-pvg": {
+      "title": "FlyTeam · MUC → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/muc_pvg/flight_schedule/2026/12"
+    },
+    "kl-cn": {
+      "title": "KLM · China winter schedule",
+      "url": "https://www.klm.com.cn/en/information/bulletin-board/flight-schedule"
+    },
+    "kl896": {
+      "title": "Amsterdam Airport Schiphol · KL896",
+      "url": "https://www.schiphol.nl/en/arrivals/kl896/"
+    },
+    "kl895": {
+      "title": "Amsterdam Airport Schiphol · KL895",
+      "url": "https://www.schiphol.nl/en/departures/KL895/"
+    },
+    "kl895-c": {
+      "title": "Trip.com · KL895",
+      "url": "https://sg.trip.com/flights/status-kl895/"
+    },
+    "mu229": {
+      "title": "Amsterdam Airport Schiphol · MU229",
+      "url": "https://www.schiphol.nl/en/arrivals/MU0229/"
+    },
+    "ft-pvg-ams": {
+      "title": "FlyTeam · PVG → AMS · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_ams/flight_schedule/2026/12"
+    },
+    "ft-ams-pvg": {
+      "title": "FlyTeam · AMS → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/ams_pvg/flight_schedule/2026/12"
+    },
+    "mu-zrh": {
+      "title": "China Eastern · Zurich",
+      "url": "https://www.ceairgroup.com/ceairgroup/xwzx_158/dhxw_159/202606/t20260623_30055.html"
+    },
+    "lx189": {
+      "title": "FlightStats · LX189",
+      "url": "https://www.flightstats.com/v2/flight-tracker/LX/189"
+    },
+    "lx189-fi": {
+      "title": "Flight.info · LX189",
+      "url": "https://www.flight.info/LX189"
+    },
+    "mu255": {
+      "title": "FlightStats · MU255",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MU/255"
+    },
+    "mu256": {
+      "title": "Flight.info · MU256",
+      "url": "https://www.flight.info/MU256"
+    },
+    "lx188": {
+      "title": "Flight.info · LX188",
+      "url": "https://www.flight.info/LX188"
+    },
+    "mu256-fr": {
+      "title": "Flightradar24 · MU256 · 2026-12-20",
+      "url": "https://www.flightradar24.com/data/flights/mu256/schedules/5902443539"
+    },
+    "ft-pvg-zrh": {
+      "title": "FlyTeam · PVG → ZRH · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_zrh/flight_schedule/2026/12"
+    },
+    "ft-zrh-pvg": {
+      "title": "FlyTeam · ZRH → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/zrh_pvg/flight_schedule/2026/12"
+    },
+    "mu-gva": {
+      "title": "Geneva Airport · China Eastern",
+      "url": "https://www.gva.ch/en/passengers/shops-and-restaurants/news-and-good-deals/a-la-decouverte-de-l-asie-avec-china-eastern"
+    },
+    "mu218": {
+      "title": "Flightradar24 · MU218 · 2026-12-19",
+      "url": "https://www.flightradar24.com/data/flights/mu218/schedules/5900543162"
+    },
+    "ft-pvg-gva": {
+      "title": "FlyTeam · PVG → GVA · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_gva/flight_schedule/2026/12"
+    },
+    "ft-gva-pvg": {
+      "title": "FlyTeam · GVA → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/gva_pvg/flight_schedule/2026/12"
+    },
+    "hu-bru": {
+      "title": "AeroRoutes · Hainan Airlines · Brussels · 2026-11-24",
+      "url": "https://www.aeroroutes.com/eng/261124-hudec26pvgbru"
+    },
+    "bru": {
+      "title": "Brussels Airport · Shanghai",
+      "url": "https://www.brusselsairport.be/en/passenger/flights/departing?iata=PVG&search=Shanghai"
+    },
+    "hu7921": {
+      "title": "Flight.info · HU7921",
+      "url": "https://www.flight.info/HU7921"
+    },
+    "hu7922": {
+      "title": "Flight.info · HU7922",
+      "url": "https://www.flight.info/HU7922"
+    },
+    "ft-pvg-bru": {
+      "title": "FlyTeam · PVG → BRU · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_bru/flight_schedule/2026/12"
+    },
+    "ft-bru-pvg": {
+      "title": "FlyTeam · BRU → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/bru_pvg/flight_schedule/2026/12"
+    },
+    "ft-pvg-fco": {
+      "title": "FlyTeam · PVG → FCO · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_fco/flight_schedule/2026/12"
+    },
+    "lnr-pvg-fco": {
+      "title": "2LNR · PVG → FCO",
+      "url": "https://2lnr.com/routes/pvg-fco"
+    },
+    "ft-fco-pvg": {
+      "title": "FlyTeam · FCO → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/fco_pvg/flight_schedule/2026/12"
+    },
+    "lnr-fco-pvg": {
+      "title": "2LNR · FCO → PVG",
+      "url": "https://2lnr.com/routes/fco-pvg"
+    },
+    "mu-mxp": {
+      "title": "China Eastern · Milan",
+      "url": "https://www.ceairgroup.com/ceairgroup/xwzx_158/dhxw_159/202506/t20250618_28363.html"
+    },
+    "fr-ca967": {
+      "title": "Flightradar24 · CA967",
+      "url": "https://www.flightradar24.com/data/flights/ca967"
+    },
+    "fr-ca968": {
+      "title": "Flightradar24 · CA968",
+      "url": "https://www.flightradar24.com/data/flights/ca968"
+    },
+    "ft-pvg-mxp": {
+      "title": "FlyTeam · PVG → MXP · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_mxp/flight_schedule/2026/12"
+    },
+    "ft-mxp-pvg": {
+      "title": "FlyTeam · MXP → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/mxp_pvg/flight_schedule/2026/12"
+    },
+    "ft-pvg-vce": {
+      "title": "FlyTeam · PVG → VCE · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_vce/flight_schedule/2026/12"
+    },
+    "lnr-pvg-vce": {
+      "title": "2LNR · PVG → VCE",
+      "url": "https://2lnr.com/routes/pvg-vce"
+    },
+    "ft-vce-pvg": {
+      "title": "FlyTeam · VCE → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/vce_pvg/flight_schedule/2026/12"
+    },
+    "lnr-vce-pvg": {
+      "title": "2LNR · VCE → PVG",
+      "url": "https://2lnr.com/routes/vce-pvg"
+    },
+    "fr-mu709": {
+      "title": "Flightradar24 · MU709",
+      "url": "https://www.flightradar24.com/data/flights/mu709"
+    },
+    "fr-mu710": {
+      "title": "Flightradar24 · MU710",
+      "url": "https://www.flightradar24.com/data/flights/mu710"
+    },
+    "ft-pvg-mad": {
+      "title": "FlyTeam · PVG → MAD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_mad/flight_schedule/2026/12"
+    },
+    "ft-mad-pvg": {
+      "title": "FlyTeam · MAD → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/mad_pvg/flight_schedule/2026/12"
+    },
+    "mu-bcn": {
+      "title": "China Eastern · Barcelona",
+      "url": "https://www.ceairgroup.com/ceairgroup/xwzx_158/dhxw_159/202509/t20250928_29029.html"
+    },
+    "fr-mu249": {
+      "title": "Flightradar24 · MU249",
+      "url": "https://www.flightradar24.com/data/flights/mu249"
+    },
+    "fr-ca839": {
+      "title": "Flightradar24 · CA839",
+      "url": "https://www.flightradar24.com/data/flights/ca839"
+    },
+    "fr-mu250": {
+      "title": "Flightradar24 · MU250",
+      "url": "https://www.flightradar24.com/data/flights/mu250"
+    },
+    "fr-ca840": {
+      "title": "Flightradar24 · CA840",
+      "url": "https://www.flightradar24.com/data/flights/ca840"
+    },
+    "ft-pvg-bcn": {
+      "title": "FlyTeam · PVG → BCN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_bcn/flight_schedule/2026/12"
+    },
+    "ft-bcn-pvg": {
+      "title": "FlyTeam · BCN → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/bcn_pvg/flight_schedule/2026/12"
+    },
+    "mu-dub": {
+      "title": "Dublin Airport · China Eastern",
+      "url": "https://www.dublinairport.com/latest-news/2026/07/20/china-eastern-commences-new-non-stop-dublin-shanghai-service"
+    },
+    "fr-mu231": {
+      "title": "Flightradar24 · MU231",
+      "url": "https://www.flightradar24.com/data/flights/mu231"
+    },
+    "fr-mu232": {
+      "title": "Flightradar24 · MU232",
+      "url": "https://www.flightradar24.com/data/flights/mu232"
+    },
+    "ft-pvg-dub": {
+      "title": "FlyTeam · PVG → DUB · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_dub/flight_schedule/2026/12"
+    },
+    "ft-dub-pvg": {
+      "title": "FlyTeam · DUB → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/dub_pvg/flight_schedule/2026/12"
+    },
+    "lnr-dub-pvg": {
+      "title": "2LNR · DUB → PVG",
+      "url": "https://2lnr.com/routes/dub-pvg"
+    },
+    "cph-mu": {
+      "title": "Copenhagen Airport · MU708 · 2026-12-17",
+      "url": "https://www.cph.dk/en/flight-information/departures/MU708_20261217_D_0"
+    },
+    "mu-cph": {
+      "title": "Copenhagen Airport · MU707",
+      "url": "https://www.cph.dk/en/flight-information/arrivals/MU707_20261123_A_0"
+    },
+    "fr-mu708": {
+      "title": "Flightradar24 · MU708",
+      "url": "https://www.flightradar24.com/data/flights/mu708"
+    },
+    "ft-pvg-cph": {
+      "title": "FlyTeam · PVG → CPH · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_cph/flight_schedule/2026/12"
+    },
+    "lnr-pvg-cph": {
+      "title": "2LNR · PVG → CPH",
+      "url": "https://2lnr.com/routes/pvg-cph"
+    },
+    "ft-cph-pvg": {
+      "title": "FlyTeam · CPH → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/cph_pvg/flight_schedule/2026/12"
+    },
+    "mu-arn": {
+      "title": "China Eastern · Stockholm",
+      "url": "https://www.ceairgroup.com/ceairgroup/xwzx_158/dhxw_159/202603/t20260306_29659.html"
+    },
+    "arn": {
+      "title": "Stockholm Arlanda Airport · China Eastern",
+      "url": "https://www.swedavia.com/arlanda/news/forsta-direktflyget-till-shanghai-har-lyft/"
+    },
+    "ft-pvg-arn": {
+      "title": "FlyTeam · PVG → ARN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_arn/flight_schedule/2026/12"
+    },
+    "lnr-pvg-arn": {
+      "title": "2LNR · PVG → ARN",
+      "url": "https://2lnr.com/routes/pvg-arn"
+    },
+    "ft-arn-pvg": {
+      "title": "FlyTeam · ARN → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/arn_pvg/flight_schedule/2026/12"
+    },
+    "lnr-arn-pvg": {
+      "title": "2LNR · ARN → PVG",
+      "url": "https://2lnr.com/routes/arn-pvg"
+    },
+    "fr-ho1607": {
+      "title": "Flightradar24 · HO1607",
+      "url": "https://www.flightradar24.com/data/flights/ho1607"
+    },
+    "fr-ay88": {
+      "title": "Flightradar24 · AY88",
+      "url": "https://www.flightradar24.com/data/flights/ay88"
+    },
+    "fr-ay87": {
+      "title": "Flightradar24 · AY87",
+      "url": "https://www.flightradar24.com/data/flights/ay87"
+    },
+    "ft-pvg-hel": {
+      "title": "FlyTeam · PVG → HEL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_hel/flight_schedule/2026/12"
+    },
+    "ft-hel-pvg": {
+      "title": "FlyTeam · HEL → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/hel_pvg/flight_schedule/2026/12"
+    },
+    "lnr-hel-pvg": {
+      "title": "2LNR · HEL → PVG",
+      "url": "https://2lnr.com/routes/hel-pvg"
+    },
+    "fr-mu703": {
+      "title": "Flightradar24 · MU703",
+      "url": "https://www.flightradar24.com/data/flights/mu703"
+    },
+    "fr-tk329": {
+      "title": "Flightradar24 · TK329",
+      "url": "https://www.flightradar24.com/data/flights/tk329"
+    },
+    "fr-tk281": {
+      "title": "Flightradar24 · TK281",
+      "url": "https://www.flightradar24.com/data/flights/tk281"
+    },
+    "fr-mu704": {
+      "title": "Flightradar24 · MU704",
+      "url": "https://www.flightradar24.com/data/flights/mu704"
+    },
+    "fr-tk280": {
+      "title": "Flightradar24 · TK280",
+      "url": "https://www.flightradar24.com/data/flights/tk280"
+    },
+    "ft-pvg-ist": {
+      "title": "FlyTeam · PVG → IST · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_ist/flight_schedule/2026/12"
+    },
+    "ft-ist-pvg": {
+      "title": "FlyTeam · IST → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/ist_pvg/flight_schedule/2026/12"
+    },
+    "fr-fm869": {
+      "title": "Flightradar24 · FM869",
+      "url": "https://www.flightradar24.com/data/flights/fm869"
+    },
+    "fr-fm870": {
+      "title": "Flightradar24 · FM870",
+      "url": "https://www.flightradar24.com/data/flights/fm870"
+    },
+    "ft-pvg-bud": {
+      "title": "FlyTeam · PVG → BUD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_bud/flight_schedule/2026/12"
+    },
+    "ft-bud-pvg": {
+      "title": "FlyTeam · BUD → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/bud_pvg/flight_schedule/2026/12"
+    },
+    "ath": {
+      "title": "Athens International Airport · Juneyao Air",
+      "url": "https://archive.aia.gr/company-and-business/press-and-Media/press-office/press-releases/successful-inaugural-flight-of-the-new-intercontinental-non-stop-service-between-shanghai-and-athens-on-juneyao-air"
+    },
+    "fr-ho1657": {
+      "title": "Flightradar24 · HO1657",
+      "url": "https://www.flightradar24.com/data/flights/ho1657"
+    },
+    "fr-ho1658": {
+      "title": "Flightradar24 · HO1658",
+      "url": "https://www.flightradar24.com/data/flights/ho1658"
+    },
+    "ft-pvg-ath": {
+      "title": "FlyTeam · PVG → ATH · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_ath/flight_schedule/2026/12"
+    },
+    "ft-ath-pvg": {
+      "title": "FlyTeam · ATH → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/ath_pvg/flight_schedule/2026/12"
+    },
+    "ju": {
+      "title": "Air Serbia · Shanghai",
+      "url": "https://www.airserbia.com/en/media-news/Air-Serbia-to-fly-to-Shanghai-twice-a-week-as-of-today~1875099"
+    },
+    "fr-ju987": {
+      "title": "Flightradar24 · JU987",
+      "url": "https://www.flightradar24.com/data/flights/ju987"
+    },
+    "fr-ju986": {
+      "title": "Flightradar24 · JU986",
+      "url": "https://www.flightradar24.com/data/flights/ju986"
+    },
+    "ft-pvg-beg": {
+      "title": "FlyTeam · PVG → BEG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_beg/flight_schedule/2026/12"
+    },
+    "ft-beg-pvg": {
+      "title": "FlyTeam · BEG → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/beg_pvg/flight_schedule/2026/12"
+    },
+    "lnr-beg-pvg": {
+      "title": "2LNR · BEG → PVG",
+      "url": "https://2lnr.com/routes/beg-pvg"
+    },
+    "fr-mu247": {
+      "title": "Flightradar24 · MU247",
+      "url": "https://www.flightradar24.com/data/flights/mu247"
+    },
+    "fr-su209": {
+      "title": "Flightradar24 · SU209",
+      "url": "https://www.flightradar24.com/data/flights/su209"
+    },
+    "fr-mu591": {
+      "title": "Flightradar24 · MU591",
+      "url": "https://www.flightradar24.com/data/flights/mu591"
+    },
+    "fr-mu248": {
+      "title": "Flightradar24 · MU248",
+      "url": "https://www.flightradar24.com/data/flights/mu248"
+    },
+    "fr-mu592": {
+      "title": "Flightradar24 · MU592",
+      "url": "https://www.flightradar24.com/data/flights/mu592"
+    },
+    "fr-su208": {
+      "title": "Flightradar24 · SU208",
+      "url": "https://www.flightradar24.com/data/flights/su208"
+    },
+    "ft-pvg-svo": {
+      "title": "FlyTeam · PVG → SVO · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_svo/flight_schedule/2026/12"
+    },
+    "ft-svo-pvg": {
+      "title": "FlyTeam · SVO → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/svo_pvg/flight_schedule/2026/12"
+    },
+    "led": {
+      "title": "Pulkovo Airport · Shanghai",
+      "url": "https://pulkovoairport.ru/about/press_center/news/47839/"
+    },
+    "fr-mu6025": {
+      "title": "Flightradar24 · MU6025",
+      "url": "https://www.flightradar24.com/data/flights/mu6025"
+    },
+    "fr-mu259": {
+      "title": "Flightradar24 · MU259",
+      "url": "https://www.flightradar24.com/data/flights/mu259"
+    },
+    "fr-mu6026": {
+      "title": "Flightradar24 · MU6026",
+      "url": "https://www.flightradar24.com/data/flights/mu6026"
+    },
+    "fr-mu260": {
+      "title": "Flightradar24 · MU260",
+      "url": "https://www.flightradar24.com/data/flights/mu260"
+    },
+    "ft-pvg-led": {
+      "title": "FlyTeam · PVG → LED · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_led/flight_schedule/2026/12"
+    },
+    "ft-led-pvg": {
+      "title": "FlyTeam · LED → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/led_pvg/flight_schedule/2026/12"
+    },
+    "fr-mu5065": {
+      "title": "Flightradar24 · MU5065",
+      "url": "https://www.flightradar24.com/data/flights/mu5065"
+    },
+    "fr-mu5066": {
+      "title": "Flightradar24 · MU5066",
+      "url": "https://www.flightradar24.com/data/flights/mu5066"
+    },
+    "ft-pvg-kzn": {
+      "title": "FlyTeam · PVG → KZN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_kzn/flight_schedule/2026/12"
+    },
+    "ft-kzn-pvg": {
+      "title": "FlyTeam · KZN → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/kzn_pvg/flight_schedule/2026/12"
+    },
+    "lnr-kzn-pvg": {
+      "title": "2LNR · KZN → PVG",
+      "url": "https://2lnr.com/routes/kzn-pvg"
+    },
+    "fr-s75732": {
+      "title": "Flightradar24 · S75732",
+      "url": "https://www.flightradar24.com/data/flights/s75732"
+    },
+    "fr-s75731": {
+      "title": "Flightradar24 · S75731",
+      "url": "https://www.flightradar24.com/data/flights/s75731"
+    },
+    "ft-pvg-ovb": {
+      "title": "FlyTeam · PVG → OVB · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_ovb/flight_schedule/2026/12"
+    },
+    "ft-ovb-pvg": {
+      "title": "FlyTeam · OVB → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/ovb_pvg/flight_schedule/2026/12"
+    },
+    "s76326": {
+      "title": "Flight.info · S76326",
+      "url": "https://www.flight.info/S76326"
+    },
+    "fr-s76326": {
+      "title": "Flightradar24 · S76326",
+      "url": "https://www.flightradar24.com/data/flights/s76326"
+    },
+    "fr-s76325": {
+      "title": "Flightradar24 · S76325",
+      "url": "https://www.flightradar24.com/data/flights/s76325"
+    },
+    "ft-pvg-ikt": {
+      "title": "FlyTeam · PVG → IKT · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_ikt/flight_schedule/2026/12"
+    },
+    "ft-ikt-pvg": {
+      "title": "FlyTeam · IKT → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/ikt_pvg/flight_schedule/2026/12"
+    },
+    "fv6648": {
+      "title": "Aero-pass · Rossiya FV6648 / SU6648",
+      "url": "https://aero-pass.ru/reys/fv6648/"
+    },
+    "fv6647": {
+      "title": "Aero-pass · Rossiya FV6647 / SU6647",
+      "url": "https://aero-pass.ru/reys/fv6647/"
+    },
+    "s76260": {
+      "title": "Flightradar24 · S76260 · 2026-12-17",
+      "url": "https://www.flightradar24.com/data/aircraft/ra-73671/"
+    },
+    "vvo": {
+      "title": "DirectFlights · VVO → PVG",
+      "url": "https://www.directflights.com/VVO-PVG"
+    },
+    "fr-s76246": {
+      "title": "Flightradar24 · S76246",
+      "url": "https://www.flightradar24.com/data/flights/s76246"
+    },
+    "fr-su6648": {
+      "title": "Flightradar24 · SU6648",
+      "url": "https://www.flightradar24.com/data/flights/su6648"
+    },
+    "fr-s76245": {
+      "title": "Flightradar24 · S76245",
+      "url": "https://www.flightradar24.com/data/flights/s76245"
+    },
+    "ft-pvg-vvo": {
+      "title": "FlyTeam · PVG → VVO · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_vvo/flight_schedule/2026/12"
+    },
+    "ft-vvo-pvg": {
+      "title": "FlyTeam · VVO → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/vvo_pvg/flight_schedule/2026/12"
+    },
+    "hz4694": {
+      "title": "Flight.info · HZ4694",
+      "url": "https://www.flight.info/HZ4694"
+    },
+    "hz4695": {
+      "title": "Aviability · HZ4695 · 2026-12-20",
+      "url": "https://aviability.com/es/vuelo/hz4695-aurora"
+    },
+    "ft-pvg-uus": {
+      "title": "FlyTeam · PVG → UUS · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_uus/flight_schedule/2026/12"
+    },
+    "ft-uus-pvg": {
+      "title": "FlyTeam · UUS → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/uus_pvg/flight_schedule/2026/12"
+    },
+    "khv-away": {
+      "title": "DirectFlights · PVG → KHV · 2026-12-14 – 20",
+      "url": "https://www.directflights.com/PVG-KHV"
+    },
+    "khv-aurora": {
+      "title": "Aero-pass · Aurora HZ5476",
+      "url": "https://aero-pass.ru/reys/hz5476/"
+    },
+    "khv-shanghai": {
+      "title": "Aviability · PVG → KHV",
+      "url": "https://aviability.com/zh-hans/route/pvg-shanghai-pudong/khv-khabarovsk-novy"
+    },
+    "ft-pvg-khv": {
+      "title": "FlyTeam · PVG → KHV · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_khv/flight_schedule/2026/12"
+    },
+    "ft-khv-pvg": {
+      "title": "FlyTeam · KHV → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/khv_pvg/flight_schedule/2026/12"
+    },
+    "fv6649": {
+      "title": "Avticket · Rossiya FV6649",
+      "url": "https://avticket.ru/routes/kja/sha/raspisanie-samoletov"
+    },
+    "fr-su6650": {
+      "title": "Flightradar24 · SU6650",
+      "url": "https://www.flightradar24.com/data/flights/su6650"
+    },
+    "fr-su6649": {
+      "title": "Flightradar24 · SU6649",
+      "url": "https://www.flightradar24.com/data/flights/su6649"
+    },
+    "ft-pvg-kja": {
+      "title": "FlyTeam · PVG → KJA · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_kja/flight_schedule/2026/12"
+    },
+    "ft-kja-pvg": {
+      "title": "FlyTeam · KJA → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/kja_pvg/flight_schedule/2026/12"
+    },
+    "os-suspension": {
+      "title": "Aerospace Global News · Austrian Airlines · Winter 2026/27",
+      "url": "https://aerospaceglobalnews.com/news/austrian-suspends-shanghai-flights-787-training/"
+    },
+    "os-pvg-vie": {
+      "title": "DirectFlights · PVG → VIE",
+      "url": "https://www.directflights.com/PVG-VIE"
+    },
+    "os-vie-pvg": {
+      "title": "DirectFlights · VIE → PVG",
+      "url": "https://www.directflights.com/VIE-PVG"
+    },
+    "ft-pvg-vie": {
+      "title": "FlyTeam · PVG → VIE · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pvg_vie/flight_schedule/2026/12"
+    },
+    "ft-vie-pvg": {
+      "title": "FlyTeam · VIE → PVG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/vie_pvg/flight_schedule/2026/12"
+    },
+    "ho1662": {
+      "title": "Flight.info · HO1662 · 2026-12-19",
+      "url": "https://www.flight.info/HO1662"
+    },
+    "fr-ba168": {
+      "title": "Flightradar24 · BA168",
+      "url": "https://www.flightradar24.com/data/flights/ba168"
+    },
+    "fr-ba169": {
+      "title": "Flightradar24 · BA169",
+      "url": "https://www.flightradar24.com/data/flights/ba169"
+    },
+    "fr-mu201": {
+      "title": "Flightradar24 · MU201",
+      "url": "https://www.flightradar24.com/data/flights/mu201"
+    },
+    "fr-mu213": {
+      "title": "Flightradar24 · MU213",
+      "url": "https://www.flightradar24.com/data/flights/mu213"
+    },
+    "fr-ca847": {
+      "title": "Flightradar24 · CA847",
+      "url": "https://www.flightradar24.com/data/flights/ca847"
+    },
+    "fr-mu202": {
+      "title": "Flightradar24 · MU202",
+      "url": "https://www.flightradar24.com/data/flights/mu202"
+    },
+    "fr-mu214": {
+      "title": "Flightradar24 · MU214",
+      "url": "https://www.flightradar24.com/data/flights/mu214"
+    },
+    "fr-ca848": {
+      "title": "Flightradar24 · CA848",
+      "url": "https://www.flightradar24.com/data/flights/ca848"
+    },
+    "fr-ho1661": {
+      "title": "Flightradar24 · HO1661",
+      "url": "https://www.flightradar24.com/data/flights/ho1661"
+    },
+    "fr-kl896": {
+      "title": "Flightradar24 · KL896",
+      "url": "https://www.flightradar24.com/data/flights/kl896"
+    },
+    "fr-mu771": {
+      "title": "Flightradar24 · MU771",
+      "url": "https://www.flightradar24.com/data/flights/mu771"
+    },
+    "fr-kl895": {
+      "title": "Flightradar24 · KL895",
+      "url": "https://www.flightradar24.com/data/flights/kl895"
+    },
+    "fr-mu772": {
+      "title": "Flightradar24 · MU772",
+      "url": "https://www.flightradar24.com/data/flights/mu772"
+    },
+    "fr-af111": {
+      "title": "Flightradar24 · AF111",
+      "url": "https://www.flightradar24.com/data/flights/af111"
+    },
+    "fr-af116": {
+      "title": "Flightradar24 · AF116",
+      "url": "https://www.flightradar24.com/data/flights/af116"
+    }
+  },
+  "routes": [
+    {
+      "from": "PVG",
+      "to": "LHR",
+      "complete": true,
+      "sources": [
+        "ft-pvg-lhr",
+        "mu-lhr",
+        "pvg-lhr-track",
+        "ba168",
+        "fr-ba168"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU215",
+          "days": "246",
+          "type": "A332",
+          "departs": "01:45",
+          "arrives": "06:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "BA",
+          "number": "BA168",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "10:55",
+          "arrives": "17:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU551",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "12:50",
+          "arrives": "17:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "LHR",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-lhr-pvg",
+        "lnr-lhr-pvg",
+        "mu-lhr",
+        "fr-ba169"
+      ],
+      "flights": [
+        {
+          "airline": "BA",
+          "number": "BA169",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "12:25",
+          "arrives": "09:10",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU216",
+          "days": "246",
+          "type": "A332",
+          "departs": "12:30",
+          "arrives": "07:45",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU552",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "21:00",
+          "arrives": "16:10",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "LGW",
+      "complete": true,
+      "sources": [
+        "ft-pvg-lgw",
+        "mu-lgw",
+        "mu201",
+        "mu213",
+        "fr-mu201",
+        "fr-mu213",
+        "fr-ca847"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU201",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "01:50",
+          "arrives": "06:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA847",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "02:25",
+          "arrives": "07:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU213",
+          "days": "13567",
+          "type": "B789",
+          "departs": "09:15",
+          "arrives": "14:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "LGW",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-lgw-pvg",
+        "mu-lgw",
+        "fr-mu202",
+        "fr-mu214",
+        "fr-ca848"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU202",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "10:30",
+          "arrives": "06:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CA",
+          "number": "CA848",
+          "days": "13457",
+          "type": "A359",
+          "departs": "10:40",
+          "arrives": "05:55",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CA",
+          "number": "CA848",
+          "days": "26",
+          "type": "A359",
+          "departs": "10:40",
+          "arrives": "06:00",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU214",
+          "days": "13567",
+          "type": "B789",
+          "departs": "17:00",
+          "arrives": "12:25",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "MAN",
+      "complete": true,
+      "sources": [
+        "ft-pvg-man",
+        "lnr-pvg-man",
+        "fr-ho1661"
+      ],
+      "flights": [
+        {
+          "airline": "HO",
+          "number": "HO1661",
+          "days": "123456",
+          "type": "B789",
+          "departs": "02:15",
+          "arrives": "06:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "MAN",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-man-pvg",
+        "lnr-man-pvg",
+        "ho1662"
+      ],
+      "flights": [
+        {
+          "airline": "HO",
+          "number": "HO1662",
+          "days": "12345",
+          "type": "B789",
+          "departs": "10:05",
+          "arrives": "05:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "HO",
+          "number": "HO1662",
+          "days": "6",
+          "type": "B789",
+          "departs": "10:05",
+          "arrives": "04:55",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "CDG",
+      "complete": true,
+      "sources": [
+        "ft-pvg-cdg",
+        "af-111",
+        "af-china",
+        "fr-af111"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU553",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "00:15",
+          "arrives": "06:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU569",
+          "days": "24567",
+          "type": "B77W",
+          "departs": "12:35",
+          "arrives": "18:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "AF",
+          "number": "AF111",
+          "days": "13567",
+          "type": "B77W",
+          "departs": "22:15",
+          "arrives": "05:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "CDG",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-cdg-pvg",
+        "lnr-cdg-pvg",
+        "af-116",
+        "af-china",
+        "fr-af116"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU554",
+          "days": "1357",
+          "type": "B77W",
+          "departs": "12:25",
+          "arrives": "07:00",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU554",
+          "days": "246",
+          "type": "B77W",
+          "departs": "12:25",
+          "arrives": "06:55",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU570",
+          "days": "24567",
+          "type": "B77W",
+          "departs": "20:05",
+          "arrives": "14:35",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "AF",
+          "number": "AF116",
+          "days": "24567",
+          "type": "B77W",
+          "departs": "23:30",
+          "arrives": "19:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "MRS",
+      "complete": true,
+      "sources": [
+        "ft-pvg-mrs",
+        "lnr-pvg-mrs",
+        "mu-mrs"
+      ],
+      "flights": [
+        {
+          "airline": "FM",
+          "number": "FM871",
+          "days": "27",
+          "type": "B789",
+          "departs": "01:50",
+          "arrives": "07:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "FM",
+          "number": "FM871",
+          "days": "5",
+          "type": "B789",
+          "departs": "02:00",
+          "arrives": "07:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "MRS",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-mrs-pvg",
+        "lnr-mrs-pvg",
+        "mu-mrs"
+      ],
+      "flights": [
+        {
+          "airline": "FM",
+          "number": "FM872",
+          "days": "25",
+          "type": "B789",
+          "departs": "20:15",
+          "arrives": "15:00",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "FM",
+          "number": "FM872",
+          "days": "7",
+          "type": "B789",
+          "departs": "20:15",
+          "arrives": "14:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "FRA",
+      "complete": true,
+      "sources": [
+        "ft-pvg-fra",
+        "mu257",
+        "ca935"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU219",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "00:45",
+          "arrives": "05:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA935",
+          "days": "234567",
+          "type": "A359",
+          "departs": "11:05",
+          "arrives": "16:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "LH",
+          "number": "LH729",
+          "days": "1234567",
+          "type": "B748",
+          "departs": "11:55",
+          "arrives": "18:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU257",
+          "days": "47",
+          "type": "A359",
+          "departs": "12:00",
+          "arrives": "17:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "FRA",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-fra-pvg",
+        "lnr-fra-pvg"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU220",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "13:35",
+          "arrives": "07:25",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "LH",
+          "number": "LH728",
+          "days": "1234567",
+          "type": "B748",
+          "departs": "15:10",
+          "arrives": "10:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CA",
+          "number": "CA936",
+          "days": "234567",
+          "type": "A359",
+          "departs": "18:40",
+          "arrives": "12:40",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU258",
+          "days": "47",
+          "type": "A359",
+          "departs": "19:10",
+          "arrives": "12:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "MUC",
+      "complete": true,
+      "sources": [
+        "ft-pvg-muc",
+        "muc-airport",
+        "ca827"
+      ],
+      "flights": [
+        {
+          "airline": "LH",
+          "number": "LH727",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "00:10",
+          "arrives": "06:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA827",
+          "days": "57",
+          "type": "A359",
+          "departs": "02:30",
+          "arrives": "07:45",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "MUC",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-muc-pvg",
+        "muc-airport"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA828",
+          "days": "57",
+          "type": "A359",
+          "departs": "11:10",
+          "arrives": "05:10",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "LH",
+          "number": "LH726",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "22:15",
+          "arrives": "16:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "AMS",
+      "complete": true,
+      "sources": [
+        "ft-pvg-ams",
+        "mu229",
+        "kl896",
+        "kl-cn",
+        "fr-kl896",
+        "fr-mu771"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU229",
+          "days": "13567",
+          "type": "A332",
+          "departs": "09:00",
+          "arrives": "14:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "KL",
+          "number": "KL896",
+          "days": "127",
+          "type": "B789",
+          "departs": "11:10",
+          "arrives": "18:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "KL",
+          "number": "KL896",
+          "days": "4",
+          "type": "B772",
+          "departs": "11:10",
+          "arrives": "18:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "KL",
+          "number": "KL896",
+          "days": "6",
+          "type": "B77W",
+          "departs": "11:10",
+          "arrives": "18:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU771",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "12:30",
+          "arrives": "17:45",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "AMS",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-ams-pvg",
+        "kl895",
+        "kl895-c",
+        "kl-cn",
+        "fr-kl895",
+        "fr-mu772"
+      ],
+      "flights": [
+        {
+          "airline": "KL",
+          "number": "KL895",
+          "days": "167",
+          "type": "B789",
+          "departs": "13:50",
+          "arrives": "09:10",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "KL",
+          "number": "KL895",
+          "days": "3",
+          "type": "B772",
+          "departs": "13:50",
+          "arrives": "09:10",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "KL",
+          "number": "KL895",
+          "days": "5",
+          "type": "B77W",
+          "departs": "13:50",
+          "arrives": "09:10",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU230",
+          "days": "13567",
+          "type": "A332",
+          "departs": "17:05",
+          "arrives": "11:30",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU772",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "20:00",
+          "arrives": "13:55",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "ZRH",
+      "complete": true,
+      "sources": [
+        "ft-pvg-zrh",
+        "mu-zrh",
+        "lx189",
+        "lx189-fi",
+        "mu255"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU255",
+          "days": "47",
+          "type": "A359",
+          "departs": "01:35",
+          "arrives": "06:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "LX",
+          "number": "LX189",
+          "days": "2346",
+          "type": "A359",
+          "departs": "09:40",
+          "arrives": "16:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "LX",
+          "number": "LX189",
+          "days": "57",
+          "type": "A359",
+          "departs": "09:40",
+          "arrives": "16:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "ZRH",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-zrh-pvg",
+        "mu-zrh",
+        "mu256",
+        "lx188",
+        "mu256-fr"
+      ],
+      "flights": [
+        {
+          "airline": "LX",
+          "number": "LX188",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "12:55",
+          "arrives": "07:40",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU256",
+          "days": "47",
+          "type": "A359",
+          "departs": "13:50",
+          "arrives": "08:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "GVA",
+      "complete": true,
+      "sources": [
+        "ft-pvg-gva",
+        "mu-gva"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU217",
+          "days": "13",
+          "type": "A332",
+          "departs": "00:50",
+          "arrives": "06:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU217",
+          "days": "56",
+          "type": "A359",
+          "departs": "00:50",
+          "arrives": "06:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "GVA",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-gva-pvg",
+        "mu-gva",
+        "mu218"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU218",
+          "days": "1",
+          "type": "A332",
+          "departs": "10:35",
+          "arrives": "05:45",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU218",
+          "days": "3",
+          "type": "A332",
+          "departs": "10:55",
+          "arrives": "05:45",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU218",
+          "days": "5",
+          "type": "A359",
+          "departs": "11:00",
+          "arrives": "05:45",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU218",
+          "days": "6",
+          "type": "A359",
+          "departs": "10:55",
+          "arrives": "05:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "BRU",
+      "complete": true,
+      "sources": [
+        "ft-pvg-bru",
+        "hu-bru",
+        "hu7921",
+        "bru"
+      ],
+      "flights": [
+        {
+          "airline": "HO",
+          "number": "HO1659",
+          "days": "357",
+          "type": "B789",
+          "departs": "01:35",
+          "arrives": "06:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HU",
+          "number": "HU7921",
+          "days": "6",
+          "type": "B789",
+          "departs": "02:10",
+          "arrives": "07:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "BRU",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-bru-pvg",
+        "hu-bru",
+        "hu7922",
+        "bru"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU7922",
+          "days": "6",
+          "type": "B789",
+          "departs": "11:00",
+          "arrives": "05:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "HO",
+          "number": "HO1660",
+          "days": "35",
+          "type": "B789",
+          "departs": "11:10",
+          "arrives": "05:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "HO",
+          "number": "HO1660",
+          "days": "7",
+          "type": "B789",
+          "departs": "11:10",
+          "arrives": "04:55",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "FCO",
+      "complete": true,
+      "sources": [
+        "ft-pvg-fco",
+        "lnr-pvg-fco"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU787",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "12:40",
+          "arrives": "18:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "FCO",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-fco-pvg",
+        "lnr-fco-pvg"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU788",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "20:40",
+          "arrives": "15:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "MXP",
+      "complete": true,
+      "sources": [
+        "ft-pvg-mxp",
+        "mu-mxp",
+        "fr-ca967"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU243",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "01:20",
+          "arrives": "07:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA967",
+          "days": "13567",
+          "type": "A359",
+          "departs": "01:30",
+          "arrives": "07:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "MXP",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-mxp-pvg",
+        "mu-mxp",
+        "fr-ca968"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA968",
+          "days": "13567",
+          "type": "A359",
+          "departs": "11:30",
+          "arrives": "05:50",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU244",
+          "days": "123467",
+          "type": "A359",
+          "departs": "12:40",
+          "arrives": "06:55",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU244",
+          "days": "5",
+          "type": "A359",
+          "departs": "12:40",
+          "arrives": "06:40",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "VCE",
+      "complete": true,
+      "sources": [
+        "ft-pvg-vce",
+        "lnr-pvg-vce"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU785",
+          "days": "146",
+          "type": "A332",
+          "departs": "01:00",
+          "arrives": "06:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "VCE",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-vce-pvg",
+        "lnr-vce-pvg"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU786",
+          "days": "146",
+          "type": "A332",
+          "departs": "10:30",
+          "arrives": "05:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "MAD",
+      "complete": true,
+      "sources": [
+        "ft-pvg-mad",
+        "fr-mu709"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU709",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "01:00",
+          "arrives": "08:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "MAD",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-mad-pvg",
+        "fr-mu710"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU710",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "10:30",
+          "arrives": "06:20",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "BCN",
+      "complete": true,
+      "sources": [
+        "ft-pvg-bcn",
+        "mu-bcn",
+        "fr-mu249",
+        "fr-ca839"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA839",
+          "days": "246",
+          "type": "A359",
+          "departs": "00:35",
+          "arrives": "07:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU249",
+          "days": "24567",
+          "type": "A359",
+          "departs": "01:20",
+          "arrives": "07:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "BCN",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-bcn-pvg",
+        "mu-bcn",
+        "fr-mu250",
+        "fr-ca840"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU250",
+          "days": "24567",
+          "type": "A359",
+          "departs": "10:20",
+          "arrives": "05:30",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CA",
+          "number": "CA840",
+          "days": "246",
+          "type": "A359",
+          "departs": "10:40",
+          "arrives": "05:55",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "DUB",
+      "complete": true,
+      "sources": [
+        "ft-pvg-dub",
+        "mu-dub",
+        "fr-mu231"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU231",
+          "days": "135",
+          "type": "A359",
+          "departs": "01:40",
+          "arrives": "06:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "DUB",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-dub-pvg",
+        "lnr-dub-pvg",
+        "mu-dub",
+        "fr-mu232"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU232",
+          "days": "135",
+          "type": "A359",
+          "departs": "09:00",
+          "arrives": "04:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "CPH",
+      "complete": true,
+      "sources": [
+        "ft-pvg-cph",
+        "lnr-pvg-cph",
+        "mu-cph"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU707",
+          "days": "146",
+          "type": "A332",
+          "departs": "13:20",
+          "arrives": "18:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CPH",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-cph-pvg",
+        "cph-mu",
+        "fr-mu708"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU708",
+          "days": "146",
+          "type": "A332",
+          "departs": "20:00",
+          "arrives": "13:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "ARN",
+      "complete": true,
+      "sources": [
+        "ft-pvg-arn",
+        "lnr-pvg-arn",
+        "mu-arn",
+        "arn"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU289",
+          "days": "146",
+          "type": "A332",
+          "departs": "13:20",
+          "arrives": "18:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "ARN",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-arn-pvg",
+        "lnr-arn-pvg",
+        "mu-arn",
+        "arn"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU290",
+          "days": "146",
+          "type": "A332",
+          "departs": "20:00",
+          "arrives": "13:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "HEL",
+      "complete": true,
+      "sources": [
+        "ft-pvg-hel",
+        "fr-ho1607",
+        "fr-ay88"
+      ],
+      "flights": [
+        {
+          "airline": "HO",
+          "number": "HO1607",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "08:40",
+          "arrives": "12:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "AY",
+          "number": "AY88",
+          "days": "14",
+          "type": "A359",
+          "departs": "21:00",
+          "arrives": "05:15",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "HEL",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-hel-pvg",
+        "lnr-hel-pvg",
+        "fr-ay87"
+      ],
+      "flights": [
+        {
+          "airline": "AY",
+          "number": "AY87",
+          "days": "14",
+          "type": "A359",
+          "departs": "00:40",
+          "arrives": "18:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1608",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "16:40",
+          "arrives": "07:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "IST",
+      "complete": true,
+      "sources": [
+        "ft-pvg-ist",
+        "fr-mu703",
+        "fr-tk329",
+        "fr-tk281"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU703",
+          "days": "157",
+          "type": "A333",
+          "departs": "00:55",
+          "arrives": "08:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "TK",
+          "number": "TK281",
+          "days": "57",
+          "type": "B789",
+          "departs": "06:40",
+          "arrives": "13:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "TK",
+          "number": "TK281",
+          "days": "16",
+          "type": "B789",
+          "departs": "07:25",
+          "arrives": "14:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "TK",
+          "number": "TK329",
+          "days": "4",
+          "type": "B789",
+          "departs": "08:30",
+          "arrives": "15:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "TK",
+          "number": "TK281",
+          "days": "23",
+          "type": "B77W",
+          "departs": "09:55",
+          "arrives": "17:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "TK",
+          "number": "TK27",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "23:05",
+          "arrives": "06:10",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "IST",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-ist-pvg",
+        "fr-mu704",
+        "fr-tk280"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK26",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "01:50",
+          "arrives": "17:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "TK",
+          "number": "TK280",
+          "days": "46",
+          "type": "B789",
+          "departs": "14:00",
+          "arrives": "05:10",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU704",
+          "days": "157",
+          "type": "A333",
+          "departs": "14:10",
+          "arrives": "05:30",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "TK",
+          "number": "TK280",
+          "days": "57",
+          "type": "B789",
+          "departs": "14:50",
+          "arrives": "06:00",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "TK",
+          "number": "TK328",
+          "days": "3",
+          "type": "B789",
+          "departs": "15:45",
+          "arrives": "06:55",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "TK",
+          "number": "TK280",
+          "days": "12",
+          "type": "B77W",
+          "departs": "17:05",
+          "arrives": "08:15",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "BUD",
+      "complete": true,
+      "sources": [
+        "ft-pvg-bud",
+        "fr-fm869"
+      ],
+      "flights": [
+        {
+          "airline": "FM",
+          "number": "FM869",
+          "days": "34",
+          "type": "B789",
+          "departs": "01:55",
+          "arrives": "07:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "FM",
+          "number": "FM869",
+          "days": "12567",
+          "type": "B789",
+          "departs": "02:25",
+          "arrives": "07:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "BUD",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-bud-pvg",
+        "fr-fm870"
+      ],
+      "flights": [
+        {
+          "airline": "FM",
+          "number": "FM870",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "11:30",
+          "arrives": "05:25",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "ATH",
+      "complete": true,
+      "sources": [
+        "ft-pvg-ath",
+        "ath",
+        "fr-ho1657"
+      ],
+      "flights": [
+        {
+          "airline": "HO",
+          "number": "HO1657",
+          "days": "2467",
+          "type": "B789",
+          "departs": "01:20",
+          "arrives": "07:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "ATH",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-ath-pvg",
+        "ath",
+        "fr-ho1658"
+      ],
+      "flights": [
+        {
+          "airline": "HO",
+          "number": "HO1658",
+          "days": "2467",
+          "type": "B789",
+          "departs": "13:20",
+          "arrives": "05:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "BEG",
+      "complete": true,
+      "sources": [
+        "ft-pvg-beg",
+        "ju",
+        "fr-ju987"
+      ],
+      "flights": [
+        {
+          "airline": "JU",
+          "number": "JU987",
+          "days": "37",
+          "type": "A332",
+          "departs": "10:15",
+          "arrives": "15:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "BEG",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-beg-pvg",
+        "lnr-beg-pvg",
+        "ju",
+        "fr-ju986"
+      ],
+      "flights": [
+        {
+          "airline": "JU",
+          "number": "JU986",
+          "days": "26",
+          "type": "A332",
+          "departs": "13:50",
+          "arrives": "08:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "SVO",
+      "complete": true,
+      "sources": [
+        "ft-pvg-svo",
+        "fr-mu247",
+        "fr-su209",
+        "fr-mu591"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU247",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "09:25",
+          "arrives": "14:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "SU",
+          "number": "SU209",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "11:45",
+          "arrives": "16:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU591",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "11:50",
+          "arrives": "17:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SVO",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-svo-pvg",
+        "fr-mu248",
+        "fr-mu592",
+        "fr-su208"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU248",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "16:45",
+          "arrives": "06:55",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU592",
+          "days": "123567",
+          "type": "A333",
+          "departs": "19:10",
+          "arrives": "08:55",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU592",
+          "days": "4",
+          "type": "A333",
+          "departs": "19:10",
+          "arrives": "09:10",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "SU",
+          "number": "SU208",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "19:45",
+          "arrives": "09:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "LED",
+      "complete": true,
+      "sources": [
+        "ft-pvg-led",
+        "led",
+        "fr-mu6025",
+        "fr-mu259"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU6025",
+          "days": "246",
+          "type": "A332",
+          "departs": "10:30",
+          "arrives": "15:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU259",
+          "days": "1234567",
+          "type": "A332",
+          "departs": "13:45",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "LED",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-led-pvg",
+        "led",
+        "fr-mu6026",
+        "fr-mu260"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU6026",
+          "days": "246",
+          "type": "A332",
+          "departs": "18:20",
+          "arrives": "08:50",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "MU",
+          "number": "MU260",
+          "days": "1234567",
+          "type": "A332",
+          "departs": "21:05",
+          "arrives": "11:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "KZN",
+      "complete": true,
+      "sources": [
+        "ft-pvg-kzn",
+        "fr-mu5065"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU5065",
+          "days": "7",
+          "type": "A332",
+          "departs": "12:55",
+          "arrives": "17:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU5065",
+          "days": "35",
+          "type": "A332",
+          "departs": "13:00",
+          "arrives": "17:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KZN",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-kzn-pvg",
+        "lnr-kzn-pvg",
+        "fr-mu5066"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU5066",
+          "days": "357",
+          "type": "A332",
+          "departs": "20:00",
+          "arrives": "09:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "OVB",
+      "complete": true,
+      "sources": [
+        "ft-pvg-ovb",
+        "fr-s75732"
+      ],
+      "flights": [
+        {
+          "airline": "S7",
+          "number": "S75732",
+          "days": "1346",
+          "type": "B738",
+          "departs": "04:40",
+          "arrives": "10:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "OVB",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-ovb-pvg",
+        "fr-s75731"
+      ],
+      "flights": [
+        {
+          "airline": "S7",
+          "number": "S75731",
+          "days": "2357",
+          "type": "B738",
+          "departs": "20:45",
+          "arrives": "03:35",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "IKT",
+      "complete": true,
+      "sources": [
+        "ft-pvg-ikt",
+        "s76326",
+        "fr-s76326"
+      ],
+      "flights": [
+        {
+          "airline": "S7",
+          "number": "S76326",
+          "days": "357",
+          "type": "B738",
+          "departs": "03:20",
+          "arrives": "08:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "IKT",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-ikt-pvg",
+        "fr-s76325"
+      ],
+      "flights": [
+        {
+          "airline": "S7",
+          "number": "S76325",
+          "days": "246",
+          "type": "B738",
+          "departs": "21:55",
+          "arrives": "02:15",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "VVO",
+      "complete": true,
+      "sources": [
+        "ft-pvg-vvo",
+        "fv6648",
+        "s76260",
+        "fr-s76246",
+        "fr-su6648"
+      ],
+      "flights": [
+        {
+          "airline": "FV",
+          "number": "SU6648",
+          "days": "146",
+          "type": "SU95",
+          "departs": "01:45",
+          "arrives": "06:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "S7",
+          "number": "S76246",
+          "days": "15",
+          "type": "B738",
+          "departs": "02:15",
+          "arrives": "07:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "S7",
+          "number": "S76246",
+          "days": "2",
+          "type": "B738",
+          "departs": "03:05",
+          "arrives": "08:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "S7",
+          "number": "S76260",
+          "days": "4",
+          "type": "B738",
+          "departs": "03:05",
+          "arrives": "08:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "VVO",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-vvo-pvg",
+        "fv6647",
+        "vvo",
+        "fr-s76245"
+      ],
+      "flights": [
+        {
+          "airline": "S7",
+          "number": "S76259",
+          "days": "4",
+          "type": "B738",
+          "departs": "00:10",
+          "arrives": "02:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "S7",
+          "number": "S76245",
+          "days": "2",
+          "type": "B738",
+          "departs": "00:20",
+          "arrives": "02:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "FV",
+          "number": "SU6647",
+          "days": "357",
+          "type": "SU95",
+          "departs": "22:25",
+          "arrives": "00:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "S7",
+          "number": "S76245",
+          "days": "47",
+          "type": "B738",
+          "departs": "23:30",
+          "arrives": "01:10",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "UUS",
+      "complete": true,
+      "sources": [
+        "ft-pvg-uus",
+        "hz4695"
+      ],
+      "flights": [
+        {
+          "airline": "HZ",
+          "number": "HZ4695",
+          "days": "7",
+          "type": "A319",
+          "departs": "03:00",
+          "arrives": "10:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "UUS",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-uus-pvg",
+        "hz4694"
+      ],
+      "flights": [
+        {
+          "airline": "HZ",
+          "number": "HZ4694",
+          "days": "7",
+          "type": "A319",
+          "departs": "00:30",
+          "arrives": "02:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "KHV",
+      "complete": true,
+      "sources": [
+        "ft-pvg-khv",
+        "khv-away",
+        "khv-shanghai"
+      ],
+      "flights": [
+        {
+          "airline": "HZ",
+          "number": "SU5477",
+          "days": "1",
+          "type": "A319",
+          "departs": "02:00",
+          "arrives": "07:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HZ",
+          "number": "SU5477",
+          "days": "4",
+          "type": "A319",
+          "departs": "02:45",
+          "arrives": "08:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KHV",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-khv-pvg",
+        "khv-aurora"
+      ],
+      "flights": [
+        {
+          "airline": "HZ",
+          "number": "SU5476",
+          "days": "3",
+          "type": "A319",
+          "departs": "23:45",
+          "arrives": "01:45",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "HZ",
+          "number": "SU5476",
+          "days": "7",
+          "type": "A319",
+          "departs": "23:00",
+          "arrives": "01:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "KJA",
+      "complete": true,
+      "sources": [
+        "ft-pvg-kja",
+        "fr-su6650"
+      ],
+      "flights": [
+        {
+          "airline": "FV",
+          "number": "SU6650",
+          "days": "46",
+          "type": "B738",
+          "departs": "03:05",
+          "arrives": "07:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KJA",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ft-kja-pvg",
+        "fv6649",
+        "fr-su6649"
+      ],
+      "flights": [
+        {
+          "airline": "FV",
+          "number": "SU6649",
+          "days": "35",
+          "type": "B738",
+          "departs": "19:50",
+          "arrives": "02:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "VIE",
+      "complete": true,
+      "sources": [
+        "os-suspension",
+        "ft-pvg-vie",
+        "os-pvg-vie"
+      ],
+      "flights": []
+    },
+    {
+      "from": "VIE",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "os-suspension",
+        "ft-vie-pvg",
+        "os-vie-pvg"
+      ],
+      "flights": []
+    }
+  ]
+}

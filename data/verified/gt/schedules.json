@@ -1,0 +1,1638 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "gt": {
+      "title": "Air Guilin · 2026–27 winter timetable",
+      "url": "https://www.airguilin.com/gtair/webfile/static_term/Air%20Guilin%20Flight%20Timetable2026.pdf?siteId=15",
+      "quality": "official"
+    }
+  },
+  "routes": [
+    {
+      "from": "BAR",
+      "to": "TNA",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1146",
+          "type": "",
+          "days": "1357",
+          "departs": "12:05",
+          "arrives": "15:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "BHY",
+      "to": "TFU",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1180",
+          "type": "",
+          "days": "1357",
+          "departs": "14:10",
+          "arrives": "16:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CGO",
+      "to": "HAK",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1052",
+          "type": "",
+          "days": "246",
+          "departs": "15:00",
+          "arrives": "20:15",
+          "arrivalDay": 0,
+          "via": [
+            "TEN"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "CGO",
+      "to": "TEN",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1052",
+          "type": "",
+          "days": "246",
+          "departs": "15:00",
+          "arrives": "16:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CKG",
+      "to": "DAT",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1138",
+          "type": "",
+          "days": "1357",
+          "departs": "16:05",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CKG",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1070",
+          "type": "",
+          "days": "246",
+          "departs": "23:35",
+          "arrives": "00:55",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "CKG",
+      "to": "TVS",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1069",
+          "type": "",
+          "days": "246",
+          "departs": "16:00",
+          "arrives": "18:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CKG",
+      "to": "WHA",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1118",
+          "type": "",
+          "days": "246",
+          "departs": "20:15",
+          "arrives": "22:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CSX",
+      "to": "WHA",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1058",
+          "type": "",
+          "days": "1357",
+          "departs": "13:00",
+          "arrives": "14:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "DAT",
+      "to": "CKG",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1137",
+          "type": "",
+          "days": "1357",
+          "departs": "12:15",
+          "arrives": "15:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "DAT",
+      "to": "HAK",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1136",
+          "type": "",
+          "days": "1357",
+          "departs": "19:50",
+          "arrives": "23:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "DLC",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1024",
+          "type": "",
+          "days": "1357",
+          "departs": "18:55",
+          "arrives": "00:15",
+          "arrivalDay": 1,
+          "via": [
+            "WHA"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DLC",
+      "to": "WHA",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1024",
+          "type": "",
+          "days": "1357",
+          "departs": "18:55",
+          "arrives": "21:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "CGO",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1051",
+          "type": "",
+          "days": "246",
+          "departs": "08:25",
+          "arrives": "13:15",
+          "arrivalDay": 0,
+          "via": [
+            "TEN"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "DAT",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1135",
+          "type": "",
+          "days": "1357",
+          "departs": "07:45",
+          "arrives": "11:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1139",
+          "type": "",
+          "days": "246",
+          "departs": "07:20",
+          "arrives": "08:45",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "SHE",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1151",
+          "type": "",
+          "days": "1357",
+          "departs": "07:55",
+          "arrives": "13:55",
+          "arrivalDay": 0,
+          "via": [
+            "WUT"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "TEN",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1051",
+          "type": "",
+          "days": "246",
+          "departs": "08:25",
+          "arrives": "10:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "WHA",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1115",
+          "type": "",
+          "days": "1234567",
+          "departs": "07:00",
+          "arrives": "09:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "WUT",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1151",
+          "type": "",
+          "days": "1357",
+          "departs": "07:55",
+          "arrives": "11:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "HAK",
+      "to": "YNZ",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1139",
+          "type": "",
+          "days": "246",
+          "departs": "07:20",
+          "arrives": "11:45",
+          "arrivalDay": 0,
+          "via": [
+            "KWL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "HRB",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1004",
+          "type": "",
+          "days": "246",
+          "departs": "19:40",
+          "arrives": "01:50",
+          "arrivalDay": 1,
+          "via": [
+            "WUT"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "HRB",
+      "to": "WUT",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1004",
+          "type": "",
+          "days": "246",
+          "departs": "19:40",
+          "arrives": "22:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "INC",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1106",
+          "type": "",
+          "days": "1357",
+          "departs": "20:15",
+          "arrives": "23:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "INC",
+      "to": "ZUH",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1107",
+          "type": "",
+          "days": "1357",
+          "departs": "11:25",
+          "arrives": "14:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "JHG",
+      "to": "TNA",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1002",
+          "type": "",
+          "days": "1357",
+          "departs": "21:25",
+          "arrives": "00:55",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "KMG",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1098",
+          "type": "",
+          "days": "246",
+          "departs": "09:55",
+          "arrives": "11:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWE",
+      "to": "WHA",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1120",
+          "type": "",
+          "days": "246",
+          "departs": "13:40",
+          "arrives": "15:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "GT",
+          "number": "GT1120",
+          "type": "",
+          "days": "1357",
+          "departs": "18:55",
+          "arrives": "21:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "CKG",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1069",
+          "type": "",
+          "days": "246",
+          "departs": "13:25",
+          "arrives": "14:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "DLC",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1023",
+          "type": "",
+          "days": "1357",
+          "departs": "13:05",
+          "arrives": "17:55",
+          "arrivalDay": 0,
+          "via": [
+            "WHA"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "HAK",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1140",
+          "type": "",
+          "days": "246",
+          "departs": "23:15",
+          "arrives": "00:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "HRB",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1003",
+          "type": "",
+          "days": "246",
+          "departs": "13:05",
+          "arrives": "18:40",
+          "arrivalDay": 0,
+          "via": [
+            "WUT"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "INC",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1105",
+          "type": "",
+          "days": "1357",
+          "departs": "08:00",
+          "arrives": "10:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "KMG",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1097",
+          "type": "",
+          "days": "246",
+          "departs": "07:00",
+          "arrives": "08:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "NTG",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1027",
+          "type": "",
+          "days": "246",
+          "departs": "07:00",
+          "arrives": "09:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "SHE",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1005",
+          "type": "",
+          "days": "246",
+          "departs": "12:15",
+          "arrives": "17:00",
+          "arrivalDay": 0,
+          "via": [
+            "SHS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "SHS",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1005",
+          "type": "",
+          "days": "246",
+          "departs": "12:15",
+          "arrives": "13:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "SYX",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1101",
+          "type": "",
+          "days": "246",
+          "departs": "20:10",
+          "arrives": "21:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "TAO",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1047",
+          "type": "",
+          "days": "1357",
+          "departs": "15:10",
+          "arrives": "17:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "TFU",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1093",
+          "type": "",
+          "days": "1357",
+          "departs": "08:35",
+          "arrives": "10:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "GT",
+          "number": "GT1093",
+          "type": "",
+          "days": "246",
+          "departs": "13:00",
+          "arrives": "14:45",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "TVS",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1069",
+          "type": "",
+          "days": "246",
+          "departs": "13:25",
+          "arrives": "18:40",
+          "arrivalDay": 0,
+          "via": [
+            "CKG"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "WHA",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1023",
+          "type": "",
+          "days": "1357",
+          "departs": "13:05",
+          "arrives": "14:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "WUT",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1003",
+          "type": "",
+          "days": "246",
+          "departs": "13:05",
+          "arrives": "15:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "XIY",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1061",
+          "type": "",
+          "days": "1234567",
+          "departs": "07:00",
+          "arrives": "09:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "XMN",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1017",
+          "type": "",
+          "days": "1357",
+          "departs": "19:45",
+          "arrives": "21:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KWL",
+      "to": "YNZ",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1139",
+          "type": "",
+          "days": "246",
+          "departs": "09:30",
+          "arrives": "11:45",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "NTG",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1028",
+          "type": "",
+          "days": "246",
+          "departs": "10:00",
+          "arrives": "12:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SHE",
+      "to": "HAK",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1152",
+          "type": "",
+          "days": "1357",
+          "departs": "14:55",
+          "arrives": "21:15",
+          "arrivalDay": 0,
+          "via": [
+            "WUT"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SHE",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1006",
+          "type": "",
+          "days": "246",
+          "departs": "18:00",
+          "arrives": "23:15",
+          "arrivalDay": 0,
+          "via": [
+            "SHS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SHE",
+      "to": "SHS",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1006",
+          "type": "",
+          "days": "246",
+          "departs": "18:00",
+          "arrives": "21:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SHE",
+      "to": "WUT",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1152",
+          "type": "",
+          "days": "1357",
+          "departs": "14:55",
+          "arrives": "17:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SHS",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1006",
+          "type": "",
+          "days": "246",
+          "departs": "21:55",
+          "arrives": "23:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SHS",
+      "to": "SHE",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1005",
+          "type": "",
+          "days": "246",
+          "departs": "14:15",
+          "arrives": "17:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SYX",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1102",
+          "type": "",
+          "days": "246",
+          "departs": "23:00",
+          "arrives": "00:40",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "TAO",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1048",
+          "type": "",
+          "days": "1357",
+          "departs": "18:50",
+          "arrives": "22:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TEN",
+      "to": "CGO",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1051",
+          "type": "",
+          "days": "246",
+          "departs": "11:20",
+          "arrives": "13:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TEN",
+      "to": "HAK",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1052",
+          "type": "",
+          "days": "246",
+          "departs": "18:25",
+          "arrives": "20:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TFU",
+      "to": "BHY",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1179",
+          "type": "",
+          "days": "1357",
+          "departs": "11:25",
+          "arrives": "13:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TFU",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1094",
+          "type": "",
+          "days": "246",
+          "departs": "15:50",
+          "arrives": "17:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "GT",
+          "number": "GT1094",
+          "type": "",
+          "days": "1357",
+          "departs": "17:20",
+          "arrives": "18:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TNA",
+      "to": "BAR",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1145",
+          "type": "",
+          "days": "1357",
+          "departs": "07:40",
+          "arrives": "11:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TNA",
+      "to": "JHG",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1001",
+          "type": "",
+          "days": "1357",
+          "departs": "16:30",
+          "arrives": "20:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TNA",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1014",
+          "type": "",
+          "days": "246",
+          "departs": "09:20",
+          "arrives": "12:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TVS",
+      "to": "CKG",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1070",
+          "type": "",
+          "days": "246",
+          "departs": "19:30",
+          "arrives": "22:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TVS",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1070",
+          "type": "",
+          "days": "246",
+          "departs": "19:30",
+          "arrives": "00:55",
+          "arrivalDay": 1,
+          "via": [
+            "CKG"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "WHA",
+      "to": "CKG",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1117",
+          "type": "",
+          "days": "246",
+          "departs": "16:35",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "WHA",
+      "to": "CSX",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1057",
+          "type": "",
+          "days": "1357",
+          "departs": "10:25",
+          "arrives": "12:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "WHA",
+      "to": "DLC",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1023",
+          "type": "",
+          "days": "1357",
+          "departs": "15:40",
+          "arrives": "17:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "WHA",
+      "to": "HAK",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1116",
+          "type": "",
+          "days": "1357",
+          "departs": "22:10",
+          "arrives": "01:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "GT",
+          "number": "GT1116",
+          "type": "",
+          "days": "246",
+          "departs": "23:00",
+          "arrives": "01:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "WHA",
+      "to": "KWE",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1119",
+          "type": "",
+          "days": "246",
+          "departs": "10:10",
+          "arrives": "12:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "GT",
+          "number": "GT1119",
+          "type": "",
+          "days": "1357",
+          "departs": "15:15",
+          "arrives": "17:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "WHA",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1024",
+          "type": "",
+          "days": "1357",
+          "departs": "22:10",
+          "arrives": "00:15",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "WUT",
+      "to": "HAK",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1152",
+          "type": "",
+          "days": "1357",
+          "departs": "17:50",
+          "arrives": "21:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "WUT",
+      "to": "HRB",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1003",
+          "type": "",
+          "days": "246",
+          "departs": "16:15",
+          "arrives": "18:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "WUT",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1004",
+          "type": "",
+          "days": "246",
+          "departs": "23:15",
+          "arrives": "01:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "WUT",
+      "to": "SHE",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1151",
+          "type": "",
+          "days": "1357",
+          "departs": "12:00",
+          "arrives": "13:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "XIY",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1062",
+          "type": "",
+          "days": "1234567",
+          "departs": "10:05",
+          "arrives": "12:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "XMN",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1018",
+          "type": "",
+          "days": "1357",
+          "departs": "22:15",
+          "arrives": "00:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "YNZ",
+      "to": "HAK",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1140",
+          "type": "",
+          "days": "246",
+          "departs": "19:45",
+          "arrives": "00:45",
+          "arrivalDay": 1,
+          "via": [
+            "KWL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "YNZ",
+      "to": "KWL",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1140",
+          "type": "",
+          "days": "246",
+          "departs": "19:45",
+          "arrives": "22:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "YNZ",
+      "to": "ZUH",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1141",
+          "type": "",
+          "days": "246",
+          "departs": "12:35",
+          "arrives": "15:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "ZUH",
+      "to": "INC",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1108",
+          "type": "",
+          "days": "1357",
+          "departs": "15:55",
+          "arrives": "19:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "ZUH",
+      "to": "YNZ",
+      "complete": false,
+      "sources": [
+        "gt"
+      ],
+      "flights": [
+        {
+          "airline": "GT",
+          "number": "GT1142",
+          "type": "",
+          "days": "246",
+          "departs": "16:25",
+          "arrives": "18:55",
+          "arrivalDay": 0
+        }
+      ]
+    }
+  ]
+}

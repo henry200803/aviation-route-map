@@ -1,0 +1,383 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "hkg-flight-info": {
+      "title": "© Airport Authority Hong Kong · HKSAR Government · DATA.GOV.HK",
+      "url": "https://data.gov.hk/en-data/dataset/aahk-team1-flight-info"
+    },
+    "hkg-ek": {
+      "title": "Emirates · Dubai ↔ Hong Kong via Bangkok",
+      "url": "https://www.emirates.com/media-centre/emirates-boosts-services-to-hong-kong-with-third-daily-flight-from-november/"
+    },
+    "hkg-tv": {
+      "title": "Xizang Airlines · Lhasa ↔ Hong Kong via Chengdu",
+      "url": "https://wlt.xizang.gov.cn/xccx/lytg/202610/t20261026_564053.html"
+    },
+    "hkg-tv-timetable": {
+      "title": "AeroRoutes · TV9701 / TV9702 · NW26",
+      "url": "https://www.aeroroutes.com/eng/261102-tvnov26ctuhkg"
+    },
+    "hkg-cx-ngo": {
+      "title": "Chubu Centrair · Hong Kong via Taipei",
+      "url": "https://www.centrair.jp/en/flight/schedule/international-arrival-01.html"
+    },
+    "hkg-cx-route": {
+      "title": "Hankyu Travel · Nagoya ↔ Hong Kong via Taipei",
+      "url": "https://www.hankyu-travel.com/tour/detail_i.php?p_course_id=QWE5CO7-20T&p_hei=46"
+    },
+    "hkg-cx564": {
+      "title": "Aviability · CX564",
+      "url": "https://aviability.com/en/flight/cx564-cathay-pacific"
+    },
+    "hkg-check-CX564": {
+      "title": "FlyTeam · CX564 · Dec 2026",
+      "url": "https://flyteam.jp/en/flightnumber/CX564"
+    },
+    "hkg-cx565": {
+      "title": "Flight.info · CX565",
+      "url": "https://www.flight.info/CX565"
+    },
+    "hkg-check-CX565": {
+      "title": "FlyTeam · CX565 · Dec 2026",
+      "url": "https://flyteam.jp/en/flightnumber/CX565"
+    },
+    "hkg-cx450": {
+      "title": "Trip.com · CX450",
+      "url": "https://www.trip.com/flights/status-cx450/"
+    },
+    "hkg-check-CX450": {
+      "title": "FlyTeam · CX450 · Dec 2026",
+      "url": "https://flyteam.jp/en/flightnumber/CX450"
+    },
+    "hkg-cx451": {
+      "title": "Trip.com · CX451",
+      "url": "https://www.trip.com/flights/status-cx451/"
+    },
+    "hkg-check-CX451": {
+      "title": "FlyTeam · CX451 · Dec 2026",
+      "url": "https://flyteam.jp/en/flightnumber/CX451"
+    },
+    "hkg-check-CX530": {
+      "title": "FlyTeam · CX530 · Dec 2026",
+      "url": "https://flyteam.jp/en/flightnumber/CX530"
+    },
+    "hkg-cx531": {
+      "title": "Flight.info · CX531",
+      "url": "https://www.flight.info/CX531"
+    },
+    "hkg-check-CX531": {
+      "title": "FlyTeam · CX531 · Dec 2026",
+      "url": "https://flyteam.jp/en/flightnumber/CX531"
+    },
+    "hkg-check-EK385": {
+      "title": "FlyTeam · EK385 · Dec 2026",
+      "url": "https://flyteam.jp/en/flightnumber/EK385"
+    },
+    "hkg-check-EK384": {
+      "title": "FlyTeam · EK384 · Dec 2026",
+      "url": "https://flyteam.jp/en/flightnumber/EK384"
+    },
+    "hkg-check-TV9702": {
+      "title": "FlyTeam · TV9702 · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/hkg_lxa/flight_schedule"
+    },
+    "hkg-check-TV9701": {
+      "title": "FlyTeam · TV9701 · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/lxa_hkg/flight_schedule"
+    }
+  },
+  "routes": [
+    {
+      "from": "HKG",
+      "to": "KIX",
+      "complete": false,
+      "sources": [
+        "hkg-flight-info",
+        "hkg-cx564",
+        "hkg-check-CX564"
+      ],
+      "flights": [
+        {
+          "airline": "CX",
+          "number": "CX564",
+          "via": [
+            "TPE"
+          ],
+          "days": "1234567",
+          "departs": "08:30",
+          "arrives": "14:45",
+          "arrivalDay": 0,
+          "type": "B773"
+        }
+      ]
+    },
+    {
+      "from": "KIX",
+      "to": "HKG",
+      "complete": false,
+      "sources": [
+        "hkg-flight-info",
+        "hkg-cx565",
+        "hkg-check-CX565"
+      ],
+      "flights": [
+        {
+          "airline": "CX",
+          "number": "CX565",
+          "via": [
+            "TPE"
+          ],
+          "days": "1234567",
+          "departs": "16:15",
+          "arrives": "21:40",
+          "arrivalDay": 0,
+          "type": "B773"
+        }
+      ]
+    },
+    {
+      "from": "HKG",
+      "to": "NRT",
+      "complete": false,
+      "sources": [
+        "hkg-flight-info",
+        "hkg-cx450",
+        "hkg-check-CX450"
+      ],
+      "flights": [
+        {
+          "airline": "CX",
+          "number": "CX450",
+          "via": [
+            "TPE"
+          ],
+          "days": "1234567",
+          "departs": "10:00",
+          "arrives": "16:50",
+          "arrivalDay": 0,
+          "type": "B773"
+        }
+      ]
+    },
+    {
+      "from": "NRT",
+      "to": "HKG",
+      "complete": false,
+      "sources": [
+        "hkg-flight-info",
+        "hkg-cx451",
+        "hkg-check-CX451"
+      ],
+      "flights": [
+        {
+          "airline": "CX",
+          "number": "CX451",
+          "via": [
+            "TPE"
+          ],
+          "days": "1234567",
+          "departs": "15:30",
+          "arrives": "21:45",
+          "arrivalDay": 0,
+          "type": "B773"
+        }
+      ]
+    },
+    {
+      "from": "HKG",
+      "to": "NGO",
+      "complete": false,
+      "sources": [
+        "hkg-flight-info",
+        "hkg-cx-ngo",
+        "hkg-cx-route",
+        "hkg-check-CX530"
+      ],
+      "flights": [
+        {
+          "airline": "CX",
+          "number": "CX530",
+          "via": [
+            "TPE"
+          ],
+          "days": "1",
+          "departs": "09:05",
+          "arrives": "15:35",
+          "arrivalDay": 0,
+          "type": "A359"
+        },
+        {
+          "airline": "CX",
+          "number": "CX530",
+          "via": [
+            "TPE"
+          ],
+          "days": "234567",
+          "departs": "09:05",
+          "arrives": "15:35",
+          "arrivalDay": 0,
+          "type": "A333"
+        }
+      ]
+    },
+    {
+      "from": "NGO",
+      "to": "HKG",
+      "complete": false,
+      "sources": [
+        "hkg-flight-info",
+        "hkg-cx-route",
+        "hkg-cx531",
+        "hkg-check-CX531"
+      ],
+      "flights": [
+        {
+          "airline": "CX",
+          "number": "CX531",
+          "via": [
+            "TPE"
+          ],
+          "days": "1",
+          "departs": "16:40",
+          "arrives": "22:25",
+          "arrivalDay": 0,
+          "type": "A359"
+        },
+        {
+          "airline": "CX",
+          "number": "CX531",
+          "via": [
+            "TPE"
+          ],
+          "days": "234567",
+          "departs": "16:40",
+          "arrives": "22:25",
+          "arrivalDay": 0,
+          "type": "A333"
+        }
+      ]
+    },
+    {
+      "from": "HKG",
+      "to": "DXB",
+      "complete": false,
+      "sources": [
+        "hkg-flight-info",
+        "hkg-ek",
+        "hkg-check-EK385"
+      ],
+      "flights": [
+        {
+          "airline": "EK",
+          "number": "EK385",
+          "via": [
+            "BKK"
+          ],
+          "days": "1234567",
+          "departs": "21:00",
+          "arrives": "04:55",
+          "arrivalDay": 1,
+          "type": "A388"
+        }
+      ]
+    },
+    {
+      "from": "DXB",
+      "to": "HKG",
+      "complete": false,
+      "sources": [
+        "hkg-flight-info",
+        "hkg-ek",
+        "hkg-check-EK384"
+      ],
+      "flights": [
+        {
+          "airline": "EK",
+          "number": "EK384",
+          "via": [
+            "BKK"
+          ],
+          "days": "1234567",
+          "departs": "03:05",
+          "arrives": "17:40",
+          "arrivalDay": 0,
+          "type": "A388"
+        }
+      ]
+    },
+    {
+      "from": "HKG",
+      "to": "LXA",
+      "complete": true,
+      "sources": [
+        "hkg-flight-info",
+        "hkg-tv",
+        "hkg-tv-timetable",
+        "hkg-check-TV9702"
+      ],
+      "flights": [
+        {
+          "airline": "TV",
+          "number": "TV9702",
+          "via": [
+            "CTU"
+          ],
+          "days": "3",
+          "departs": "15:00",
+          "arrives": "22:25",
+          "arrivalDay": 0,
+          "type": "A19N"
+        },
+        {
+          "airline": "TV",
+          "number": "TV9702",
+          "via": [
+            "CTU"
+          ],
+          "days": "7",
+          "departs": "15:05",
+          "arrives": "22:25",
+          "arrivalDay": 0,
+          "type": "A19N"
+        }
+      ]
+    },
+    {
+      "from": "LXA",
+      "to": "HKG",
+      "complete": true,
+      "sources": [
+        "hkg-flight-info",
+        "hkg-tv",
+        "hkg-tv-timetable",
+        "hkg-check-TV9701"
+      ],
+      "flights": [
+        {
+          "airline": "TV",
+          "number": "TV9701",
+          "via": [
+            "CTU"
+          ],
+          "days": "3",
+          "departs": "07:20",
+          "arrives": "13:25",
+          "arrivalDay": 0,
+          "type": "A19N"
+        },
+        {
+          "airline": "TV",
+          "number": "TV9701",
+          "via": [
+            "CTU"
+          ],
+          "days": "7",
+          "departs": "07:20",
+          "arrives": "13:35",
+          "arrivalDay": 0,
+          "type": "A19N"
+        }
+      ]
+    }
+  ]
+}

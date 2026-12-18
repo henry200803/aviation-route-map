@@ -1,0 +1,4995 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "AE991": {
+      "title": "TPE–XMN · 2026/12",
+      "url": "https://flyteam.jp/en/airline_route/tpe_xmn/flight_schedule/2026/12"
+    },
+    "AE992": {
+      "title": "XMN–TPE · 2026/12",
+      "url": "https://flyteam.jp/en/airline_route/xmn_tpe/flight_schedule/2026/12"
+    },
+    "CI53": {
+      "title": "CI53 · BNE–AKL",
+      "url": "https://flights.china-airlines.com/en-au/flights-from-brisbane-to-auckland"
+    },
+    "CI54": {
+      "title": "CI54 · AKL–BNE",
+      "url": "https://flights.china-airlines.com/en-nz/flights-from-auckland-to-brisbane"
+    },
+    "CI54-check": {
+      "title": "CI54 · 2026-12-15",
+      "url": "https://www.flightstats.com/v2/flight-tracker/CI/54?date=15&flightId=1425138574&month=12&year=2026"
+    },
+    "ci": {
+      "title": "TDX · CI · 2026-11-04 · ctyangthu",
+      "url": "https://github.com/ctyangthu/ci-live/blob/d66784cc1f7b8d5682c8e0f10fabe4ab0596b30a/data/tdx-snapshot.json"
+    },
+    "jx": {
+      "title": "TDX · JX · 2026-11-04 · ctyangthu",
+      "url": "https://github.com/ctyangthu/jx-live/blob/5a19bc94e93bb0d3a210c98f7852d15028846335/data/tdx-snapshot.json"
+    },
+    "license": {
+      "title": "Open Government Data License 1.0",
+      "url": "https://data.gov.tw/license"
+    },
+    "oceania": {
+      "title": "華航 · 大洋洲航線 2026/27",
+      "url": "https://flybeyond.china-airlines.com/destination/oceania/expansion-travel"
+    },
+    "tdx": {
+      "title": "交通部 2026 · 國際航空定期時刻表",
+      "url": "https://data.gov.tw/dataset/161167"
+    },
+    "winter": {
+      "title": "China Airlines · Winter 2026/27 · Issue 1",
+      "url": "https://cms-externalcontent-prod.s3.ap-northeast-1.amazonaws.com/ci/Prepare%20for%20the%20fly/CI-timetable.pdf"
+    }
+  },
+  "routes": [
+    {
+      "from": "AKL",
+      "to": "BNE",
+      "complete": false,
+      "sources": [
+        "winter",
+        "oceania",
+        "CI54"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI54",
+          "type": "A359",
+          "days": "24567",
+          "departs": "20:50",
+          "arrives": "21:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "winter",
+        "oceania",
+        "CI54"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI54",
+          "type": "A359",
+          "days": "24567",
+          "departs": "20:50",
+          "arrives": "05:45",
+          "arrivalDay": 1,
+          "via": [
+            "BNE"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "AMS",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI74",
+          "type": "A359",
+          "days": "1356",
+          "departs": "10:40",
+          "arrives": "06:25",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "KL",
+          "number": "KL807",
+          "type": "B772",
+          "days": "247",
+          "departs": "20:20",
+          "arrives": "15:55",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "BKK",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI838",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "02:35",
+          "arrives": "07:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI834",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "10:55",
+          "arrives": "15:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX742",
+          "type": "",
+          "days": "12357",
+          "departs": "13:45",
+          "arrives": "18:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI832",
+          "type": "A359",
+          "days": "1234567",
+          "departs": "14:05",
+          "arrives": "18:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX742",
+          "type": "",
+          "days": "46",
+          "departs": "14:50",
+          "arrives": "19:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX746",
+          "type": "",
+          "days": "1234567",
+          "departs": "17:40",
+          "arrives": "22:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI836",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "17:50",
+          "arrives": "22:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "BNE",
+      "to": "AKL",
+      "complete": false,
+      "sources": [
+        "winter",
+        "oceania",
+        "CI53"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI53",
+          "type": "A359",
+          "days": "24567",
+          "departs": "12:55",
+          "arrives": "19:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "BNE",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "CI54-check",
+        "ci",
+        "oceania",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI54",
+          "type": "A359",
+          "days": "1",
+          "departs": "23:10",
+          "arrives": "05:50",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CI",
+          "number": "CI54",
+          "type": "A359",
+          "days": "24567",
+          "departs": "23:10",
+          "arrives": "05:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "BWN",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "BI",
+          "number": "BI451",
+          "type": "A20N",
+          "days": "7",
+          "departs": "09:05",
+          "arrives": "12:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "BI",
+          "number": "BI451",
+          "type": "A20N",
+          "days": "24",
+          "departs": "09:40",
+          "arrives": "13:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "BI",
+          "number": "BI451",
+          "type": "A20N",
+          "days": "5",
+          "departs": "10:25",
+          "arrives": "14:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ3097",
+          "type": "B77W",
+          "days": "1234567",
+          "departs": "12:15",
+          "arrives": "14:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI522",
+          "type": "",
+          "days": "12456",
+          "departs": "17:30",
+          "arrives": "19:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CEB",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX782",
+          "type": "",
+          "days": "1346",
+          "departs": "10:50",
+          "arrives": "13:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI706",
+          "type": "A21N",
+          "days": "12467",
+          "departs": "12:10",
+          "arrives": "14:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX784",
+          "type": "",
+          "days": "2",
+          "departs": "19:35",
+          "arrives": "22:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX784",
+          "type": "",
+          "days": "57",
+          "departs": "19:35",
+          "arrives": "22:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CGK",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI764",
+          "type": "A21N",
+          "days": "135",
+          "departs": "01:00",
+          "arrives": "07:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX762",
+          "type": "",
+          "days": "23567",
+          "departs": "12:25",
+          "arrives": "18:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI762",
+          "type": "A359",
+          "days": "1234567",
+          "departs": "14:40",
+          "arrives": "21:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CGO",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ3023",
+          "type": "B738",
+          "days": "1234567",
+          "departs": "08:05",
+          "arrives": "10:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CNX",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI852",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "11:25",
+          "arrives": "15:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX1752",
+          "type": "",
+          "days": "37",
+          "departs": "17:15",
+          "arrives": "21:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX752",
+          "type": "",
+          "days": "246",
+          "departs": "17:15",
+          "arrives": "21:45",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CRK",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX790",
+          "type": "",
+          "days": "257",
+          "departs": "10:00",
+          "arrives": "12:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX790",
+          "type": "",
+          "days": "6",
+          "departs": "10:00",
+          "arrives": "11:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX792",
+          "type": "",
+          "days": "1",
+          "departs": "20:15",
+          "arrives": "22:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX792",
+          "type": "",
+          "days": "34",
+          "departs": "20:15",
+          "arrives": "22:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CTS",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI2131",
+          "type": "A21N",
+          "days": "347",
+          "departs": "10:40",
+          "arrives": "14:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI2131",
+          "type": "A21N",
+          "days": "5",
+          "departs": "10:40",
+          "arrives": "14:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI2131",
+          "type": "A21N",
+          "days": "6",
+          "departs": "10:40",
+          "arrives": "14:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI131",
+          "type": "B77W",
+          "days": "1234567",
+          "departs": "14:40",
+          "arrives": "18:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX851",
+          "type": "",
+          "days": "1234567",
+          "departs": "15:20",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CTU",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI552",
+          "type": "A21N",
+          "days": "27",
+          "departs": "13:15",
+          "arrives": "16:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "DAD",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI788",
+          "type": "A21N",
+          "days": "346",
+          "departs": "10:25",
+          "arrives": "14:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI790",
+          "type": "A21N",
+          "days": "1257",
+          "departs": "17:35",
+          "arrives": "21:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX704",
+          "type": "",
+          "days": "123456",
+          "departs": "18:25",
+          "arrives": "22:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX704",
+          "type": "",
+          "days": "7",
+          "departs": "19:15",
+          "arrives": "23:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "DPS",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI772",
+          "type": "A333",
+          "days": "1234567",
+          "departs": "15:45",
+          "arrives": "21:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX766",
+          "type": "",
+          "days": "1257",
+          "departs": "16:40",
+          "arrives": "22:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX766",
+          "type": "",
+          "days": "4",
+          "departs": "17:20",
+          "arrives": "22:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "FCO",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI76",
+          "type": "A359",
+          "days": "37",
+          "departs": "10:25",
+          "arrives": "05:35",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "FOC",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "MF",
+          "number": "MF879",
+          "type": "B738",
+          "days": "1234567",
+          "departs": "09:00",
+          "arrives": "10:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "FRA",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI62",
+          "type": "A359",
+          "days": "1234567",
+          "departs": "11:00",
+          "arrives": "06:20",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "FUK",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI111",
+          "type": "A333",
+          "days": "1234567",
+          "departs": "11:00",
+          "arrives": "12:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX843",
+          "type": "",
+          "days": "26",
+          "departs": "12:10",
+          "arrives": "13:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI129",
+          "type": "A21N",
+          "days": "25",
+          "departs": "18:30",
+          "arrives": "20:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX841",
+          "type": "",
+          "days": "1234567",
+          "departs": "19:10",
+          "arrives": "20:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI117",
+          "type": "",
+          "days": "1234567",
+          "departs": "20:35",
+          "arrives": "22:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "HAN",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI792",
+          "type": "",
+          "days": "1234567",
+          "departs": "11:35",
+          "arrives": "15:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX716",
+          "type": "",
+          "days": "16",
+          "departs": "11:40",
+          "arrives": "15:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX716",
+          "type": "",
+          "days": "4",
+          "departs": "11:40",
+          "arrives": "15:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX716",
+          "type": "",
+          "days": "2",
+          "departs": "13:05",
+          "arrives": "16:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX716",
+          "type": "",
+          "days": "357",
+          "departs": "15:40",
+          "arrives": "19:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI794",
+          "type": "",
+          "days": "1234567",
+          "departs": "17:30",
+          "arrives": "21:10",
+          "arrivalDay": 0,
+          "body": "narrow"
+        },
+        {
+          "airline": "VN",
+          "number": "VN578",
+          "type": "A321",
+          "days": "1234567",
+          "departs": "17:30",
+          "arrives": "21:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "HIJ",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI113",
+          "type": "A21N",
+          "days": "2",
+          "departs": "11:25",
+          "arrives": "13:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI113",
+          "type": "A21N",
+          "days": "3457",
+          "departs": "11:25",
+          "arrives": "13:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI113",
+          "type": "A21N",
+          "days": "6",
+          "departs": "11:50",
+          "arrives": "13:45",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "HKD",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX861",
+          "type": "",
+          "days": "1234567",
+          "departs": "18:00",
+          "arrives": "21:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "HKG",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI602",
+          "type": "",
+          "days": "1234567",
+          "departs": "10:20",
+          "arrives": "12:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI904",
+          "type": "",
+          "days": "1234567",
+          "departs": "11:10",
+          "arrives": "12:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX234",
+          "type": "",
+          "days": "13",
+          "departs": "11:15",
+          "arrives": "13:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX234",
+          "type": "",
+          "days": "2457",
+          "departs": "11:55",
+          "arrives": "13:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX234",
+          "type": "",
+          "days": "6",
+          "departs": "12:10",
+          "arrives": "13:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI910",
+          "type": "",
+          "days": "1234567",
+          "departs": "14:05",
+          "arrives": "15:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI916",
+          "type": "",
+          "days": "1234567",
+          "departs": "17:35",
+          "arrives": "19:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX236",
+          "type": "",
+          "days": "1234567",
+          "departs": "19:45",
+          "arrives": "21:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI920",
+          "type": "",
+          "days": "1234567",
+          "departs": "20:05",
+          "arrives": "22:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI924",
+          "type": "",
+          "days": "1234567",
+          "departs": "21:10",
+          "arrives": "22:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "ICN",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "KE",
+          "number": "KE2025",
+          "type": "B78X",
+          "days": "1234567",
+          "departs": "09:00",
+          "arrives": "11:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI161",
+          "type": "",
+          "days": "1234567",
+          "departs": "12:30",
+          "arrives": "14:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "KE",
+          "number": "KE2029",
+          "type": "A333",
+          "days": "1234567",
+          "departs": "16:20",
+          "arrives": "18:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI163",
+          "type": "",
+          "days": "1234567",
+          "departs": "20:15",
+          "arrives": "22:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KIX",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX821",
+          "type": "",
+          "days": "1234567",
+          "departs": "12:20",
+          "arrives": "14:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI157",
+          "type": "",
+          "days": "1234567",
+          "departs": "12:45",
+          "arrives": "15:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX823",
+          "type": "",
+          "days": "123456",
+          "departs": "14:00",
+          "arrives": "16:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX823",
+          "type": "",
+          "days": "7",
+          "departs": "14:00",
+          "arrives": "16:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI153",
+          "type": "",
+          "days": "1234567",
+          "departs": "14:30",
+          "arrives": "16:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI173",
+          "type": "A333",
+          "days": "1234567",
+          "departs": "19:00",
+          "arrives": "21:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KMJ",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI395",
+          "type": "A21N",
+          "days": "36",
+          "departs": "09:50",
+          "arrives": "11:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX847",
+          "type": "",
+          "days": "1234567",
+          "departs": "11:45",
+          "arrives": "13:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI195",
+          "type": "A21N",
+          "days": "12457",
+          "departs": "18:35",
+          "arrives": "20:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KOJ",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI119",
+          "type": "A21N",
+          "days": "246",
+          "departs": "12:25",
+          "arrives": "13:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "KTI",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI862",
+          "type": "",
+          "days": "35",
+          "departs": "11:35",
+          "arrives": "16:05",
+          "arrivalDay": 0,
+          "body": "narrow"
+        },
+        {
+          "airline": "CI",
+          "number": "CI862",
+          "type": "",
+          "days": "7",
+          "departs": "11:35",
+          "arrives": "15:55",
+          "arrivalDay": 0,
+          "body": "narrow"
+        }
+      ]
+    },
+    {
+      "from": "KUL",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "MH",
+          "number": "MH366",
+          "type": "",
+          "days": "1234567",
+          "departs": "09:20",
+          "arrives": "14:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI722",
+          "type": "A359",
+          "days": "1234567",
+          "departs": "14:35",
+          "arrives": "19:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX726",
+          "type": "",
+          "days": "2",
+          "departs": "16:25",
+          "arrives": "21:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX726",
+          "type": "",
+          "days": "356",
+          "departs": "16:25",
+          "arrives": "22:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX726",
+          "type": "",
+          "days": "7",
+          "departs": "16:25",
+          "arrives": "21:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX726",
+          "type": "",
+          "days": "1",
+          "departs": "17:05",
+          "arrives": "21:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX726",
+          "type": "",
+          "days": "4",
+          "departs": "17:05",
+          "arrives": "21:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "LHR",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI82",
+          "type": "A359",
+          "days": "12356",
+          "departs": "21:15",
+          "arrives": "18:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI58",
+          "type": "A359",
+          "days": "25",
+          "departs": "23:20",
+          "arrives": "05:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CI",
+          "number": "CI58",
+          "type": "A359",
+          "days": "34",
+          "departs": "23:20",
+          "arrives": "05:25",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CI",
+          "number": "CI58",
+          "type": "A359",
+          "days": "7",
+          "departs": "23:20",
+          "arrives": "05:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "MFM",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX202",
+          "type": "",
+          "days": "134",
+          "departs": "10:45",
+          "arrives": "12:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX202",
+          "type": "",
+          "days": "267",
+          "departs": "11:40",
+          "arrives": "13:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX206",
+          "type": "",
+          "days": "1234567",
+          "departs": "20:35",
+          "arrives": "22:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "MNL",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "PR",
+          "number": "PR890",
+          "type": "",
+          "days": "1234567",
+          "departs": "06:45",
+          "arrives": "09:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI702",
+          "type": "A333",
+          "days": "1234567",
+          "departs": "10:55",
+          "arrives": "13:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX786",
+          "type": "",
+          "days": "135",
+          "departs": "11:50",
+          "arrives": "14:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX786",
+          "type": "",
+          "days": "2",
+          "departs": "11:50",
+          "arrives": "13:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX786",
+          "type": "",
+          "days": "467",
+          "departs": "11:50",
+          "arrives": "14:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI704",
+          "type": "",
+          "days": "1234567",
+          "departs": "18:25",
+          "arrives": "20:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "PR",
+          "number": "PR894",
+          "type": "",
+          "days": "1234567",
+          "departs": "18:40",
+          "arrives": "20:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "NGB",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2009",
+          "type": "A320",
+          "days": "1234567",
+          "departs": "14:30",
+          "arrives": "16:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "NGO",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI151",
+          "type": "",
+          "days": "1234567",
+          "departs": "09:50",
+          "arrives": "12:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL8671",
+          "type": "B738",
+          "days": "23467",
+          "departs": "12:05",
+          "arrives": "14:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI155",
+          "type": "",
+          "days": "1234567",
+          "departs": "12:10",
+          "arrives": "14:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX839",
+          "type": "",
+          "days": "267",
+          "departs": "19:40",
+          "arrives": "22:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX839",
+          "type": "",
+          "days": "135",
+          "departs": "20:15",
+          "arrives": "22:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "NKG",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2981",
+          "type": "A319",
+          "days": "1",
+          "departs": "07:50",
+          "arrives": "09:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU5001",
+          "type": "A320",
+          "days": "1234567",
+          "departs": "14:25",
+          "arrives": "16:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "NRT",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI107",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "09:20",
+          "arrives": "12:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX801",
+          "type": "",
+          "days": "1234567",
+          "departs": "13:45",
+          "arrives": "16:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI101",
+          "type": "A359",
+          "days": "1234567",
+          "departs": "14:35",
+          "arrives": "17:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX803",
+          "type": "",
+          "days": "1234567",
+          "departs": "15:40",
+          "arrives": "18:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI105",
+          "type": "",
+          "days": "1234567",
+          "departs": "17:45",
+          "arrives": "20:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL809",
+          "type": "",
+          "days": "1234567",
+          "departs": "18:05",
+          "arrives": "21:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI109",
+          "type": "",
+          "days": "1234567",
+          "departs": "19:30",
+          "arrives": "22:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX805",
+          "type": "",
+          "days": "1234567",
+          "departs": "20:10",
+          "arrives": "23:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "OKA",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI121",
+          "type": "",
+          "days": "1234567",
+          "departs": "11:55",
+          "arrives": "12:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX871",
+          "type": "",
+          "days": "1234567",
+          "departs": "15:25",
+          "arrives": "16:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI123",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "20:25",
+          "arrives": "20:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI512",
+          "type": "A21N",
+          "days": "135",
+          "departs": "12:25",
+          "arrives": "15:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI518",
+          "type": "A21N",
+          "days": "2467",
+          "departs": "20:25",
+          "arrives": "23:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PEN",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI732",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "15:20",
+          "arrives": "19:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PQC",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX706",
+          "type": "",
+          "days": "135",
+          "departs": "18:40",
+          "arrives": "23:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PRG",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI68",
+          "type": "",
+          "days": "357",
+          "departs": "10:30",
+          "arrives": "05:25",
+          "arrivalDay": 1,
+          "body": "wide"
+        },
+        {
+          "airline": "JX",
+          "number": "JX102",
+          "type": "",
+          "days": "246",
+          "departs": "10:55",
+          "arrives": "07:25",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PUS",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI189",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "11:50",
+          "arrives": "13:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX901",
+          "type": "",
+          "days": "123",
+          "departs": "12:30",
+          "arrives": "14:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX901",
+          "type": "",
+          "days": "5",
+          "departs": "12:30",
+          "arrives": "14:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "KE",
+          "number": "KE2085",
+          "type": "A320",
+          "days": "1234567",
+          "departs": "14:50",
+          "arrives": "16:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX903",
+          "type": "",
+          "days": "4",
+          "departs": "18:55",
+          "arrives": "20:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX903",
+          "type": "",
+          "days": "67",
+          "departs": "18:55",
+          "arrives": "20:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI187",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "19:50",
+          "arrives": "21:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "RGN",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI7916",
+          "type": "",
+          "days": "2",
+          "departs": "10:50",
+          "arrives": "16:15",
+          "arrivalDay": 0,
+          "body": "narrow"
+        }
+      ]
+    },
+    {
+      "from": "ROR",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI29",
+          "type": "A21N",
+          "days": "14",
+          "departs": "15:35",
+          "arrives": "18:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI27",
+          "type": "A21N",
+          "days": "36",
+          "departs": "18:10",
+          "arrives": "21:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SDJ",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX863",
+          "type": "",
+          "days": "1234567",
+          "departs": "17:25",
+          "arrives": "20:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SGN",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI782",
+          "type": "",
+          "days": "1234567",
+          "departs": "11:00",
+          "arrives": "15:15",
+          "arrivalDay": 0,
+          "body": "wide"
+        },
+        {
+          "airline": "JX",
+          "number": "JX712",
+          "type": "",
+          "days": "1234567",
+          "departs": "11:40",
+          "arrives": "16:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VN",
+          "number": "VN570",
+          "type": "A321",
+          "days": "1234567",
+          "departs": "16:45",
+          "arrives": "21:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI784",
+          "type": "",
+          "days": "1234567",
+          "departs": "17:15",
+          "arrives": "21:40",
+          "arrivalDay": 0,
+          "body": "wide"
+        },
+        {
+          "airline": "JX",
+          "number": "JX714",
+          "type": "",
+          "days": "13567",
+          "departs": "18:00",
+          "arrives": "22:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX714",
+          "type": "",
+          "days": "24",
+          "departs": "18:00",
+          "arrives": "22:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SHI",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX887",
+          "type": "",
+          "days": "136",
+          "departs": "14:00",
+          "arrives": "14:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SIN",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI756",
+          "type": "",
+          "days": "1234567",
+          "departs": "02:00",
+          "arrives": "06:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI754",
+          "type": "A359",
+          "days": "1234567",
+          "departs": "14:25",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX772",
+          "type": "",
+          "days": "123457",
+          "departs": "14:45",
+          "arrives": "19:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX772",
+          "type": "",
+          "days": "6",
+          "departs": "14:45",
+          "arrives": "19:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI52",
+          "type": "",
+          "days": "1234567",
+          "departs": "22:10",
+          "arrives": "04:20",
+          "arrivalDay": 1,
+          "body": "wide"
+        }
+      ]
+    },
+    {
+      "from": "SZX",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ3087",
+          "type": "A333",
+          "days": "134567",
+          "departs": "10:30",
+          "arrives": "12:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI528",
+          "type": "A333",
+          "days": "13457",
+          "departs": "18:45",
+          "arrives": "20:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TAK",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI279",
+          "type": "A21N",
+          "days": "5",
+          "departs": "11:20",
+          "arrives": "13:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI179",
+          "type": "A21N",
+          "days": "1",
+          "departs": "18:55",
+          "arrives": "20:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI179",
+          "type": "A21N",
+          "days": "23467",
+          "departs": "18:55",
+          "arrives": "21:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TAO",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2041",
+          "type": "A321",
+          "days": "5",
+          "departs": "10:10",
+          "arrives": "12:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TOY",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI171",
+          "type": "A21N",
+          "days": "1",
+          "departs": "12:15",
+          "arrives": "14:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI371",
+          "type": "A21N",
+          "days": "4",
+          "departs": "18:35",
+          "arrives": "21:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "AKL",
+      "complete": false,
+      "sources": [
+        "winter",
+        "oceania",
+        "CI53"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI53",
+          "type": "A359",
+          "days": "13456",
+          "departs": "23:55",
+          "arrives": "19:10",
+          "arrivalDay": 1,
+          "via": [
+            "BNE"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "AMS",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "KL",
+          "number": "KL808",
+          "type": "B772",
+          "days": "247",
+          "departs": "00:50",
+          "arrives": "08:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI73",
+          "type": "A359",
+          "days": "4",
+          "departs": "22:40",
+          "arrives": "07:15",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CI",
+          "number": "CI73",
+          "type": "A359",
+          "days": "257",
+          "departs": "23:15",
+          "arrives": "07:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "BKK",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI833",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "07:10",
+          "arrives": "09:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX741",
+          "type": "",
+          "days": "12357",
+          "departs": "09:25",
+          "arrives": "12:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX741",
+          "type": "",
+          "days": "46",
+          "departs": "10:00",
+          "arrives": "12:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI831",
+          "type": "A359",
+          "days": "1234567",
+          "departs": "10:05",
+          "arrives": "13:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX745",
+          "type": "",
+          "days": "1234567",
+          "departs": "13:25",
+          "arrives": "16:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI835",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "13:50",
+          "arrives": "16:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI837",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "22:30",
+          "arrives": "01:35",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "BNE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "oceania",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI53",
+          "type": "A359",
+          "days": "134567",
+          "departs": "23:55",
+          "arrives": "10:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "BWN",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "BI",
+          "number": "BI452",
+          "type": "A20N",
+          "days": "7",
+          "departs": "13:40",
+          "arrives": "17:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "BI",
+          "number": "BI452",
+          "type": "A20N",
+          "days": "24",
+          "departs": "14:15",
+          "arrives": "17:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "BI",
+          "number": "BI452",
+          "type": "A20N",
+          "days": "5",
+          "departs": "15:00",
+          "arrives": "18:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "CAN",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI521",
+          "type": "",
+          "days": "12456",
+          "departs": "14:05",
+          "arrives": "16:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ3098",
+          "type": "B77W",
+          "days": "1234567",
+          "departs": "15:30",
+          "arrives": "17:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "CEB",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX781",
+          "type": "",
+          "days": "1346",
+          "departs": "06:55",
+          "arrives": "09:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI705",
+          "type": "A21N",
+          "days": "12467",
+          "departs": "08:05",
+          "arrives": "11:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX783",
+          "type": "",
+          "days": "257",
+          "departs": "15:40",
+          "arrives": "18:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "CGK",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX761",
+          "type": "",
+          "days": "2",
+          "departs": "06:45",
+          "arrives": "11:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX761",
+          "type": "",
+          "days": "3567",
+          "departs": "06:50",
+          "arrives": "11:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI761",
+          "type": "A359",
+          "days": "1234567",
+          "departs": "09:10",
+          "arrives": "13:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI763",
+          "type": "A21N",
+          "days": "247",
+          "departs": "19:15",
+          "arrives": "23:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "CGO",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ3024",
+          "type": "B738",
+          "days": "1234567",
+          "departs": "12:25",
+          "arrives": "15:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "CNX",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI851",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "07:20",
+          "arrives": "10:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX1751",
+          "type": "",
+          "days": "37",
+          "departs": "13:05",
+          "arrives": "16:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX751",
+          "type": "",
+          "days": "246",
+          "departs": "13:05",
+          "arrives": "16:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "CRK",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX789",
+          "type": "",
+          "days": "2567",
+          "departs": "06:55",
+          "arrives": "09:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX791",
+          "type": "",
+          "days": "134",
+          "departs": "17:10",
+          "arrives": "19:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "CTS",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI2130",
+          "type": "A21N",
+          "days": "34567",
+          "departs": "05:00",
+          "arrives": "09:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI130",
+          "type": "B77W",
+          "days": "1234567",
+          "departs": "08:35",
+          "arrives": "13:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX850",
+          "type": "",
+          "days": "357",
+          "departs": "09:15",
+          "arrives": "14:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX850",
+          "type": "",
+          "days": "1246",
+          "departs": "09:20",
+          "arrives": "14:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "CTU",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI551",
+          "type": "A21N",
+          "days": "27",
+          "departs": "08:00",
+          "arrives": "11:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "DAD",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI787",
+          "type": "A21N",
+          "days": "346",
+          "departs": "07:20",
+          "arrives": "09:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI789",
+          "type": "A21N",
+          "days": "1257",
+          "departs": "14:30",
+          "arrives": "16:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX703",
+          "type": "",
+          "days": "3",
+          "departs": "15:15",
+          "arrives": "17:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX703",
+          "type": "",
+          "days": "12456",
+          "departs": "15:20",
+          "arrives": "17:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX703",
+          "type": "",
+          "days": "7",
+          "departs": "16:10",
+          "arrives": "18:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "DPS",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI771",
+          "type": "A333",
+          "days": "1234567",
+          "departs": "09:10",
+          "arrives": "14:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX765",
+          "type": "",
+          "days": "7",
+          "departs": "10:05",
+          "arrives": "15:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX765",
+          "type": "",
+          "days": "2",
+          "departs": "10:10",
+          "arrives": "15:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX765",
+          "type": "",
+          "days": "15",
+          "departs": "10:20",
+          "arrives": "15:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX765",
+          "type": "",
+          "days": "4",
+          "departs": "11:00",
+          "arrives": "16:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "FCO",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI75",
+          "type": "A359",
+          "days": "26",
+          "departs": "23:25",
+          "arrives": "07:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "FOC",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "MF",
+          "number": "MF880",
+          "type": "B738",
+          "days": "1234567",
+          "departs": "11:25",
+          "arrives": "13:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "FRA",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI61",
+          "type": "A359",
+          "days": "357",
+          "departs": "23:25",
+          "arrives": "07:30",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CI",
+          "number": "CI61",
+          "type": "A359",
+          "days": "146",
+          "departs": "23:30",
+          "arrives": "07:30",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CI",
+          "number": "CI61",
+          "type": "A359",
+          "days": "2",
+          "departs": "23:40",
+          "arrives": "07:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "FUK",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI110",
+          "type": "A333",
+          "days": "1234567",
+          "departs": "06:50",
+          "arrives": "10:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX842",
+          "type": "",
+          "days": "2",
+          "departs": "07:50",
+          "arrives": "11:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX842",
+          "type": "",
+          "days": "6",
+          "departs": "08:00",
+          "arrives": "11:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI128",
+          "type": "A21N",
+          "days": "25",
+          "departs": "14:15",
+          "arrives": "17:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX840",
+          "type": "",
+          "days": "1234567",
+          "departs": "14:45",
+          "arrives": "18:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI116",
+          "type": "",
+          "days": "1234567",
+          "departs": "16:25",
+          "arrives": "19:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "HAN",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "VN",
+          "number": "VN579",
+          "type": "A321",
+          "days": "1234567",
+          "departs": "07:35",
+          "arrives": "09:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX715",
+          "type": "",
+          "days": "46",
+          "departs": "08:10",
+          "arrives": "10:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI791",
+          "type": "",
+          "days": "1234567",
+          "departs": "08:15",
+          "arrives": "10:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX715",
+          "type": "",
+          "days": "1",
+          "departs": "08:20",
+          "arrives": "10:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX715",
+          "type": "",
+          "days": "2",
+          "departs": "09:30",
+          "arrives": "11:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX715",
+          "type": "",
+          "days": "357",
+          "departs": "11:40",
+          "arrives": "13:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI793",
+          "type": "",
+          "days": "1234567",
+          "departs": "14:10",
+          "arrives": "16:30",
+          "arrivalDay": 0,
+          "body": "narrow"
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "HIJ",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI112",
+          "type": "A21N",
+          "days": "24",
+          "departs": "06:55",
+          "arrives": "10:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI112",
+          "type": "A21N",
+          "days": "357",
+          "departs": "07:10",
+          "arrives": "10:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI112",
+          "type": "A21N",
+          "days": "6",
+          "departs": "07:50",
+          "arrives": "10:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "HKD",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX860",
+          "type": "",
+          "days": "7",
+          "departs": "11:55",
+          "arrives": "16:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX860",
+          "type": "",
+          "days": "123456",
+          "departs": "12:00",
+          "arrives": "16:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "HKG",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI601",
+          "type": "",
+          "days": "1234567",
+          "departs": "07:15",
+          "arrives": "09:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI903",
+          "type": "",
+          "days": "1234567",
+          "departs": "08:00",
+          "arrives": "10:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX233",
+          "type": "",
+          "days": "13",
+          "departs": "08:00",
+          "arrives": "10:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX233",
+          "type": "",
+          "days": "47",
+          "departs": "08:40",
+          "arrives": "10:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX233",
+          "type": "",
+          "days": "6",
+          "departs": "08:50",
+          "arrives": "11:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX233",
+          "type": "",
+          "days": "25",
+          "departs": "08:55",
+          "arrives": "10:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI909",
+          "type": "",
+          "days": "1234567",
+          "departs": "10:50",
+          "arrives": "13:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI915",
+          "type": "",
+          "days": "1234567",
+          "departs": "14:30",
+          "arrives": "16:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX235",
+          "type": "",
+          "days": "7",
+          "departs": "15:55",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX235",
+          "type": "",
+          "days": "5",
+          "departs": "16:15",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX235",
+          "type": "",
+          "days": "12346",
+          "departs": "16:20",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI919",
+          "type": "",
+          "days": "1234567",
+          "departs": "16:55",
+          "arrives": "19:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI923",
+          "type": "",
+          "days": "1234567",
+          "departs": "18:00",
+          "arrives": "20:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "ICN",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI160",
+          "type": "",
+          "days": "1234567",
+          "departs": "07:50",
+          "arrives": "11:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "KE",
+          "number": "KE2026",
+          "type": "B78X",
+          "days": "1234567",
+          "departs": "12:25",
+          "arrives": "15:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI162",
+          "type": "",
+          "days": "1234567",
+          "departs": "15:40",
+          "arrives": "19:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "KE",
+          "number": "KE2030",
+          "type": "A333",
+          "days": "1234567",
+          "departs": "19:25",
+          "arrives": "22:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "KIX",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX820",
+          "type": "",
+          "days": "1234567",
+          "departs": "07:40",
+          "arrives": "11:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI156",
+          "type": "",
+          "days": "1234567",
+          "departs": "08:10",
+          "arrives": "11:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX822",
+          "type": "",
+          "days": "1234567",
+          "departs": "09:20",
+          "arrives": "12:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI152",
+          "type": "",
+          "days": "234567",
+          "departs": "09:45",
+          "arrives": "13:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI152",
+          "type": "",
+          "days": "1",
+          "departs": "09:50",
+          "arrives": "13:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI172",
+          "type": "A333",
+          "days": "1234567",
+          "departs": "14:20",
+          "arrives": "17:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "KMJ",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI394",
+          "type": "A21N",
+          "days": "36",
+          "departs": "05:50",
+          "arrives": "08:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX846",
+          "type": "",
+          "days": "1234567",
+          "departs": "07:30",
+          "arrives": "10:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI194",
+          "type": "A21N",
+          "days": "12457",
+          "departs": "14:30",
+          "arrives": "17:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "KOJ",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI118",
+          "type": "A21N",
+          "days": "246",
+          "departs": "08:25",
+          "arrives": "11:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "KTI",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI861",
+          "type": "",
+          "days": "7",
+          "departs": "07:45",
+          "arrives": "10:35",
+          "arrivalDay": 0,
+          "body": "narrow"
+        },
+        {
+          "airline": "CI",
+          "number": "CI861",
+          "type": "",
+          "days": "35",
+          "departs": "07:50",
+          "arrives": "10:35",
+          "arrivalDay": 0,
+          "body": "narrow"
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "KUL",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI721",
+          "type": "A359",
+          "days": "1234567",
+          "departs": "08:30",
+          "arrives": "13:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX725",
+          "type": "",
+          "days": "2567",
+          "departs": "10:15",
+          "arrives": "15:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX725",
+          "type": "",
+          "days": "3",
+          "departs": "10:20",
+          "arrives": "15:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX725",
+          "type": "",
+          "days": "14",
+          "departs": "11:00",
+          "arrives": "15:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MH",
+          "number": "MH367",
+          "type": "",
+          "days": "1234567",
+          "departs": "15:10",
+          "arrives": "20:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "LHR",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI81",
+          "type": "A359",
+          "days": "156",
+          "departs": "08:45",
+          "arrives": "16:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI81",
+          "type": "A359",
+          "days": "3",
+          "departs": "08:50",
+          "arrives": "16:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI81",
+          "type": "A359",
+          "days": "2",
+          "departs": "08:55",
+          "arrives": "16:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "MEL",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI57",
+          "type": "A359",
+          "days": "12346",
+          "departs": "23:45",
+          "arrives": "12:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "MFM",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX201",
+          "type": "",
+          "days": "14",
+          "departs": "07:50",
+          "arrives": "09:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX201",
+          "type": "",
+          "days": "3",
+          "departs": "07:55",
+          "arrives": "09:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX201",
+          "type": "",
+          "days": "6",
+          "departs": "08:50",
+          "arrives": "10:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX3201",
+          "type": "",
+          "days": "7",
+          "departs": "08:50",
+          "arrives": "10:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX3201",
+          "type": "",
+          "days": "2",
+          "departs": "08:55",
+          "arrives": "10:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX205",
+          "type": "",
+          "days": "24",
+          "departs": "16:20",
+          "arrives": "18:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX205",
+          "type": "",
+          "days": "1",
+          "departs": "16:30",
+          "arrives": "18:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX205",
+          "type": "",
+          "days": "6",
+          "departs": "17:15",
+          "arrives": "19:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX205",
+          "type": "",
+          "days": "357",
+          "departs": "17:25",
+          "arrives": "19:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "MNL",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI701",
+          "type": "A333",
+          "days": "1234567",
+          "departs": "07:35",
+          "arrives": "09:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX785",
+          "type": "",
+          "days": "3",
+          "departs": "08:05",
+          "arrives": "10:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX785",
+          "type": "",
+          "days": "1267",
+          "departs": "08:15",
+          "arrives": "10:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX785",
+          "type": "",
+          "days": "45",
+          "departs": "08:30",
+          "arrives": "10:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "PR",
+          "number": "PR891",
+          "type": "",
+          "days": "1234567",
+          "departs": "10:10",
+          "arrives": "12:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI703",
+          "type": "",
+          "days": "4",
+          "departs": "14:35",
+          "arrives": "17:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI703",
+          "type": "",
+          "days": "1236",
+          "departs": "14:45",
+          "arrives": "17:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI703",
+          "type": "",
+          "days": "57",
+          "departs": "14:50",
+          "arrives": "17:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "PR",
+          "number": "PR895",
+          "type": "",
+          "days": "1234567",
+          "departs": "21:55",
+          "arrives": "00:20",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "NGB",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2010",
+          "type": "A320",
+          "days": "1234567",
+          "departs": "17:10",
+          "arrives": "18:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "NGO",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI154",
+          "type": "",
+          "days": "1234567",
+          "departs": "07:40",
+          "arrives": "11:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX838",
+          "type": "",
+          "days": "267",
+          "departs": "14:55",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX838",
+          "type": "",
+          "days": "1",
+          "departs": "15:25",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX838",
+          "type": "",
+          "days": "35",
+          "departs": "15:30",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL8670",
+          "type": "B738",
+          "days": "23467",
+          "departs": "15:50",
+          "arrives": "19:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI150",
+          "type": "",
+          "days": "1234567",
+          "departs": "17:15",
+          "arrives": "20:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "NKG",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2982",
+          "type": "A319",
+          "days": "1",
+          "departs": "10:50",
+          "arrives": "13:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU5002",
+          "type": "A320",
+          "days": "1234567",
+          "departs": "17:25",
+          "arrives": "19:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "NRT",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX800",
+          "type": "",
+          "days": "234567",
+          "departs": "08:25",
+          "arrives": "12:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX800",
+          "type": "",
+          "days": "1",
+          "departs": "08:30",
+          "arrives": "12:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI100",
+          "type": "A359",
+          "days": "1234567",
+          "departs": "09:30",
+          "arrives": "13:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX802",
+          "type": "",
+          "days": "1234567",
+          "departs": "10:10",
+          "arrives": "14:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL802",
+          "type": "",
+          "days": "1234567",
+          "departs": "10:40",
+          "arrives": "14:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI104",
+          "type": "",
+          "days": "1234567",
+          "departs": "12:35",
+          "arrives": "16:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI108",
+          "type": "",
+          "days": "1234567",
+          "departs": "14:25",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX804",
+          "type": "",
+          "days": "1234567",
+          "departs": "15:00",
+          "arrives": "19:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI106",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "16:25",
+          "arrives": "20:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "OKA",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI120",
+          "type": "",
+          "days": "1234567",
+          "departs": "08:15",
+          "arrives": "10:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX870",
+          "type": "",
+          "days": "1234567",
+          "departs": "11:40",
+          "arrives": "14:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI122",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "16:45",
+          "arrives": "19:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "PEK",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI511",
+          "type": "A21N",
+          "days": "135",
+          "departs": "07:45",
+          "arrives": "11:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI517",
+          "type": "A21N",
+          "days": "24",
+          "departs": "15:35",
+          "arrives": "18:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI517",
+          "type": "A21N",
+          "days": "67",
+          "departs": "15:35",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "PEN",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI731",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "09:30",
+          "arrives": "14:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "PQC",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX705",
+          "type": "",
+          "days": "135",
+          "departs": "14:40",
+          "arrives": "17:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "PRG",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX101",
+          "type": "",
+          "days": "15",
+          "departs": "21:15",
+          "arrives": "06:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "JX",
+          "number": "JX101",
+          "type": "",
+          "days": "3",
+          "departs": "21:20",
+          "arrives": "06:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CI",
+          "number": "CI67",
+          "type": "",
+          "days": "246",
+          "departs": "23:45",
+          "arrives": "07:25",
+          "arrivalDay": 1,
+          "body": "wide"
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "PUS",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI188",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "07:25",
+          "arrives": "10:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX900",
+          "type": "",
+          "days": "3",
+          "departs": "08:15",
+          "arrives": "11:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX900",
+          "type": "",
+          "days": "12",
+          "departs": "08:30",
+          "arrives": "11:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX900",
+          "type": "",
+          "days": "5",
+          "departs": "08:40",
+          "arrives": "11:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX902",
+          "type": "",
+          "days": "67",
+          "departs": "14:50",
+          "arrives": "17:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX902",
+          "type": "",
+          "days": "4",
+          "departs": "15:00",
+          "arrives": "17:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI186",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "15:40",
+          "arrives": "18:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "KE",
+          "number": "KE2086",
+          "type": "A320",
+          "days": "1234567",
+          "departs": "17:30",
+          "arrives": "20:45",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "RGN",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI7915",
+          "type": "",
+          "days": "2",
+          "departs": "07:00",
+          "arrives": "09:50",
+          "arrivalDay": 0,
+          "body": "narrow"
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "ROR",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI30",
+          "type": "A21N",
+          "days": "1",
+          "departs": "09:40",
+          "arrives": "14:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI30",
+          "type": "A21N",
+          "days": "4",
+          "departs": "09:50",
+          "arrives": "14:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI28",
+          "type": "A21N",
+          "days": "36",
+          "departs": "12:25",
+          "arrives": "17:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "SDJ",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX862",
+          "type": "",
+          "days": "1234567",
+          "departs": "11:50",
+          "arrives": "16:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "SGN",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI781",
+          "type": "",
+          "days": "1234567",
+          "departs": "07:25",
+          "arrives": "10:00",
+          "arrivalDay": 0,
+          "body": "wide"
+        },
+        {
+          "airline": "JX",
+          "number": "JX711",
+          "type": "",
+          "days": "1357",
+          "departs": "07:40",
+          "arrives": "10:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX711",
+          "type": "",
+          "days": "2",
+          "departs": "07:45",
+          "arrives": "10:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "VN",
+          "number": "VN571",
+          "type": "A321",
+          "days": "1234567",
+          "departs": "07:45",
+          "arrives": "10:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX711",
+          "type": "",
+          "days": "46",
+          "departs": "07:50",
+          "arrives": "10:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI783",
+          "type": "",
+          "days": "1234567",
+          "departs": "13:35",
+          "arrives": "16:15",
+          "arrivalDay": 0,
+          "body": "wide"
+        },
+        {
+          "airline": "JX",
+          "number": "JX713",
+          "type": "",
+          "days": "1234567",
+          "departs": "14:00",
+          "arrives": "16:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "SHI",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "jx",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "JX",
+          "number": "JX886",
+          "type": "",
+          "days": "36",
+          "departs": "10:55",
+          "arrives": "13:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX886",
+          "type": "",
+          "days": "1",
+          "departs": "11:00",
+          "arrives": "13:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "SIN",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "jx",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI753",
+          "type": "A359",
+          "days": "1234567",
+          "departs": "08:20",
+          "arrives": "13:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX771",
+          "type": "",
+          "days": "3",
+          "departs": "08:25",
+          "arrives": "13:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX771",
+          "type": "",
+          "days": "25",
+          "departs": "08:30",
+          "arrives": "13:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX771",
+          "type": "",
+          "days": "6",
+          "departs": "08:35",
+          "arrives": "13:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JX",
+          "number": "JX771",
+          "type": "",
+          "days": "147",
+          "departs": "08:40",
+          "arrives": "13:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI755",
+          "type": "",
+          "days": "1234567",
+          "departs": "19:55",
+          "arrives": "00:40",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "SYD",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI51",
+          "type": "",
+          "days": "1234567",
+          "departs": "23:50",
+          "arrives": "12:15",
+          "arrivalDay": 1,
+          "body": "wide"
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "SZX",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ3088",
+          "type": "A333",
+          "days": "134567",
+          "departs": "13:40",
+          "arrives": "15:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI527",
+          "type": "A333",
+          "days": "13457",
+          "departs": "15:30",
+          "arrives": "17:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "TAK",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI278",
+          "type": "A21N",
+          "days": "5",
+          "departs": "07:00",
+          "arrives": "10:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI178",
+          "type": "A21N",
+          "days": "123467",
+          "departs": "14:30",
+          "arrives": "17:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "TAO",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU2042",
+          "type": "A321",
+          "days": "5",
+          "departs": "14:05",
+          "arrives": "16:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "TOY",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI170",
+          "type": "A21N",
+          "days": "1",
+          "departs": "07:20",
+          "arrives": "11:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "CI370",
+          "type": "A21N",
+          "days": "4",
+          "departs": "13:35",
+          "arrives": "17:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "VIE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI63",
+          "type": "A359",
+          "days": "1347",
+          "departs": "23:35",
+          "arrives": "06:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "WUH",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ3016",
+          "type": "B738",
+          "days": "5",
+          "departs": "17:55",
+          "arrives": "20:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU2088",
+          "type": "B738",
+          "days": "14",
+          "departs": "18:40",
+          "arrives": "21:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "XMN",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "AE991",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "AE991",
+          "type": "A333",
+          "days": "146",
+          "departs": "08:30",
+          "arrives": "10:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "AE991",
+          "type": "A21N",
+          "days": "2357",
+          "departs": "08:30",
+          "arrives": "10:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MF",
+          "number": "MF888",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "11:10",
+          "arrives": "13:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TPE",
+      "to": "YVR",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI32",
+          "type": "B77W",
+          "days": "1234567",
+          "departs": "23:35",
+          "arrives": "19:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "VIE",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI64",
+          "type": "A359",
+          "days": "124",
+          "departs": "11:00",
+          "arrives": "05:30",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CI",
+          "number": "CI64",
+          "type": "A359",
+          "days": "5",
+          "departs": "11:00",
+          "arrives": "05:25",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "WUH",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ3015",
+          "type": "B738",
+          "days": "5",
+          "departs": "14:20",
+          "arrives": "16:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU2087",
+          "type": "B738",
+          "days": "14",
+          "departs": "15:00",
+          "arrives": "17:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "XMN",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "AE992",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "MF",
+          "number": "MF887",
+          "type": "A21N",
+          "days": "1234567",
+          "departs": "08:30",
+          "arrives": "10:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "AE992",
+          "type": "A333",
+          "days": "146",
+          "departs": "11:35",
+          "arrives": "13:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CI",
+          "number": "AE992",
+          "type": "A21N",
+          "days": "2357",
+          "departs": "11:35",
+          "arrives": "13:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "YVR",
+      "to": "TPE",
+      "complete": false,
+      "sources": [
+        "tdx",
+        "ci",
+        "winter",
+        "license"
+      ],
+      "flights": [
+        {
+          "airline": "CI",
+          "number": "CI31",
+          "type": "B77W",
+          "days": "1234567",
+          "departs": "01:35",
+          "arrives": "05:35",
+          "arrivalDay": 1
+        }
+      ]
+    }
+  ]
+}

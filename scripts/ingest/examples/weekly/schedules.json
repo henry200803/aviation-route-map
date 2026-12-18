@@ -1,0 +1,17 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "sample": {"title": "Synthetic directional weekly file", "url": "https://example.invalid/weekly"}
+  },
+  "routes": [
+    {
+      "from": "CCC",
+      "to": "BBB",
+      "complete": true,
+      "sources": ["sample"],
+      "flights": [
+        {"airline": "X1", "number": "X1101", "days": "246", "type": "B789", "departs": "13:05", "arrives": "17:20", "arrivalDay": 0}
+      ]
+    }
+  ]
+}

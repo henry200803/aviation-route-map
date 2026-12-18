@@ -1,0 +1,278 @@
+{
+  "syd-rar": {
+    "title": "FlyTeam · Sydney–Rarotonga · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/syd_rar/flight_schedule"
+  },
+  "rar-syd": {
+    "title": "FlightStats · JQ112 · 18 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-tracker/JQ/112?date=18&flightId=1425658610&month=12&year=2026"
+  },
+  "akl-rar": {
+    "title": "FlyTeam · Auckland–Rarotonga · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/akl_rar/flight_schedule"
+  },
+  "rar-akl": {
+    "title": "FlightStats · JQ114 · 16 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-tracker/JQ/114?date=16&flightId=1425327615&month=12&year=2026"
+  },
+  "jq112": {
+    "title": "Flight.info · JQ112 dated operating leg",
+    "url": "https://www.flight.info/JQ112"
+  },
+  "jq113": {
+    "title": "Flight.info · JQ113 dated operating leg",
+    "url": "https://www.flight.info/JQ113"
+  },
+  "jq114": {
+    "title": "Flight.info · JQ114 dated operating leg",
+    "url": "https://www.flight.info/JQ114"
+  },
+  "jq115": {
+    "title": "Flight.info · JQ115 dated operating leg",
+    "url": "https://www.flight.info/JQ115"
+  },
+  "jq-dom": {
+    "title": "Jetstar · Domestic sale and international-terminal procedures",
+    "url": "https://www.jetstar.com/au/en/help/airports-and-terminals"
+  },
+  "qf-apw": {
+    "title": "Qantas · Sydney to Apia via Auckland",
+    "url": "https://www.qantas.com/en-au/where-we-fly/international-flight-routes"
+  },
+  "jq33": {
+    "title": "FlightStats · JQ33 · Cairns to Bali",
+    "url": "https://www.flightstats.com/v2/flight-tracker/JQ/33"
+  },
+  "jq34": {
+    "title": "FlightStats · JQ34 · 15 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-tracker/JQ/34?date=15&flightId=1424985173&month=12&year=2026"
+  },
+  "jq108": {
+    "title": "FlightStats · JQ108 · 17 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-tracker/JQ/108?date=17&flightId=1425488751&month=12&year=2026"
+  },
+  "jq111": {
+    "title": "FlightStats · JQ111 · 17 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-tracker/JQ/111?date=17&flightId=1425488742&month=12&year=2026"
+  },
+  "apw-syd": {
+    "title": "FlyTeam · Apia–Sydney · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/apw_syd"
+  },
+  "qf145": {
+    "title": "Flight.info · QF145 dated operating legs",
+    "url": "https://www.flight.info/QF145"
+  },
+  "qf144": {
+    "title": "Flight.info · QF144 dated operating legs",
+    "url": "https://www.flight.info/QF144"
+  },
+  "qf201": {
+    "title": "Flight.info · QF201 dated operating legs",
+    "url": "https://www.flight.info/QF201"
+  },
+  "qf202": {
+    "title": "Flight.info · QF202 dated operating legs",
+    "url": "https://www.flight.info/QF202"
+  },
+  "od193": {
+    "title": "Flight.info · OD193 dated operating legs",
+    "url": "https://www.flight.info/OD193"
+  },
+  "od192": {
+    "title": "Flight.info · OD192 dated operating legs",
+    "url": "https://www.flight.info/OD192"
+  },
+  "kul-per": {
+    "title": "FlyTeam · KUL-PER · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/kul_per/flight_schedule"
+  },
+  "per-kul": {
+    "title": "FlyTeam · PER-KUL · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/per_kul/flight_schedule"
+  },
+  "cns-dps": {
+    "title": "FlyTeam · CNS-DPS · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/cns_dps/flight_schedule"
+  },
+  "dps-cns": {
+    "title": "FlyTeam · DPS-CNS · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/dps_cns/flight_schedule"
+  },
+  "adl-dps": {
+    "title": "FlyTeam · ADL-DPS · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/adl_dps/flight_schedule"
+  },
+  "dps-adl": {
+    "title": "FlyTeam · DPS-ADL · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/dps_adl/flight_schedule/2026/12"
+  },
+  "syd-apw": {
+    "title": "FlyTeam · SYD-APW · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/syd_apw/flight_schedule"
+  },
+  "gov": {
+    "title": "Australia · Northern Winter 2026–27 international airline approvals",
+    "url": "https://www.infrastructure.gov.au/sites/default/files/documents/nw26-27-tt-summary.pdf"
+  },
+  "ay": {
+    "title": "Finnair · Helsinki–Melbourne via Bangkok",
+    "url": "https://www.finnair.com/en/frequently-asked-questions/melbourne-route/is-the-flight-between-helsinki-and-melbourne-direct--4438882"
+  },
+  "ay-local": {
+    "title": "Finnair · Melbourne–Bangkok tickets",
+    "url": "https://www.finnair.com/au-en/flights/city-to-city/mel/bkk/flights-from-Melbourne-to-Bangkok"
+  },
+  "ay145": {
+    "title": "FlightStats · AY145 · 14 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-tracker/AY/145?date=14&flightId=1424952044&month=12&year=2026"
+  },
+  "ay146": {
+    "title": "FlightStats · AY146 · 15 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-tracker/AY/146?date=15&flightId=1425133396&month=12&year=2026"
+  },
+  "ek-out": {
+    "title": "Emirates · Dubai–Christchurch tickets",
+    "url": "https://www.emirates.com/ae/english/destinations/dxb/chc/flights-from-dubai-to-christchurch/"
+  },
+  "ek-in": {
+    "title": "Emirates · Christchurch–Dubai tickets",
+    "url": "https://www.emirates.com/nz/english/destinations/chc/dxb/flights-from-christchurch-to-dubai/"
+  },
+  "ek-local": {
+    "title": "Emirates · Christchurch–Sydney tickets",
+    "url": "https://www.emirates.com/nz/english/destinations/chc/syd/flights-from-christchurch-to-sydney/"
+  },
+  "ek412": {
+    "title": "FlightStats · EK412 · 15 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-tracker/EK/412?date=15&flightId=1425148614&month=12&year=2026"
+  },
+  "ek413": {
+    "title": "FlightStats · EK413 · 17 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-tracker/EK/413?date=17&flightId=1425471551&month=12&year=2026"
+  },
+  "qr-mel": {
+    "title": "Qatar Airways · Australia schedules",
+    "url": "https://www.qatarairways.com/en-au/offers/fly-from-australia.html"
+  },
+  "qr-akl": {
+    "title": "Qatar Airways · New Zealand tickets and local flights",
+    "url": "https://www.qatarairways.com/tradeportal/en-au/fly-to-new-zealand.html"
+  },
+  "qr-cbr": {
+    "title": "Qatar Airways · Canberra through flights",
+    "url": "https://www.qatarairways.com/tradeportal/en-au/fly-daily-from-canberra.html"
+  },
+  "qr904": {
+    "title": "FlightStats · QR904 · 14 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-tracker/QR/904?date=14&flightId=1424820578&month=12&year=2026"
+  },
+  "qr988": {
+    "title": "FlightStats · QR988 · 14 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-details/QR/988?date=14&flightId=1424820623&month=12&year=2026"
+  },
+  "jq-mcy": {
+    "title": "Jetstar · Sunshine Coast–Bali–Singapore",
+    "url": "https://www.jetstar.com/au/en/newsroom/jetstar-takes-off-for-the-first-time-from-the-sunshine-coast-to-bali-and-singapore-with-sale-fares-from-209"
+  },
+  "jq-ntl": {
+    "title": "Jetstar · Newcastle–Bali–Singapore",
+    "url": "https://www.jetstar.com/au/en/newsroom/jetstar-adds-24000-extra-low-fares-seats-a-year-between-newcastle-and-bali-and-a-connection-to-singapore-for-the-hunter"
+  },
+  "jq-local": {
+    "title": "Airpaz · Singapore–Bali sales by Jetstar",
+    "url": "https://www.airpaz.com/en/airlines/JQ-Jetstar-Airways/airport-city/singapore-changi-airport-sin-bali-denpasar-id"
+  },
+  "od-local": {
+    "title": "Airpaz · Denpasar–Australia services sold by Batik Air Malaysia",
+    "url": "https://www.airpaz.com/en/airlines/OD-Batik-Air-Malaysia/city-country/bali-denpasar-id-australia-au"
+  },
+  "od-au": {
+    "title": "Airpaz · Kuala Lumpur–Australia through fares",
+    "url": "https://www.airpaz.com/en/airlines/OD-Batik-Air-Malaysia/airport-country/kuala-lumpur-international-airport-kul-australia-au"
+  },
+  "mel-kul": {
+    "title": "FlightStats · Batik Air Malaysia 178 · 14 Dec 2026",
+    "url": "https://www.flightstats.com/v2/flight-tracker/MXD/178?date=14&flightId=1424999004&month=12&year=2026"
+  },
+  "mel-hel": {
+    "title": "FlyTeam · MEL-HEL · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/mel_hel/flight_schedule/2026/12"
+  },
+  "dxb-chc": {
+    "title": "FlyTeam · DXB-CHC · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/dxb_chc/flight_schedule/2026/12"
+  },
+  "doh-akl": {
+    "title": "FlyTeam · DOH-AKL · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/doh_akl/flight_schedule/2026/12"
+  },
+  "akl-doh": {
+    "title": "FlyTeam · AKL-DOH · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/akl_doh/flight_schedule/2026/12"
+  },
+  "kul-mel": {
+    "title": "FlyTeam · KUL-MEL · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/kul_mel/flight_schedule/2026/12"
+  },
+  "syd-kul": {
+    "title": "FlyTeam · SYD-KUL · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/syd_kul/flight_schedule/2026/12"
+  },
+  "kul-syd": {
+    "title": "FlyTeam · KUL-SYD · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/kul_syd/flight_schedule"
+  },
+  "kul-bne": {
+    "title": "FlyTeam · KUL-BNE · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/kul_bne/flight_schedule"
+  },
+  "bne-kul": {
+    "title": "FlyTeam · BNE-KUL · Dec 2026",
+    "url": "https://flyteam.jp/en/airline_route/bne_kul/flight_schedule"
+  },
+  "qr989": {
+    "title": "Flight.info · QR989 · Operating legs",
+    "url": "https://www.flight.info/QR989"
+  },
+  "jq86": {
+    "title": "Flight.info · JQ86 · Operating legs",
+    "url": "https://www.flight.info/JQ86"
+  },
+  "jq87": {
+    "title": "Flight.info · JQ87 · Operating legs",
+    "url": "https://www.flight.info/JQ87"
+  },
+  "jq88": {
+    "title": "Flight.info · JQ88 · Operating legs",
+    "url": "https://www.flight.info/JQ88"
+  },
+  "jq89": {
+    "title": "Flight.info · JQ89 · Operating legs",
+    "url": "https://www.flight.info/JQ89"
+  },
+  "od171": {
+    "title": "Flight.info · OD171 · Operating legs",
+    "url": "https://www.flight.info/OD171"
+  },
+  "od172": {
+    "title": "Flight.info · OD172 · Operating legs",
+    "url": "https://www.flight.info/OD172"
+  },
+  "od177": {
+    "title": "Flight.info · OD177 · Operating legs",
+    "url": "https://www.flight.info/OD177"
+  },
+  "od178": {
+    "title": "Flight.info · OD178 · Operating legs",
+    "url": "https://www.flight.info/OD178"
+  },
+  "od157": {
+    "title": "Flight.info · OD157 · Operating legs",
+    "url": "https://www.flight.info/OD157"
+  },
+  "od158": {
+    "title": "Flight.info · OD158 · Operating legs",
+    "url": "https://www.flight.info/OD158"
+  }
+}

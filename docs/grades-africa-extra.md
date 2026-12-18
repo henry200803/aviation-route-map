@@ -1,0 +1,5 @@
+# Africa: published approaches supplement
+
+The accompanying JSON follows `airport-details.json` and records published ILS procedure categories separately from the AFI regional plan. Source dates and temporary availability limitations are recorded in each entry. CPT runway 01 CAT III A/B is supported by the currently effective South African AIP supplement; 19 is CAT II in AD 2.19. JNB 03L is omitted because its ILS Z is suspended and the other procedure's present availability was not established. The other JNB categories are published procedure categories, not a real-time availability guarantee.
+
+The 2025 ICAO implementation assessment and 2024 Kenya AIP are historical snapshots, not proof that CAI or NBO procedures are available today. Egypt's 24 December 2026 AIP amendment is not yet effective on the verification date and has not been used as current evidence. No present airport reference grades were found for JNB or CPT in authoritative sources; their planning reference codes must not be presented as present certifications. ADD was omitted for lack of sufficiently direct current public evidence. Last checked 2026-12-18.

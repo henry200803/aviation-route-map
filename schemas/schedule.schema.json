@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AirAtlas scheduled passenger week",
+  "description": "Local departure dates in one Monday–Sunday week. Includes operating services only. A route can have both nonstop and explicitly filed through flights.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["week", "sources", "routes"],
+  "properties": {
+    "week": {"$ref": "#/$defs/date", "description": "Monday in the departure airport's local calendar."},
+    "sources": {"type": "object", "additionalProperties": {"$ref": "#/$defs/source"}},
+    "routes": {"type": "array", "items": {"$ref": "#/$defs/route"}}
+  },
+  "$defs": {
+    "date": {"type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "iata": {"type": "string", "pattern": "^[A-Z]{3}$"},
+    "time": {"type": "string", "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "url"],
+      "properties": {
+        "title": {"type": "string", "pattern": "\\S"},
+        "url": {"type": "string", "format": "uri", "pattern": "^https?://[^/\\s@]+(?:[/#?][^\\s]*)?$"},
+        "quality": {"enum": ["official", "licensed", "secondary", "unknown"]},
+        "asOf": {"$ref": "#/$defs/date", "description": "Source publication or snapshot date."}
+      }
+    },
+    "refs": {"type": "array", "items": {"type": "string"}},
+    "route": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from", "to", "complete", "sources", "flights"],
+      "properties": {
+        "from": {"$ref": "#/$defs/iata"},
+        "to": {"$ref": "#/$defs/iata"},
+        "complete": {"type": "boolean", "description": "Full coverage for this ordered airport pair and week, across all relevant operators."},
+        "sources": {"$ref": "#/$defs/refs"},
+        "flights": {"type": "array", "items": {"$ref": "#/$defs/flight"}}
+      }
+    },
+    "flight": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["airline", "number", "days", "type"],
+      "properties": {
+        "airline": {"type": "string", "pattern": "^(?![0-9]+$)[A-Z0-9]{2,3}$", "description": "Actual operating carrier. Prefer IATA."},
+        "number": {"type": "string", "pattern": "^(?![0-9]{2})(?:[A-Z0-9]{2}|[A-Z]{3})(?!0+[A-Z]?$)[0-9]{1,4}[A-Z]?$", "description": "Published operating flight with designator and optional suffix."},
+        "days": {"type": "string", "minLength": 1, "pattern": "^1?2?3?4?5?6?7?$", "description": "Local departure weekdays in ascending order. Monday is 1."},
+        "type": {"type": "string", "pattern": "^(?:[A-Z0-9]{2,4})?$", "description": "ICAO aircraft designator, or an empty string if unknown."},
+        "body": {"enum": ["wide", "narrow", "other", "unknown"]},
+        "departs": {"$ref": "#/$defs/time", "description": "Scheduled local departure."},
+        "arrives": {"$ref": "#/$defs/time", "description": "Scheduled local arrival."},
+        "arrivalDay": {"type": "integer", "minimum": -1, "maximum": 3, "description": "Arrival local calendar date minus departure local date."},
+        "via": {"type": "array", "items": {"$ref": "#/$defs/iata"}, "uniqueItems": true, "description": "Ordered intermediate stops on this bookable through service."},
+        "sources": {"$ref": "#/$defs/refs"}
+      }
+    }
+  }
+}

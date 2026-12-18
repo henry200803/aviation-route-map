@@ -1,0 +1,55 @@
+{
+  "name": "airatlas",
+  "version": "0.1.0",
+  "description": "Bilingual, interactive atlas of scheduled passenger air routes",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.12.0 || >=24"
+  },
+  "scripts": {
+    "predev": "npm run data:build",
+    "dev": "vite",
+    "prebuild": "npm run data:build",
+    "build": "tsc --noEmit && vite build",
+    "build:pages": "npm run build && node scripts/pages.mjs",
+    "preview:pages": "node scripts/pages.mjs --serve",
+    "test:pages": "node scripts/browser-check.mjs --pages",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "pretest": "node scripts/ensure-packs.mjs",
+    "test": "vitest run",
+    "data:build": "node scripts/build-data.mjs && node scripts/coverage.mjs",
+    "data:check": "node scripts/build-data.mjs --check && python scripts/ingest/ingest.py data/verified --airports public/data/airports.json --week 2026-12-14 --check",
+    "data:audit": "node scripts/build-data.mjs && node scripts/coverage.mjs --write-docs",
+    "docs:check": "node scripts/verify-docs.mjs && node scripts/coverage.mjs --check",
+    "data:verify": "python scripts/check.py",
+    "data:archive": "python scripts/aviation_edge/archive.py",
+    "check:git": "python scripts/check_git.py",
+    "test:browser": "node scripts/browser-check.mjs",
+    "format": "prettier --write src tests scripts/*.mjs scripts/carriers/preview.* vite.config.ts",
+    "format:check": "prettier --check src tests scripts/*.mjs scripts/carriers/preview.* vite.config.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "fflate": "0.8.4",
+    "flag-icons": "7.9.0",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/cli": "0.1.27",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "vite": "8.4.4",
+    "vitest": "4.1.12"
+  }
+}

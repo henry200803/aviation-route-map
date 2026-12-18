@@ -1,0 +1,26 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.webp binary
+*.woff2 binary
+*.zip binary
+*.gz binary
+*.br binary
+*.ico binary
+*.gif binary
+*.bmp binary
+data/aviation-edge/** -text linguist-generated=true
+data/aviation-edge/*.md text eol=lf linguist-generated=false
+data/carrier-icons/** binary linguist-generated=true
+data/carrier-icons/README.md text eol=lf linguist-generated=false
+public/data/* linguist-generated=true
+public/geo/* linguist-generated=true
+data/observations/*.csv linguist-generated=true
+data/estimates/*.csv linguist-generated=true
+data/us-ontime/*.csv linguist-generated=true
+data/connection-audit/*csv linguist-generated=true
+data/bts/month.json linguist-generated=true
+data/tracks/tracks.json linguist-generated=true
+data/eurostat/country.json linguist-generated=true
+data/network/network.json linguist-generated=true
+docs/coverage.json linguist-generated=true

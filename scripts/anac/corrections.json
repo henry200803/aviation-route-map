@@ -1,0 +1,145 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "ca897-mon": {
+      "title": "FlightStats · CA897 · 2026-12-14",
+      "url": "https://www.flightstats.com/v2/flight-details/CA/897?date=14&flightId=1424957047&month=12&year=2026"
+    },
+    "ca897-wed": {
+      "title": "FlightStats · CA897 · 2026-12-16",
+      "url": "https://www.flightstats.com/v2/flight-tracker/CA/897?date=16&flightId=1425301697&month=12&year=2026"
+    },
+    "et506": {
+      "title": "FlightStats · ET506 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/ET/506?date=18&flightId=1425640772&month=12&year=2026"
+    },
+    "et507": {
+      "title": "FlightStats · ET507 · 2026-12-17",
+      "url": "https://www.flightstats.com/v2/flight-tracker/ET/507?date=17&flightId=1425472259&month=12&year=2026"
+    },
+    "tk15": {
+      "title": "FlightStats · TK15 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/TK/15?date=18&flightId=1425685270&month=12&year=2026"
+    },
+    "lx": {
+      "title": "SWISS · GRU ↔ ZRH",
+      "url": "https://www.swiss.com/lhg/br/en/o-d/cy-cy/sao-paulo-zurich"
+    },
+    "lx92": {
+      "title": "FlightStats · LX92 · 2026-12-15",
+      "url": "https://www.flightstats.com/v2/flight-tracker/LX/92?date=15&flightId=1425169871&month=12&year=2026"
+    },
+    "lx93": {
+      "title": "FlightStats · LX93 · 2026-12-16",
+      "url": "https://www.flightstats.com/v2/flight-tracker/LX/93?date=16&flightId=1425334516&month=12&year=2026"
+    },
+    "kl791": {
+      "title": "FlightStats · KL791 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/KL/791?date=18&flightId=1425661117&month=12&year=2026"
+    },
+    "kl792": {
+      "title": "FlightStats · KL792 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/KL/792?date=18&flightId=1425661153&month=12&year=2026"
+    },
+    "kl793": {
+      "title": "Flight.info · KL793",
+      "url": "https://www.flight.info/KL793"
+    },
+    "kl794": {
+      "title": "AirNav Radar · KL794 · 2026-12-14",
+      "url": "https://www.airnavradar.com/data/flights/KL794"
+    },
+    "kl705": {
+      "title": "FlightStats · KL705 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/KL/705?date=18&flightId=1425661134&month=12&year=2026"
+    },
+    "kl706": {
+      "title": "FlightStats · KL706 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/KL/706?date=18&flightId=1425661129&month=12&year=2026"
+    },
+    "ibne": {
+      "title": "AeroRoutes · Iberia · FOR / REC · 2026-10-27",
+      "url": "https://www.aeroroutes.com/eng/261027-ibnw26br"
+    },
+    "ibbr": {
+      "title": "Iberia · Brazil · 2026-04-01",
+      "url": "https://grupo.iberia.es/pressrelease/details/25104"
+    },
+    "ib267": {
+      "title": "FlightStats · IB267 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/IB/267?date=18&flightId=1425654831&month=12&year=2026"
+    },
+    "ib268": {
+      "title": "FlightStats · IB268 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/IB/268?date=18&flightId=1425654822&month=12&year=2026"
+    },
+    "ib269": {
+      "title": "FlightStats · IB269 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/IB/269?date=18&flightId=1425654820&month=12&year=2026"
+    },
+    "ib270": {
+      "title": "FlightStats · IB270 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/IB/270?date=18&flightId=1425654811&month=12&year=2026"
+    },
+    "ib271": {
+      "title": "FlightStats · IB271 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/IB/271?date=18&flightId=1425654835&month=12&year=2026"
+    },
+    "ib272": {
+      "title": "FlightStats · IB272",
+      "url": "https://www.flightstats.com/v2/flight-tracker/IB/272"
+    },
+    "ib350": {
+      "title": "Iberia · A350-900",
+      "url": "https://grupo.iberia.com/about_us/iberia_fleet/iberia-airbus-a350-1"
+    }
+  },
+  "changes": [
+    {"key": ["MAD", "GRU", "CA", "CA897", "1"], "previous": null, "replacement": ["B789", "22:30", "05:30", 1], "sources": ["ca897-mon"]},
+    {"key": ["MAD", "GRU", "CA", "CA897", "3"], "previous": ["B789", "22:30", "05:30", 1], "replacement": ["B789", "22:30", "05:25", 1], "sources": ["ca897-wed"]},
+    {"key": ["ADD", "GRU", "ET", "ET506", "1234567"], "previous": ["B773", "12:40", "13:00", 0], "replacement": ["B77L", "09:40", "16:00", 0], "sources": ["et506"]},
+    {"key": ["GRU", "EZE", "ET", "ET506", "1234567"], "previous": ["B773", "14:00", "16:55", 0], "replacement": ["B77L", "17:00", "19:55", 0], "sources": ["et506"]},
+    {"key": ["EZE", "GRU", "ET", "ET507", "1234567"], "previous": ["B773", "18:30", "21:05", 0], "replacement": ["B77L", "21:30", "00:05", 1], "sources": ["et507"]},
+    {"key": ["GRU", "ADD", "ET", "ET507", "1234567"], "previous": ["B773", "22:30", "22:30", 1], "replacement": ["B77L", "01:30", "19:30", 0], "sources": ["et507"]},
+    {"key": ["IST", "GRU", "TK", "TK15", "5"], "previous": null, "replacement": ["A359", "09:55", "17:45", 0], "sources": ["tk15"]},
+    {"key": ["GRU", "EZE", "TK", "TK15", "5"], "previous": null, "replacement": ["A359", "19:20", "22:25", 0], "sources": ["tk15"]},
+    {"key": ["ZRH", "GRU", "LX", "LX92", "1234567"], "previous": ["B773", "22:45", "06:45", 1], "replacement": ["B77W", "22:35", "06:40", 1], "sources": ["lx", "lx92"]},
+    {"key": ["GRU", "EZE", "LX", "LX92", "36"], "previous": ["B773", "08:50", "11:50", 0], "replacement": ["B77W", "08:50", "11:50", 0], "sources": ["lx92"]},
+    {"key": ["EZE", "GRU", "LX", "LX93", "36"], "previous": ["B773", "14:40", "17:20", 0], "replacement": ["B77W", "14:40", "17:20", 0], "sources": ["lx93"]},
+    {"key": ["GRU", "ZRH", "LX", "LX93", "1234567"], "previous": ["B773", "19:20", "10:35", 1], "replacement": ["B77W", "19:25", "10:40", 1], "sources": ["lx", "lx93"]},
+    {"key": ["AMS", "GRU", "KL", "KL791", "1346"], "previous": ["B77W", "10:45", "15:50", 0], "replacement": ["B77W", "10:45", "18:50", 0], "sources": ["kl791"]},
+    {"key": ["AMS", "GRU", "KL", "KL791", "27"], "previous": ["B77W", "10:45", "15:50", 0], "replacement": ["B77W", "10:55", "18:50", 0], "sources": ["kl791"]},
+    {"key": ["AMS", "GRU", "KL", "KL791", "5"], "previous": ["B77W", "10:45", "15:50", 0], "replacement": ["B78X", "10:45", "18:50", 0], "sources": ["kl791"]},
+    {"key": ["GRU", "AMS", "KL", "KL792", "123467"], "previous": ["B77W", "21:00", "12:20", 1], "replacement": ["B77W", "20:59", "12:20", 1], "sources": ["kl792"]},
+    {"key": ["GRU", "AMS", "KL", "KL792", "5"], "previous": ["B77W", "21:00", "12:20", 1], "replacement": ["B78X", "20:59", "12:20", 1], "sources": ["kl792"]},
+    {"key": ["AMS", "GRU", "KL", "KL793", "3"], "previous": null, "replacement": ["B772", "20:55", "04:55", 1], "sources": ["kl793"]},
+    {"key": ["AMS", "GRU", "KL", "KL793", "7"], "previous": null, "replacement": ["B789", "20:55", "04:55", 1], "sources": ["kl793"]},
+    {"key": ["GRU", "AMS", "KL", "KL794", "1"], "previous": ["B772", "13:55", "05:25", 1], "replacement": ["B77W", "13:55", "05:25", 1], "sources": ["kl794"]},
+    {"key": ["AMS", "GIG", "KL", "KL705", "57"], "previous": ["B78X", "10:40", "18:40", 0], "replacement": ["B772", "10:40", "18:40", 0], "sources": ["kl705"]},
+    {"key": ["GIG", "AMS", "KL", "KL706", "57"], "previous": ["B78X", "20:45", "12:10", 1], "replacement": ["B772", "20:45", "12:00", 1], "sources": ["kl706"]},
+    {"key": ["GIG", "AMS", "KL", "KL706", "2"], "previous": ["B78X", "20:45", "12:10", 1], "replacement": ["B78X", "20:45", "12:00", 1], "sources": ["kl706"]},
+    {"key": ["MAD", "REC", "IB", "IB139", "13457"], "previous": ["A332", "12:05", "16:45", 0], "replacement": ["A21N", "12:05", "16:45", 0], "sources": ["ibne", "ibbr"]},
+    {"key": ["MAD", "REC", "IB", "IB139", "6"], "previous": ["A321", "12:05", "16:45", 0], "replacement": ["A21N", "12:05", "16:45", 0], "sources": ["ibne", "ibbr"]},
+    {"key": ["MAD", "REC", "IB", "IB139", "2"], "previous": null, "replacement": ["A21N", "12:05", "16:45", 0], "sources": ["ibne", "ibbr"]},
+    {"key": ["REC", "MAD", "IB", "IB140", "1234567"], "previous": ["A332", "18:15", "06:15", 1], "replacement": ["A21N", "18:15", "06:15", 1], "sources": ["ibne", "ibbr"]},
+    {"key": ["MAD", "REC", "IB", "IB141", "2357"], "previous": ["A320", "16:30", "21:25", 0], "replacement": ["A21N", "16:30", "21:25", 0], "sources": ["ibne", "ibbr"]},
+    {"key": ["REC", "MAD", "IB", "IB142", "2357"], "previous": ["A320", "22:55", "11:00", 1], "replacement": ["A21N", "22:55", "11:00", 1], "sources": ["ibne", "ibbr"]},
+    {"key": ["REC", "MAD", "IB", "IB142", "146"], "previous": ["A321", "22:55", "11:00", 1], "replacement": null, "sources": ["ibne", "ibbr"]},
+    {"key": ["MAD", "FOR", "IB", "IB149", "46"], "previous": ["A332", "12:00", "16:50", 0], "replacement": ["A21N", "12:05", "16:55", 0], "sources": ["ibne", "ibbr"]},
+    {"key": ["MAD", "FOR", "IB", "IB149", "35"], "previous": ["A332", "12:05", "16:55", 0], "replacement": ["A21N", "12:05", "16:55", 0], "sources": ["ibne", "ibbr"]},
+    {"key": ["MAD", "FOR", "IB", "IB149", "127"], "previous": null, "replacement": ["A21N", "12:05", "16:55", 0], "sources": ["ibne", "ibbr"]},
+    {"key": ["FOR", "MAD", "IB", "IB150", "46"], "previous": ["A332", "18:20", "06:05", 1], "replacement": ["A21N", "18:25", "06:10", 1], "sources": ["ibne", "ibbr"]},
+    {"key": ["FOR", "MAD", "IB", "IB150", "35"], "previous": ["A332", "18:25", "06:10", 1], "replacement": ["A21N", "18:25", "06:10", 1], "sources": ["ibne", "ibbr"]},
+    {"key": ["FOR", "MAD", "IB", "IB150", "127"], "previous": null, "replacement": ["A21N", "18:25", "06:10", 1], "sources": ["ibne", "ibbr"]},
+    {"key": ["MAD", "FOR", "IB", "IB167", "146"], "previous": ["A320", "16:30", "21:15", 0], "replacement": ["A21N", "16:30", "21:15", 0], "sources": ["ibne", "ibbr"]},
+    {"key": ["FOR", "MAD", "IB", "IB168", "146"], "previous": ["A320", "22:45", "10:35", 1], "replacement": ["A21N", "22:45", "10:35", 1], "sources": ["ibne", "ibbr"]},
+    {"key": ["MAD", "GRU", "IB", "IB267", "13567"], "previous": ["A332", "23:55", "07:00", 1], "replacement": ["A332", "23:55", "07:05", 1], "sources": ["ib267"]},
+    {"key": ["MAD", "GRU", "IB", "IB267", "24"], "previous": ["A332", "23:55", "07:00", 1], "replacement": ["A330", "23:55", "07:05", 1], "sources": ["ib267"]},
+    {"key": ["GRU", "MAD", "IB", "IB268", "12467"], "previous": null, "replacement": ["A332", "15:10", "05:30", 1], "sources": ["ib268", "ibbr"]},
+    {"key": ["GRU", "MAD", "IB", "IB268", "35"], "previous": null, "replacement": ["A330", "15:10", "05:30", 1], "sources": ["ib268", "ibbr"]},
+    {"key": ["MAD", "GIG", "IB", "IB269", "1457"], "previous": ["A332", "12:30", "18:50", 0], "replacement": ["A359", "12:30", "18:50", 0], "sources": ["ib269", "ib350"]},
+    {"key": ["GIG", "MAD", "IB", "IB270", "1457"], "previous": ["A332", "20:30", "10:15", 1], "replacement": ["A359", "20:30", "10:15", 1], "sources": ["ib270", "ib350"]},
+    {"key": ["MAD", "GRU", "IB", "IB271", "1234567"], "previous": ["A332", "10:50", "19:00", 0], "replacement": ["A330", "11:50", "19:00", 0], "sources": ["ib271"]},
+    {"key": ["GRU", "MAD", "IB", "IB272", "1234567"], "previous": null, "replacement": ["A330", "20:30", "10:50", 1], "sources": ["ib272", "ibbr"]}
+  ]
+}

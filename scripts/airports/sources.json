@@ -1,0 +1,22 @@
+{
+  "oa_airports.csv": {
+    "url": "https://raw.githubusercontent.com/davidmegginson/ourairports-data/95b6a136965ae299785e7a247a6af9e1781c65f0/airports.csv",
+    "sha256": "a65ba72b2180438ac8a54317e72b4c1c4cf2997c590735880b689882a657ea6f"
+  },
+  "oa_runways.csv": {
+    "url": "https://raw.githubusercontent.com/davidmegginson/ourairports-data/95b6a136965ae299785e7a247a6af9e1781c65f0/runways.csv",
+    "sha256": "7102703b7dc1303b502dff7e58f39aeede00962a757adf4bb65bd57bad6ebbcf"
+  },
+  "adt_airports.csv": {
+    "url": "https://raw.githubusercontent.com/mborsetti/airportsdata/2ebe87f9f98f76f6edb084ea51283b85f1b5fe0f/airportsdata/airports.csv",
+    "sha256": "023864ede0b7242459020303cda77631c5f6132b39925cede1915d0cf05b97c4"
+  },
+  "adt_macs.csv": {
+    "url": "https://raw.githubusercontent.com/mborsetti/airportsdata/2ebe87f9f98f76f6edb084ea51283b85f1b5fe0f/airportsdata/iata_macs.csv",
+    "sha256": "3f3d59ab416f750e2ffde19d5ccf237862a7ef946e6596859253da2ecd3e2a8f"
+  },
+  "faa_airports.zip": {
+    "url": "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+    "sha256": "eef99c93e896073f2f8634232346de44ff833cc0a5113ca89cae15daab5a854b"
+  }
+}

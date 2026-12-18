@@ -1,0 +1,120 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "mahan": {
+      "title": "Mahan Air · Winter 2026/27 China passenger schedule",
+      "url": "https://www.sina.cn/news/detail/5354567341965740.html"
+    },
+    "gz": {
+      "title": "Guangzhou · 2026-10-28 · Mahan Air frequencies",
+      "url": "https://www.eguangzhou.gov.cn/gzservice/content/post_46127.html"
+    },
+    "pek": {
+      "title": "FlightsFrom · PEK · 14–20 Dec 2026",
+      "url": "https://www.flightsfrom.com/PEK/departures?departureDate=2026-12-15"
+    },
+    "can": {
+      "title": "FlightsFrom · CAN · 14–20 Dec 2026",
+      "url": "https://www.flightsfrom.com/CAN/departures?departureDate=2026-12-14"
+    },
+    "ika": {
+      "title": "FlightsFrom · IKA · 14–20 Dec 2026",
+      "url": "https://www.flightsfrom.com/IKA/departures?departureDate=2026-12-14"
+    },
+    "W578": {
+      "title": "Flight.info · W578 · PEK–IKA",
+      "url": "https://www.flight.info/W578"
+    },
+    "W578-15": {
+      "title": "FlightStats · W578 · 15 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/W5/78?date=15&flightId=1425200258&month=12&year=2026"
+    },
+    "W579": {
+      "title": "Flight.info · W579 · IKA–PEK",
+      "url": "https://www.flight.info/W579"
+    },
+    "W579-18": {
+      "title": "FlightStats · W579 · 18 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/W5/79?date=18&flightId=1425700878&month=12&year=2026"
+    },
+    "W580": {
+      "title": "Flight.info · W580 · CAN–IKA",
+      "url": "https://www.flight.info/W580"
+    },
+    "W580-18": {
+      "title": "FlightStats · W580 · 18 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/W5/80?date=18&flightId=1425700886&month=12&year=2026"
+    },
+    "W581": {
+      "title": "FlightStats · W581 · IKA–CAN",
+      "url": "https://www.flightstats.com/v2/flight-tracker/W5/081"
+    },
+    "W581-15": {
+      "title": "FlightStats · W581 · 15 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/W5/81?date=15&flightId=1425200240&month=12&year=2026"
+    },
+    "W581-17": {
+      "title": "FlightStats · W581 · 17 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/W5/81?date=17&flightId=1425529098&month=12&year=2026"
+    },
+    "W590": {
+      "title": "Flight.info · W590 · CAN–IKA",
+      "url": "https://www.flight.info/W590"
+    },
+    "W590-17": {
+      "title": "FlightStats · W590 · 17 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/W5/90?date=17&flightId=1425529106&month=12&year=2026"
+    },
+    "W591": {
+      "title": "Flight.info · W591 · IKA–CAN",
+      "url": "https://www.flight.info/W591"
+    },
+    "W591-16": {
+      "title": "Flightradar24 · W591 · Scheduled times and equipment",
+      "url": "https://www.flightradar24.com/data/flights/w591/schedules/5901673717"
+    }
+  },
+  "routes": [
+    {
+      "from": "PEK",
+      "to": "IKA",
+      "complete": true,
+      "sources": ["mahan", "gz", "pek", "W578", "W578-15"],
+      "flights": [
+        {"airline":"W5","number":"W578","days":"2","type":"A346","departs":"00:40","arrives":"06:40","arrivalDay":0},
+        {"airline":"W5","number":"W578","days":"47","type":"A346","departs":"01:05","arrives":"07:05","arrivalDay":0}
+      ]
+    },
+    {
+      "from": "IKA",
+      "to": "PEK",
+      "complete": true,
+      "sources": ["mahan", "gz", "ika", "W579", "W579-18"],
+      "flights": [
+        {"airline":"W5","number":"W579","days":"257","type":"A346","departs":"19:00","arrives":"08:30","arrivalDay":1}
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "IKA",
+      "complete": true,
+      "sources": ["mahan", "gz", "can", "W580", "W590", "W580-18", "W590-17"],
+      "flights": [
+        {"airline":"W5","number":"W580","days":"356","type":"B772","departs":"23:30","arrives":"04:30","arrivalDay":1,"sources":["W580","W580-18"]},
+        {"airline":"W5","number":"W590","days":"12","type":"B772","departs":"23:55","arrives":"04:40","arrivalDay":1,"sources":["W590"]},
+        {"airline":"W5","number":"W590","days":"47","type":"A346","departs":"23:55","arrives":"04:40","arrivalDay":1,"sources":["W590","W590-17"]}
+      ]
+    },
+    {
+      "from": "IKA",
+      "to": "CAN",
+      "complete": true,
+      "sources": ["mahan", "gz", "ika", "W581", "W591", "W581-15", "W581-17", "W591-16"],
+      "flights": [
+        {"airline":"W5","number":"W591","days":"17","type":"B772","departs":"20:20","arrives":"07:55","arrivalDay":1,"sources":["W591","W591-16"]},
+        {"airline":"W5","number":"W591","days":"36","type":"A346","departs":"20:20","arrives":"07:55","arrivalDay":1,"sources":["W591","W591-16"]},
+        {"airline":"W5","number":"W581","days":"245","type":"B772","departs":"21:15","arrives":"08:50","arrivalDay":1,"sources":["W581","W581-15","W581-17"]}
+      ]
+    }
+  ]
+}

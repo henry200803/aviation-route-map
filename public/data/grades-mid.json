@@ -1,0 +1,1127 @@
+{
+  "BAH": {
+    "plannedGrade": "4F",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "12R",
+        "category": "NPA"
+      },
+      {
+        "end": "30L",
+        "category": "NPA"
+      },
+      {
+        "end": "12L",
+        "category": "PA1"
+      },
+      {
+        "end": "30R",
+        "category": "PA1"
+      }
+    ]
+  },
+  "ASW": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "17",
+        "category": "NPA"
+      },
+      {
+        "end": "35",
+        "category": "PA1"
+      }
+    ]
+  },
+  "CAI": {
+    "plannedGrade": "4F",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "05L",
+        "category": "PA1"
+      },
+      {
+        "end": "23R",
+        "category": "PA1"
+      },
+      {
+        "end": "05C",
+        "category": "PA2"
+      },
+      {
+        "end": "23C",
+        "category": "PA2"
+      },
+      {
+        "end": "05R",
+        "category": "PA2"
+      },
+      {
+        "end": "23L",
+        "category": "PA2"
+      }
+    ]
+  },
+  "HRG": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "16L",
+        "category": "NPA"
+      },
+      {
+        "end": "34R",
+        "category": "PA1"
+      },
+      {
+        "end": "16R",
+        "category": "NPA"
+      },
+      {
+        "end": "34L",
+        "category": "NPA"
+      }
+    ]
+  },
+  "LXR": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "02",
+        "category": "PA1"
+      },
+      {
+        "end": "20",
+        "category": "PA1"
+      }
+    ]
+  },
+  "RMF": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "15",
+        "category": "NPA"
+      },
+      {
+        "end": "33",
+        "category": "NPA"
+      }
+    ]
+  },
+  "SSH": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "04L",
+        "category": "PA1"
+      },
+      {
+        "end": "22R",
+        "category": "NPA"
+      },
+      {
+        "end": "04R",
+        "category": "NPA"
+      },
+      {
+        "end": "22L",
+        "category": "NPA"
+      }
+    ]
+  },
+  "BND": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "03R",
+        "category": "NPA"
+      },
+      {
+        "end": "21L",
+        "category": "PA1"
+      },
+      {
+        "end": "03L",
+        "category": "NINST"
+      },
+      {
+        "end": "21R",
+        "category": "NINST"
+      }
+    ]
+  },
+  "IFN": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MHD": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "13L",
+        "category": "NPA"
+      },
+      {
+        "end": "31R",
+        "category": "PA1"
+      },
+      {
+        "end": "13R",
+        "category": "NPA"
+      },
+      {
+        "end": "31L",
+        "category": "NPA"
+      }
+    ]
+  },
+  "SYZ": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "11R",
+        "category": "NINST"
+      },
+      {
+        "end": "29L",
+        "category": "PA1"
+      },
+      {
+        "end": "11L",
+        "category": "NINST"
+      },
+      {
+        "end": "29R",
+        "category": "NPA"
+      }
+    ]
+  },
+  "TBZ": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "12L",
+        "category": "NPA"
+      },
+      {
+        "end": "30R",
+        "category": "PA1"
+      },
+      {
+        "end": "12R",
+        "category": "NINST"
+      },
+      {
+        "end": "30L",
+        "category": "NINST"
+      }
+    ]
+  },
+  "IKA": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "11L",
+        "category": "NPA"
+      },
+      {
+        "end": "29R",
+        "category": "PA2"
+      }
+    ]
+  },
+  "THR": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "11R",
+        "category": "NPA"
+      },
+      {
+        "end": "29L",
+        "category": "PA1"
+      },
+      {
+        "end": "11L",
+        "category": "NPA"
+      },
+      {
+        "end": "29R",
+        "category": "NPA"
+      }
+    ]
+  },
+  "AZD": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "13",
+        "category": "NPA"
+      },
+      {
+        "end": "31",
+        "category": "PA1"
+      }
+    ]
+  },
+  "ZAH": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NJF": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BGW": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BSR": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "14",
+        "category": "NINST"
+      },
+      {
+        "end": "32",
+        "category": "PA2"
+      }
+    ]
+  },
+  "EBL": {
+    "plannedGrade": "4C",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ADJ": {
+    "plannedGrade": "4C",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "06",
+        "category": "NPA"
+      },
+      {
+        "end": "24",
+        "category": "PA1"
+      }
+    ]
+  },
+  "AMM": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "08R",
+        "category": "NPA"
+      },
+      {
+        "end": "26L",
+        "category": "PA2"
+      },
+      {
+        "end": "08L",
+        "category": "PA2"
+      },
+      {
+        "end": "26R",
+        "category": "PA2"
+      }
+    ]
+  },
+  "AQJ": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "01",
+        "category": "PA1"
+      },
+      {
+        "end": "19",
+        "category": "PA1"
+      }
+    ]
+  },
+  "BEY": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "03",
+        "category": "PA1"
+      },
+      {
+        "end": "21",
+        "category": "PA1"
+      },
+      {
+        "end": "16",
+        "category": "PA1"
+      },
+      {
+        "end": "34",
+        "category": "NINST"
+      },
+      {
+        "end": "17",
+        "category": "PA1"
+      },
+      {
+        "end": "35",
+        "category": "NINST"
+      }
+    ]
+  },
+  "BEN": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "15L",
+        "category": "PA1"
+      },
+      {
+        "end": "33R",
+        "category": "NPA"
+      },
+      {
+        "end": "15R",
+        "category": "NPA"
+      },
+      {
+        "end": "33L",
+        "category": "PA1"
+      }
+    ]
+  },
+  "SEB": {
+    "plannedGrade": "4C",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MCT": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "SLL": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "07",
+        "category": "NPA"
+      },
+      {
+        "end": "25",
+        "category": "PA1"
+      }
+    ]
+  },
+  "DOH": {
+    "plannedGrade": "4F",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "16L",
+        "category": "PA3"
+      },
+      {
+        "end": "34R",
+        "category": "PA3"
+      },
+      {
+        "end": "16R",
+        "category": "PA3"
+      },
+      {
+        "end": "34L",
+        "category": "PA3"
+      }
+    ]
+  },
+  "DMM": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "16L",
+        "category": "PA2"
+      },
+      {
+        "end": "34R",
+        "category": "PA2"
+      },
+      {
+        "end": "16R",
+        "category": "PA2"
+      },
+      {
+        "end": "34L",
+        "category": "PA2"
+      }
+    ]
+  },
+  "JED": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "16R",
+        "category": "PA2"
+      },
+      {
+        "end": "34L",
+        "category": "PA2"
+      },
+      {
+        "end": "16C",
+        "category": "PA2"
+      },
+      {
+        "end": "34C",
+        "category": "PA2"
+      },
+      {
+        "end": "16L",
+        "category": "PA1"
+      },
+      {
+        "end": "34R",
+        "category": "PA1"
+      }
+    ]
+  },
+  "MED": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "17",
+        "category": "PA1"
+      },
+      {
+        "end": "35",
+        "category": "PA1"
+      },
+      {
+        "end": "18",
+        "category": "NPA"
+      },
+      {
+        "end": "36",
+        "category": "PA1"
+      }
+    ]
+  },
+  "RUH": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "15L",
+        "category": "PA1"
+      },
+      {
+        "end": "33R",
+        "category": "PA1"
+      },
+      {
+        "end": "15R",
+        "category": "PA1"
+      },
+      {
+        "end": "33L",
+        "category": "PA1"
+      }
+    ]
+  },
+  "EBD": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "01",
+        "category": "NPA"
+      },
+      {
+        "end": "19",
+        "category": "NPA"
+      }
+    ]
+  },
+  "UYL": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "04",
+        "category": "NPA"
+      },
+      {
+        "end": "22",
+        "category": "NPA"
+      }
+    ]
+  },
+  "PZU": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "ALP": {
+    "plannedGrade": "4D",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "09",
+        "category": "PA2"
+      },
+      {
+        "end": "27",
+        "category": "PA2"
+      }
+    ]
+  },
+  "DAM": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "05R",
+        "category": "PA2"
+      },
+      {
+        "end": "23L",
+        "category": "PA2"
+      }
+    ]
+  },
+  "AUH": {
+    "plannedGrade": "4F",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "13R",
+        "category": "PA1"
+      },
+      {
+        "end": "31L",
+        "category": "PA3"
+      },
+      {
+        "end": "13L",
+        "category": "PA3"
+      },
+      {
+        "end": "31R",
+        "category": "PA3"
+      }
+    ]
+  },
+  "AAN": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "01",
+        "category": "PA1"
+      },
+      {
+        "end": "19",
+        "category": "NPA"
+      }
+    ]
+  },
+  "DWC": {
+    "plannedGrade": "4F",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "12",
+        "category": "PA3"
+      },
+      {
+        "end": "30",
+        "category": "PA3"
+      }
+    ]
+  },
+  "DXB": {
+    "plannedGrade": "4F",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "12L",
+        "category": "PA3"
+      },
+      {
+        "end": "30R",
+        "category": "PA3"
+      },
+      {
+        "end": "12R",
+        "category": "PA3"
+      },
+      {
+        "end": "30L",
+        "category": "PA3"
+      }
+    ]
+  },
+  "FJR": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "11",
+        "category": "NPA"
+      },
+      {
+        "end": "29",
+        "category": "PA1"
+      }
+    ]
+  },
+  "RKT": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "16",
+        "category": "NPA"
+      },
+      {
+        "end": "34",
+        "category": "PA1"
+      }
+    ]
+  },
+  "SHJ": {
+    "plannedGrade": "4F",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "12",
+        "category": "PA2"
+      },
+      {
+        "end": "30",
+        "category": "PA2"
+      }
+    ]
+  },
+  "ADE": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "08",
+        "category": "NPA"
+      },
+      {
+        "end": "26",
+        "category": "PA1"
+      }
+    ]
+  },
+  "RIY": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "06",
+        "category": "NPA"
+      },
+      {
+        "end": "24",
+        "category": "NPA"
+      }
+    ]
+  },
+  "SAH": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "18",
+        "category": "PA1"
+      },
+      {
+        "end": "36",
+        "category": "NPA"
+      }
+    ]
+  },
+  "TAI": {
+    "plannedGrade": "4E",
+    "system": "ICAO MID ANP Vol II AOP II-1 (planning requirements)",
+    "sources": [
+      {
+        "title": "ICAO MID ANP Volume II, Table AOP II-1 (August 2017), reproduced in MIDAMC STG/11-WP/3",
+        "url": "https://www.icao.int/sites/default/files/MID/MeetingDocs/2026/MIDAMC%20Workshop%20%26%20MIDAMC%20STG%2011/%20MIDAMC%20STG%2011%20-%20Documentation/WP3.pdf"
+      }
+    ],
+    "verified": "2026-12-18",
+    "plannedApproaches": [
+      {
+        "end": "01",
+        "category": "NPA"
+      },
+      {
+        "end": "19",
+        "category": "NPA"
+      }
+    ]
+  }
+}

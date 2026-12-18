@@ -1,0 +1,612 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "siros": {
+      "title": "ANAC · SIROS · 2026-12-14",
+      "url": "https://siros.anac.gov.br/siros/registros/voos/serie/2026/"
+    },
+    "yyz-gru-eze": {
+      "title": "Air Canada · Toronto ↔ Buenos Aires",
+      "url": "https://www.aircanada.com/en-ca/flights-from-toronto-to-buenos-aires-ar"
+    },
+    "check-AC90": {
+      "title": "FlyTeam · AC90 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/AC90"
+    },
+    "check-AC91": {
+      "title": "FlyTeam · AC91 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/AC91"
+    },
+    "lhr-gig-eze": {
+      "title": "British Airways · Buenos Aires via Rio de Janeiro until summer 2027",
+      "url": "https://mediacentre.britishairways.com/news/17092026/british-airways-strengthens-its-latin-america-network-with-new-daily-non-stop-service-to-buenos-aires"
+    },
+    "check-BA249": {
+      "title": "FlyTeam · BA249 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/BA249"
+    },
+    "check-BA248": {
+      "title": "FlyTeam · BA248 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/BA248"
+    },
+    "dxb-gig-eze": {
+      "title": "Emirates · Dubai ↔ Buenos Aires",
+      "url": "https://www.emirates.com/ae/english/destinations/dxb/eze/flights-from-dubai-to-buenos-aires/"
+    },
+    "check-EK247": {
+      "title": "FlyTeam · EK247 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/EK247"
+    },
+    "check-EK248": {
+      "title": "FlyTeam · EK248 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/EK248"
+    },
+    "add-gru-eze": {
+      "title": "Ethiopian Airlines · Buenos Aires via São Paulo",
+      "url": "https://corporate.ethiopianairlines.com/Press-release-open-page/ethiopian-to-link-buenos-aires-with-africa-6th-gateway-to-the-americas-addis-ababa-november-8-2017"
+    },
+    "check-ET506": {
+      "title": "FlyTeam · ET506 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/ET506"
+    },
+    "review-ET506": {
+      "title": "FlightStats · ET506 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/ET/506?date=18&flightId=1425640772&month=12&year=2026"
+    },
+    "check-ET507": {
+      "title": "FlyTeam · ET507 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/ET507"
+    },
+    "review-ET507": {
+      "title": "FlightStats · ET507 · 2026-12-17",
+      "url": "https://www.flightstats.com/v2/flight-tracker/ET/507?date=17&flightId=1425472259&month=12&year=2026"
+    },
+    "scl-gru-mad": {
+      "title": "LATAM · Santiago ↔ Madrid",
+      "url": "https://www.latamairlines.com/cl/es/destinos/espana/vuelos-desde-santiago-a-madrid"
+    },
+    "check-LA714": {
+      "title": "FlyTeam · LA714 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/LA714"
+    },
+    "check-LA709": {
+      "title": "FlyTeam · LA709 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/LA709"
+    },
+    "zrh-gru-eze": {
+      "title": "SWISS · Zurich ↔ Buenos Aires",
+      "url": "https://www.swiss.com/lhg/ar/en/o-d/cy-cy/zurich-buenos-aires"
+    },
+    "check-LX92": {
+      "title": "FlyTeam · LX92 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/LX92"
+    },
+    "review-LX92": {
+      "title": "FlightStats · LX92 · 2026-12-15",
+      "url": "https://www.flightstats.com/v2/flight-tracker/LX/92?date=15&flightId=1425169871&month=12&year=2026"
+    },
+    "check-LX93": {
+      "title": "FlyTeam · LX93 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/LX93"
+    },
+    "review-LX93": {
+      "title": "FlightStats · LX93 · 2026-12-16",
+      "url": "https://www.flightstats.com/v2/flight-tracker/LX/93?date=16&flightId=1425334516&month=12&year=2026"
+    },
+    "ist-gru-eze": {
+      "title": "Turkish Airlines · Istanbul ↔ Buenos Aires",
+      "url": "https://www.turkishairlines.com/en/flights-from-istanbul-to-buenos-aires"
+    },
+    "check-TK15": {
+      "title": "FlyTeam · TK15 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/TK15"
+    },
+    "review-TK15": {
+      "title": "FlightStats · TK15 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/TK/15?date=18&flightId=1425685270&month=12&year=2026"
+    },
+    "check-TK16": {
+      "title": "FlyTeam · TK16 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/TK16"
+    },
+    "ist-gru-scl": {
+      "title": "Turkish Airlines · Santiago via São Paulo",
+      "url": "https://www.turkishairlines.com/en-ro/press-room/news-press-release/turkish-airlines-takes-off-to-santiagocom-chilecom-marking-its-26th-destination-in-the-americas/"
+    },
+    "check-TK215": {
+      "title": "FlyTeam · TK215 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/TK215"
+    },
+    "check-TK216": {
+      "title": "FlyTeam · TK216 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/TK216"
+    },
+    "lis-bel-mao": {
+      "title": "TAP Air Portugal · Lisbon ↔ Manaus",
+      "url": "https://www.flytap.com/en_pt/flights-from-lisbon-to-manaus"
+    },
+    "check-TP51": {
+      "title": "FlyTeam · TP51 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/TP51"
+    },
+    "check-TP52": {
+      "title": "FlyTeam · TP52 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/TP52"
+    }
+  },
+  "routes": [
+    {
+      "from": "YYZ",
+      "to": "EZE",
+      "complete": false,
+      "sources": [
+        "siros",
+        "yyz-gru-eze",
+        "check-AC90"
+      ],
+      "flights": [
+        {
+          "airline": "AC",
+          "number": "AC90",
+          "via": [
+            "GRU"
+          ],
+          "days": "24567",
+          "type": "B789",
+          "departs": "22:35",
+          "arrives": "15:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "EZE",
+      "to": "YYZ",
+      "complete": false,
+      "sources": [
+        "siros",
+        "yyz-gru-eze",
+        "check-AC91"
+      ],
+      "flights": [
+        {
+          "airline": "AC",
+          "number": "AC91",
+          "via": [
+            "GRU"
+          ],
+          "days": "13567",
+          "type": "B789",
+          "departs": "16:45",
+          "arrives": "05:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "LHR",
+      "to": "EZE",
+      "complete": false,
+      "sources": [
+        "siros",
+        "lhr-gig-eze",
+        "check-BA249"
+      ],
+      "flights": [
+        {
+          "airline": "BA",
+          "number": "BA249",
+          "via": [
+            "GIG"
+          ],
+          "days": "1234567",
+          "type": "B772",
+          "departs": "22:00",
+          "arrives": "11:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "EZE",
+      "to": "LHR",
+      "complete": false,
+      "sources": [
+        "siros",
+        "lhr-gig-eze",
+        "check-BA248"
+      ],
+      "flights": [
+        {
+          "airline": "BA",
+          "number": "BA248",
+          "via": [
+            "GIG"
+          ],
+          "days": "1234567",
+          "type": "B772",
+          "departs": "13:35",
+          "arrives": "08:20",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "DXB",
+      "to": "EZE",
+      "complete": false,
+      "sources": [
+        "siros",
+        "dxb-gig-eze",
+        "check-EK247"
+      ],
+      "flights": [
+        {
+          "airline": "EK",
+          "number": "EK247",
+          "via": [
+            "GIG"
+          ],
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "08:05",
+          "arrives": "21:10",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "EZE",
+      "to": "DXB",
+      "complete": false,
+      "sources": [
+        "siros",
+        "dxb-gig-eze",
+        "check-EK248"
+      ],
+      "flights": [
+        {
+          "airline": "EK",
+          "number": "EK248",
+          "via": [
+            "GIG"
+          ],
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "23:00",
+          "arrives": "00:35",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "ADD",
+      "to": "EZE",
+      "complete": false,
+      "sources": [
+        "siros",
+        "add-gru-eze",
+        "check-ET506",
+        "review-ET506"
+      ],
+      "flights": [
+        {
+          "airline": "ET",
+          "number": "ET506",
+          "via": [
+            "GRU"
+          ],
+          "days": "1234567",
+          "type": "B77L",
+          "departs": "09:40",
+          "arrives": "19:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "EZE",
+      "to": "ADD",
+      "complete": false,
+      "sources": [
+        "siros",
+        "add-gru-eze",
+        "check-ET507",
+        "review-ET507"
+      ],
+      "flights": [
+        {
+          "airline": "ET",
+          "number": "ET507",
+          "via": [
+            "GRU"
+          ],
+          "days": "1234567",
+          "type": "B77L",
+          "departs": "21:30",
+          "arrives": "19:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SCL",
+      "to": "MAD",
+      "complete": false,
+      "sources": [
+        "siros",
+        "scl-gru-mad",
+        "check-LA714"
+      ],
+      "flights": [
+        {
+          "airline": "LA",
+          "number": "LA714",
+          "via": [
+            "GRU"
+          ],
+          "days": "146",
+          "type": "B789",
+          "departs": "16:40",
+          "arrives": "13:35",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "MAD",
+      "to": "SCL",
+      "complete": false,
+      "sources": [
+        "siros",
+        "scl-gru-mad",
+        "check-LA709"
+      ],
+      "flights": [
+        {
+          "airline": "LA",
+          "number": "LA709",
+          "via": [
+            "GRU"
+          ],
+          "days": "7",
+          "type": "B789",
+          "departs": "22:45",
+          "arrives": "11:15",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "LA",
+          "number": "LA709",
+          "via": [
+            "GRU"
+          ],
+          "days": "25",
+          "type": "B789",
+          "departs": "22:45",
+          "arrives": "11:20",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "ZRH",
+      "to": "EZE",
+      "complete": false,
+      "sources": [
+        "siros",
+        "zrh-gru-eze",
+        "check-LX92",
+        "review-LX92"
+      ],
+      "flights": [
+        {
+          "airline": "LX",
+          "number": "LX92",
+          "via": [
+            "GRU"
+          ],
+          "days": "25",
+          "type": "B77W",
+          "departs": "22:35",
+          "arrives": "11:50",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "EZE",
+      "to": "ZRH",
+      "complete": false,
+      "sources": [
+        "siros",
+        "zrh-gru-eze",
+        "check-LX93",
+        "review-LX93"
+      ],
+      "flights": [
+        {
+          "airline": "LX",
+          "number": "LX93",
+          "via": [
+            "GRU"
+          ],
+          "days": "36",
+          "type": "B77W",
+          "departs": "14:40",
+          "arrives": "10:40",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "IST",
+      "to": "EZE",
+      "complete": false,
+      "sources": [
+        "siros",
+        "ist-gru-eze",
+        "check-TK15",
+        "review-TK15"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK15",
+          "via": [
+            "GRU"
+          ],
+          "days": "1234567",
+          "type": "A359",
+          "departs": "09:55",
+          "arrives": "22:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "EZE",
+      "to": "IST",
+      "complete": false,
+      "sources": [
+        "siros",
+        "ist-gru-eze",
+        "check-TK16"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK16",
+          "via": [
+            "GRU"
+          ],
+          "days": "1234567",
+          "type": "A359",
+          "departs": "23:55",
+          "arrives": "22:35",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "IST",
+      "to": "SCL",
+      "complete": false,
+      "sources": [
+        "siros",
+        "ist-gru-scl",
+        "check-TK215"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK215",
+          "via": [
+            "GRU"
+          ],
+          "days": "1234567",
+          "type": "A359",
+          "departs": "20:35",
+          "arrives": "10:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SCL",
+      "to": "IST",
+      "complete": false,
+      "sources": [
+        "siros",
+        "ist-gru-scl",
+        "check-TK216"
+      ],
+      "flights": [
+        {
+          "airline": "TK",
+          "number": "TK216",
+          "via": [
+            "GRU"
+          ],
+          "days": "1234567",
+          "type": "A359",
+          "departs": "11:45",
+          "arrives": "11:45",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "LIS",
+      "to": "MAO",
+      "complete": false,
+      "sources": [
+        "siros",
+        "lis-bel-mao",
+        "check-TP51"
+      ],
+      "flights": [
+        {
+          "airline": "TP",
+          "number": "TP51",
+          "via": [
+            "BEL"
+          ],
+          "days": "35",
+          "type": "A21N",
+          "departs": "10:25",
+          "arrives": "18:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "TP",
+          "number": "TP51",
+          "via": [
+            "BEL"
+          ],
+          "days": "1",
+          "type": "A21N",
+          "departs": "10:30",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "MAO",
+      "to": "LIS",
+      "complete": false,
+      "sources": [
+        "siros",
+        "lis-bel-mao",
+        "check-TP52"
+      ],
+      "flights": [
+        {
+          "airline": "TP",
+          "number": "TP52",
+          "via": [
+            "BEL"
+          ],
+          "days": "35",
+          "type": "A21N",
+          "departs": "19:50",
+          "arrives": "11:10",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "TP",
+          "number": "TP52",
+          "via": [
+            "BEL"
+          ],
+          "days": "1",
+          "type": "A21N",
+          "departs": "19:55",
+          "arrives": "11:15",
+          "arrivalDay": 1
+        }
+      ]
+    }
+  ]
+}

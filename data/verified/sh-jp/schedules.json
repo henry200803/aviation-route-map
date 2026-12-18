@@ -1,0 +1,1704 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "jl": {
+      "title": "JAL · East Asia, winter 2026/27",
+      "url": "https://www.jal.co.jp/jp/ja/info/2026/inter/east-asia/second/"
+    },
+    "jlFleet": {
+      "title": "JAL Group · Fleet",
+      "url": "https://www.jal.com/ja-jp/about/air/aircraft.html"
+    },
+    "jlLcc": {
+      "title": "JAL Group · SPRING JAPAN fleet",
+      "url": "https://www.jal.com/en/fly-lcc/"
+    },
+    "jl81": {
+      "title": "JA736J · JL81 & JL82, 16 Dec",
+      "url": "https://www.flightradar24.com/data/aircraft/ja736j"
+    },
+    "jl876": {
+      "title": "Flight.info · JL876",
+      "url": "https://www.flight.info/JL876"
+    },
+    "nh": {
+      "title": "ANA · Passenger services in December 2026 (PAX only)",
+      "url": "https://www.anacargo.jp/en/news/upload/2026/1116/2f0f21ec223aa4c63f39995b987e2b68a4be445f.pdf#page=5"
+    },
+    "nh968": {
+      "title": "NH968 · 20 Dec equipment",
+      "url": "https://data.flightradar24.com/data/flights/nh968"
+    },
+    "mm": {
+      "title": "Peach · International, winter 2026/27",
+      "url": "https://www.flypeach.com/application/files/7617/9245/8563/20261021_W26_20261025-20270327_int_EN.pdf"
+    },
+    "ij": {
+      "title": "SPRING JAPAN · Operating dates, 4 Sep 2026",
+      "url": "https://www.chu-shin.jp/static/upload/file/20260912/1789174288126497.pdf#page=1"
+    },
+    "ij2": {
+      "title": "SPRING JAPAN · Additional dates, 25 Sep 2026",
+      "url": "https://ajax.springairlines.com/style/site/img/home/2026%E5%B9%B4%E5%BA%A6%E5%86%AC%E3%83%80%E3%82%A4%E3%83%A4%E5%9B%BD%E9%9A%9B%E7%B7%9A%E3%81%AE%E8%BF%BD%E5%8A%A0%E8%B2%A9%E5%A3%B2%EF%BC%88%E6%88%90%E7%94%B0%EF%BC%8D%E5%8C%97%E4%BA%AC%E7%B7%9A%E3%80%81%E4%B8%8A%E6%B5%B7%E7%B7%9A%E3%80%81%E3%83%8F%E3%83%AB%E3%83%93%E3%83%B3%E7%B7%9A%E3%80%81%E5%A4%A9%E6%B4%A5%E7%B7%9A%EF%BC%89_20260925r.pdf#page=1"
+    },
+    "cz8309": {
+      "title": "Flight.info · CZ8309",
+      "url": "https://www.flight.info/CZ8309"
+    },
+    "cz8310": {
+      "title": "Flight.info · CZ8310",
+      "url": "https://www.flight.info/CZ8310"
+    },
+    "9c8515": {
+      "title": "Flight.info · 9C8515",
+      "url": "https://www.flight.info/9C8515"
+    },
+    "ho1385": {
+      "title": "Flight.info · HO1385",
+      "url": "https://www.flight.info/HO1385"
+    },
+    "sha-hnd": {
+      "title": "Aviability · SHA–HND",
+      "url": "https://aviability.com/zh-hans/route/sha-shanghai-hongqiao/hnd-tokyo-haneda/available-flights"
+    },
+    "hnd-sha": {
+      "title": "Aviability · HND–SHA",
+      "url": "https://aviability.com/en/route/hnd-tokyo-haneda/sha-shanghai-hongqiao/available-flights"
+    },
+    "pvg-hnd": {
+      "title": "FlightsFrom · PVG–HND",
+      "url": "https://www.flightsfrom.com/PVG-HND"
+    },
+    "pvg-nrt": {
+      "title": "ZborDirect · PVG–NRT",
+      "url": "https://zbordirect.com/en/tools/schedule/PVG/NRT"
+    },
+    "nrt-pvg": {
+      "title": "ZborDirect · NRT–PVG",
+      "url": "https://zbordirect.com/en/tools/schedule/NRT/PVG"
+    },
+    "ftSHAHND": {
+      "title": "FlyTeam · SHA–HND, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/sha_hnd/flight_schedule/2026/12"
+    },
+    "ftHNDSHA": {
+      "title": "FlyTeam · HND–SHA, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/hnd_sha/flight_schedule/2026/12"
+    },
+    "ftPVGHND": {
+      "title": "FlyTeam · PVG–HND, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/pvg_hnd/flight_schedule/2026/12"
+    },
+    "ftHNDPVG": {
+      "title": "FlyTeam · HND–PVG, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/hnd_pvg/flight_schedule/2026/12"
+    },
+    "ftPVGNRT": {
+      "title": "FlyTeam · PVG–NRT, Dec 2026",
+      "url": "https://flyteam.jp/city_route/tyo_sha/flight_schedule/2026/12"
+    },
+    "ftNRTPVG": {
+      "title": "FlyTeam · NRT–PVG, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/nrt_pvg/flight_schedule/2026/12"
+    },
+    "springFleet": {
+      "title": "Spring Airlines · Fleet, November 2026",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12762478&stockid=601021"
+    },
+    "jl891": {
+      "title": "JA829J · JL891 & JL894, 14 Dec",
+      "url": "https://www.airnavradar.com/data/registration/JA829J"
+    },
+    "nh973": {
+      "title": "FlightStats · NH973, 15 Dec",
+      "url": "https://www.flightstats.com/v2/flight-tracker/NH/973?date=15&flightId=1425174805&month=12&year=2026"
+    },
+    "nh976": {
+      "title": "Flight history · NH976",
+      "url": "https://www.flightradar24.com/data/flights/nh976"
+    },
+    "ca857": {
+      "title": "Flight history · CA857",
+      "url": "https://www.flightradar24.com/data/flights/ca857"
+    },
+    "ca858": {
+      "title": "Flight history · CA858",
+      "url": "https://www.flightradar24.com/data/flights/ca858"
+    },
+    "mu729": {
+      "title": "Flight history · MU729",
+      "url": "https://www.flightradar24.com/data/flights/mu729"
+    },
+    "ho1337": {
+      "title": "Flight history · HO1337",
+      "url": "https://www.flightradar24.com/data/flights/ho1337"
+    },
+    "9c6566": {
+      "title": "Flight history · 9C6566",
+      "url": "https://www.flightradar24.com/data/flights/9c6566"
+    },
+    "pvg-kix": {
+      "title": "ZborDirect · PVG–KIX",
+      "url": "https://zbordirect.com/en/tools/schedule/PVG/KIX"
+    },
+    "kix-pvg": {
+      "title": "ZborDirect · KIX–PVG",
+      "url": "https://zbordirect.com/en/tools/schedule/KIX/PVG"
+    },
+    "ftPVGKIX": {
+      "title": "FlyTeam · PVG–KIX, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/pvg_kix/flight_schedule"
+    },
+    "ftKIXPVG": {
+      "title": "FlyTeam · KIX–PVG, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/kix_pvg/flight_schedule/2026/12"
+    },
+    "9c": {
+      "title": "Spring Airlines · Winter operation dates (UTC+8)",
+      "url": "https://jp.ch.com/help/dom/9C/time-table"
+    },
+    "nh320": {
+      "title": "ANA · 320 / A320neo",
+      "url": "https://www.ana.co.jp/en/jp/guide/prepare/seatmap/international/a320_neo/"
+    },
+    "fuk": {
+      "title": "Fukuoka Airport · Dec 2026, pp. 2–3",
+      "url": "https://www.fukuoka-airport.jp/assets/flight/schedule/doc/12/202612_timetable_int.pdf#page=2"
+    },
+    "ngoin": {
+      "title": "Chubu Centrair Airport · International arrivals",
+      "url": "https://www.centrair.jp/flight/schedule/international-arrival-01.html"
+    },
+    "ngoout": {
+      "title": "Chubu Centrair Airport · International departures",
+      "url": "https://www.centrair.jp/flight/schedule/international-departure-01.html"
+    },
+    "mu279": {
+      "title": "Flight.info · MU279",
+      "url": "https://www.flight.info/MU279/"
+    },
+    "mu280": {
+      "title": "Flightinformation · MU280",
+      "url": "https://www.flightinformation.com/MU280-CTS-PVG"
+    },
+    "oka": {
+      "title": "Flightinformation · OKA–PVG",
+      "url": "https://www.flightinformation.com/OKA-PVG"
+    },
+    "hij": {
+      "title": "Hiroshima Airport · International suspensions, winter 2026/27",
+      "url": "https://www.hij.airport.jp/flight/diagram/?id=international"
+    },
+    "hijPDF": {
+      "title": "Hiroshima Airport · Winter timetable 2026/27",
+      "url": "https://www.hij.airport.jp/assets/files/flight/kokusai/2610/kokusai.pdf"
+    },
+    "ftPVGFUK": {
+      "title": "FlyTeam · PVG–FUK, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/pvg_fuk/flight_schedule/2026/12"
+    },
+    "ftFUKPVG": {
+      "title": "FlyTeam · FUK–PVG, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/fuk_pvg/flight_schedule/2026/12"
+    },
+    "ftPVGNGO": {
+      "title": "FlyTeam · PVG–NGO, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/pvg_ngo/flight_schedule"
+    },
+    "ftNGOPVG": {
+      "title": "FlyTeam · NGO–PVG, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/ngo_pvg/flight_schedule/2026/12"
+    },
+    "ftPVGCTS": {
+      "title": "FlyTeam · PVG–CTS, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/pvg_cts/flight_schedule/2026/12"
+    },
+    "ftCTSPVG": {
+      "title": "FlyTeam · CTS–PVG, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/cts_pvg/flight_schedule/2026/12"
+    },
+    "ftPVGOKA": {
+      "title": "FlyTeam · PVG–OKA, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/pvg_oka/flight_schedule/2026/12"
+    },
+    "ftOKAPVG": {
+      "title": "FlyTeam · OKA–PVG, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/oka_pvg/flight_schedule"
+    },
+    "ftPVGHIJ": {
+      "title": "FlyTeam · PVG–HIJ, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/pvg_hij/flight_schedule"
+    },
+    "ftHIJPVG": {
+      "title": "FlyTeam · HIJ–PVG, Dec 2026",
+      "url": "https://flyteam.jp/airline_route/hij_pvg/flight_schedule"
+    },
+    "nhPax": {
+      "title": "ANA · East Asia winter 2026/27",
+      "url": "https://cad.www.ana.co.jp/en/jp/guide/plan/airinfo/int-routeinfo/"
+    },
+    "nh967": {
+      "title": "Flight.info · NH967",
+      "url": "https://www.flight.info/NH967"
+    },
+    "gk": {
+      "title": "Jetstar Japan · Winter flights 2026/27",
+      "url": "https://files.jetstar.com/api/public/content/gk_jq_timetable_26nwint"
+    },
+    "fm821": {
+      "title": "Flight.info · FM821",
+      "url": "https://www.flight.info/FM821"
+    }
+  },
+  "routes": [
+    {
+      "from": "SHA",
+      "to": "HND",
+      "complete": true,
+      "sources": [
+        "ftSHAHND",
+        "jl",
+        "sha-hnd",
+        "nhPax"
+      ],
+      "flights": [
+        {
+          "airline": "FM",
+          "number": "FM815",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "09:00",
+          "arrives": "12:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU537",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "09:35",
+          "arrives": "13:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL82",
+          "days": "127",
+          "type": "B788",
+          "departs": "13:05",
+          "arrives": "16:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL82",
+          "days": "3456",
+          "type": "B77W",
+          "departs": "13:05",
+          "arrives": "16:50",
+          "arrivalDay": 0,
+          "sources": [
+            "jlFleet",
+            "jl81"
+          ]
+        },
+        {
+          "airline": "NH",
+          "number": "NH970",
+          "days": "1234567",
+          "type": "B78X",
+          "departs": "13:40",
+          "arrives": "17:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "HND",
+      "to": "SHA",
+      "complete": true,
+      "sources": [
+        "ftHNDSHA",
+        "jl",
+        "hnd-sha",
+        "nhPax"
+      ],
+      "flights": [
+        {
+          "airline": "JL",
+          "number": "JL81",
+          "days": "127",
+          "type": "B788",
+          "departs": "09:05",
+          "arrives": "11:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL81",
+          "days": "3456",
+          "type": "B77W",
+          "departs": "09:05",
+          "arrives": "11:45",
+          "arrivalDay": 0,
+          "sources": [
+            "jlFleet",
+            "jl81"
+          ]
+        },
+        {
+          "airline": "NH",
+          "number": "NH969",
+          "days": "1234567",
+          "type": "B78X",
+          "departs": "10:00",
+          "arrives": "12:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "FM",
+          "number": "FM816",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "13:30",
+          "arrives": "15:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU538",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "14:30",
+          "arrives": "17:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "HND",
+      "complete": true,
+      "sources": [
+        "ftPVGHND",
+        "jl",
+        "nh",
+        "mm",
+        "pvg-hnd",
+        "9c"
+      ],
+      "flights": [
+        {
+          "airline": "MM",
+          "number": "MM876",
+          "days": "1234567",
+          "type": "A20N",
+          "departs": "01:10",
+          "arrives": "04:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "NH",
+          "number": "NH968",
+          "days": "123456",
+          "type": "B763",
+          "departs": "02:35",
+          "arrives": "06:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "NH",
+          "number": "NH968",
+          "days": "7",
+          "type": "B788",
+          "departs": "02:35",
+          "arrives": "06:15",
+          "arrivalDay": 0,
+          "sources": [
+            "nh968"
+          ]
+        },
+        {
+          "airline": "NH",
+          "number": "NH972",
+          "days": "1234567",
+          "type": "B763",
+          "departs": "08:35",
+          "arrives": "12:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL80",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "10:00",
+          "arrives": "13:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "FM",
+          "number": "FM895",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "12:05",
+          "arrives": "15:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU539",
+          "days": "1234567",
+          "type": "A332",
+          "departs": "14:55",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU575",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "17:25",
+          "arrives": "20:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL86",
+          "days": "12367",
+          "type": "B788",
+          "departs": "18:30",
+          "arrives": "22:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL86",
+          "days": "45",
+          "type": "B789",
+          "departs": "18:30",
+          "arrives": "22:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C8515",
+          "days": "1357",
+          "type": "A320",
+          "departs": "21:10",
+          "arrives": "01:05",
+          "arrivalDay": 1,
+          "sources": [
+            "9c8515"
+          ]
+        },
+        {
+          "airline": "HO",
+          "number": "HO1385",
+          "days": "247",
+          "type": "B789",
+          "departs": "21:35",
+          "arrives": "01:05",
+          "arrivalDay": 1,
+          "sources": [
+            "ho1385"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "HND",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ftHNDPVG",
+        "jl",
+        "nh",
+        "mm",
+        "9c"
+      ],
+      "flights": [
+        {
+          "airline": "9C",
+          "number": "9C8516",
+          "days": "1246",
+          "type": "A320",
+          "departs": "02:00",
+          "arrives": "04:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MM",
+          "number": "MM877",
+          "days": "1234567",
+          "type": "A20N",
+          "departs": "02:10",
+          "arrives": "05:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1386",
+          "days": "135",
+          "type": "B789",
+          "departs": "02:20",
+          "arrives": "04:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU576",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "08:40",
+          "arrives": "11:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL85",
+          "days": "12367",
+          "type": "B788",
+          "departs": "14:25",
+          "arrives": "17:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL85",
+          "days": "45",
+          "type": "B789",
+          "departs": "14:25",
+          "arrives": "17:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL89",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "16:45",
+          "arrives": "19:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "FM",
+          "number": "FM896",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "17:10",
+          "arrives": "19:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "NH",
+          "number": "NH971",
+          "days": "1234567",
+          "type": "B763",
+          "departs": "18:40",
+          "arrives": "21:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU540",
+          "days": "1234567",
+          "type": "A332",
+          "departs": "20:15",
+          "arrives": "22:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "NH",
+          "number": "NH967",
+          "days": "123457",
+          "type": "B763",
+          "departs": "22:40",
+          "arrives": "01:15",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "NH",
+          "number": "NH967",
+          "days": "6",
+          "type": "B788",
+          "departs": "22:40",
+          "arrives": "01:15",
+          "arrivalDay": 1,
+          "sources": [
+            "nh967"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "NRT",
+      "complete": true,
+      "sources": [
+        "ftPVGNRT",
+        "jl",
+        "nh",
+        "ij",
+        "jlLcc",
+        "pvg-nrt",
+        "9c",
+        "gk"
+      ],
+      "flights": [
+        {
+          "airline": "GK",
+          "number": "GK36",
+          "days": "1246",
+          "type": "A320",
+          "departs": "02:20",
+          "arrives": "06:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU727",
+          "days": "567",
+          "type": "A321",
+          "departs": "08:20",
+          "arrives": "12:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1379",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "08:25",
+          "arrives": "12:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "IJ",
+          "number": "IJ6",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "08:55",
+          "arrives": "13:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU523",
+          "days": "13457",
+          "type": "A359",
+          "departs": "09:10",
+          "arrives": "12:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU523",
+          "days": "26",
+          "type": "B789",
+          "departs": "09:10",
+          "arrives": "12:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8309",
+          "days": "246",
+          "type": "A21N",
+          "departs": "09:15",
+          "arrives": "13:15",
+          "arrivalDay": 0,
+          "sources": [
+            "cz8309"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA929",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "09:40",
+          "arrives": "13:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU521",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "12:00",
+          "arrives": "15:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "NH",
+          "number": "NH920",
+          "days": "1234567",
+          "type": "B788",
+          "departs": "13:35",
+          "arrives": "17:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL876",
+          "days": "1234567",
+          "type": "B763",
+          "departs": "14:00",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "sources": [
+            "jlFleet",
+            "jl876"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA919",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "14:05",
+          "arrives": "18:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C6217",
+          "days": "1234567",
+          "type": "A320",
+          "departs": "15:00",
+          "arrives": "18:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU271",
+          "days": "1234567",
+          "type": "A321",
+          "departs": "17:10",
+          "arrives": "20:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "IJ",
+          "number": "IJ4",
+          "days": "134567",
+          "type": "B738",
+          "departs": "17:30",
+          "arrives": "21:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "NRT",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ftNRTPVG",
+        "jl",
+        "nh",
+        "ij",
+        "ij2",
+        "jlLcc",
+        "nrt-pvg",
+        "9c",
+        "gk"
+      ],
+      "flights": [
+        {
+          "airline": "JL",
+          "number": "JL873",
+          "days": "1234567",
+          "type": "B763",
+          "departs": "09:35",
+          "arrives": "12:20",
+          "arrivalDay": 0,
+          "sources": [
+            "jlFleet",
+            "jl876"
+          ]
+        },
+        {
+          "airline": "NH",
+          "number": "NH919",
+          "days": "1234567",
+          "type": "B788",
+          "departs": "09:50",
+          "arrives": "12:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU272",
+          "days": "1234567",
+          "type": "A321",
+          "departs": "10:55",
+          "arrives": "13:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU728",
+          "days": "56",
+          "type": "A321",
+          "departs": "13:00",
+          "arrives": "15:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU728",
+          "days": "7",
+          "type": "A321",
+          "departs": "13:00",
+          "arrives": "16:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1380",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "13:15",
+          "arrives": "15:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "IJ",
+          "number": "IJ3",
+          "days": "134567",
+          "type": "B738",
+          "departs": "13:45",
+          "arrives": "16:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU524",
+          "days": "13457",
+          "type": "A359",
+          "departs": "13:50",
+          "arrives": "16:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU524",
+          "days": "26",
+          "type": "B789",
+          "departs": "13:50",
+          "arrives": "16:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8310",
+          "days": "246",
+          "type": "A21N",
+          "departs": "14:20",
+          "arrives": "17:00",
+          "arrivalDay": 0,
+          "sources": [
+            "cz8310"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA930",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "15:00",
+          "arrives": "17:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU522",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "16:55",
+          "arrives": "19:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "IJ",
+          "number": "IJ5",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "19:20",
+          "arrives": "22:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA920",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "19:30",
+          "arrives": "22:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C6218",
+          "days": "1234567",
+          "type": "A320",
+          "departs": "19:40",
+          "arrives": "22:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "GK",
+          "number": "GK35",
+          "days": "1357",
+          "type": "A320",
+          "departs": "22:20",
+          "arrives": "01:10",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "KIX",
+      "complete": true,
+      "sources": [
+        "ftPVGKIX",
+        "jl",
+        "nh",
+        "mm",
+        "pvg-kix",
+        "springFleet",
+        "9c",
+        "nh320"
+      ],
+      "flights": [
+        {
+          "airline": "MM",
+          "number": "MM80",
+          "days": "1234567",
+          "type": "A20N",
+          "departs": "06:05",
+          "arrives": "09:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C6575",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "08:05",
+          "arrives": "11:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU225",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "08:55",
+          "arrives": "12:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1505",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "09:25",
+          "arrives": "12:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU515",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "10:05",
+          "arrives": "13:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C6565",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "10:45",
+          "arrives": "14:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA857",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "11:40",
+          "arrives": "15:00",
+          "arrivalDay": 0,
+          "sources": [
+            "ca857"
+          ]
+        },
+        {
+          "airline": "NH",
+          "number": "NH974",
+          "days": "1256",
+          "type": "A20N",
+          "departs": "12:00",
+          "arrives": "15:15",
+          "arrivalDay": 0,
+          "sources": [
+            "nh973",
+            "nh976"
+          ]
+        },
+        {
+          "airline": "JL",
+          "number": "JL894",
+          "days": "234567",
+          "type": "B788",
+          "departs": "13:25",
+          "arrives": "16:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "FM",
+          "number": "FM821",
+          "days": "134567",
+          "type": "B789",
+          "departs": "14:55",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "sources": [
+            "fm821"
+          ]
+        },
+        {
+          "airline": "FM",
+          "number": "FM821",
+          "days": "2",
+          "type": "B738",
+          "departs": "14:55",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "sources": [
+            "fm821"
+          ]
+        },
+        {
+          "airline": "9C",
+          "number": "9C6581",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "15:15",
+          "arrives": "18:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL894",
+          "days": "1",
+          "type": "B788",
+          "departs": "16:10",
+          "arrives": "19:30",
+          "arrivalDay": 0,
+          "sources": [
+            "jl891"
+          ]
+        },
+        {
+          "airline": "HO",
+          "number": "HO1337",
+          "days": "1246",
+          "type": "B789",
+          "departs": "17:40",
+          "arrives": "20:40",
+          "arrivalDay": 0,
+          "sources": [
+            "ho1337"
+          ]
+        },
+        {
+          "airline": "HO",
+          "number": "HO1337",
+          "days": "357",
+          "type": "B789",
+          "departs": "17:50",
+          "arrives": "20:55",
+          "arrivalDay": 0,
+          "sources": [
+            "ho1337"
+          ]
+        },
+        {
+          "airline": "MU",
+          "number": "MU729",
+          "days": "12567",
+          "type": "A332",
+          "departs": "18:10",
+          "arrives": "21:15",
+          "arrivalDay": 0,
+          "sources": [
+            "mu729"
+          ]
+        },
+        {
+          "airline": "MU",
+          "number": "MU729",
+          "days": "34",
+          "type": "A333",
+          "departs": "18:10",
+          "arrives": "21:15",
+          "arrivalDay": 0,
+          "sources": [
+            "mu729"
+          ]
+        },
+        {
+          "airline": "NH",
+          "number": "NH976",
+          "days": "1256",
+          "type": "A20N",
+          "departs": "19:05",
+          "arrives": "22:00",
+          "arrivalDay": 0,
+          "sources": [
+            "nh976"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "KIX",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ftKIXPVG",
+        "jl",
+        "nh",
+        "mm",
+        "kix-pvg",
+        "springFleet",
+        "9c",
+        "nh320"
+      ],
+      "flights": [
+        {
+          "airline": "NH",
+          "number": "NH973",
+          "days": "1256",
+          "type": "A20N",
+          "departs": "09:00",
+          "arrives": "11:00",
+          "arrivalDay": 0,
+          "sources": [
+            "nh973"
+          ]
+        },
+        {
+          "airline": "MU",
+          "number": "MU730",
+          "days": "1237",
+          "type": "A332",
+          "departs": "09:20",
+          "arrives": "11:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU730",
+          "days": "45",
+          "type": "A333",
+          "departs": "09:20",
+          "arrives": "11:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU730",
+          "days": "6",
+          "type": "A332",
+          "departs": "09:20",
+          "arrives": "10:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL891",
+          "days": "234567",
+          "type": "B788",
+          "departs": "10:15",
+          "arrives": "12:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C6576",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "12:20",
+          "arrives": "14:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "JL",
+          "number": "JL891",
+          "days": "1",
+          "type": "B788",
+          "departs": "13:00",
+          "arrives": "14:50",
+          "arrivalDay": 0,
+          "sources": [
+            "jl891"
+          ]
+        },
+        {
+          "airline": "MU",
+          "number": "MU226",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "13:10",
+          "arrives": "15:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1506",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "13:45",
+          "arrives": "15:15",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU516",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "14:20",
+          "arrives": "16:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C6566",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "15:00",
+          "arrives": "16:45",
+          "arrivalDay": 0,
+          "sources": [
+            "9c6566"
+          ]
+        },
+        {
+          "airline": "NH",
+          "number": "NH975",
+          "days": "1256",
+          "type": "A20N",
+          "departs": "16:05",
+          "arrives": "17:55",
+          "arrivalDay": 0,
+          "sources": [
+            "nh973",
+            "nh976"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA858",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "16:30",
+          "arrives": "18:20",
+          "arrivalDay": 0,
+          "sources": [
+            "ca858"
+          ]
+        },
+        {
+          "airline": "FM",
+          "number": "FM822",
+          "days": "134567",
+          "type": "B789",
+          "departs": "19:00",
+          "arrives": "20:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "FM",
+          "number": "FM822",
+          "days": "2",
+          "type": "B738",
+          "departs": "19:00",
+          "arrives": "20:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C6582",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "19:30",
+          "arrives": "21:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1338",
+          "days": "1246",
+          "type": "B789",
+          "departs": "21:55",
+          "arrives": "23:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1338",
+          "days": "357",
+          "type": "B789",
+          "departs": "22:10",
+          "arrives": "23:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MM",
+          "number": "MM79",
+          "days": "1234567",
+          "type": "A20N",
+          "departs": "22:25",
+          "arrives": "00:20",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "FUK",
+      "complete": true,
+      "sources": [
+        "ftPVGFUK",
+        "fuk",
+        "9c"
+      ],
+      "flights": [
+        {
+          "airline": "9C",
+          "number": "9C6609",
+          "days": "135",
+          "type": "A320",
+          "departs": "08:00",
+          "arrives": "10:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU517",
+          "days": "1234567",
+          "type": "A321",
+          "departs": "10:00",
+          "arrives": "12:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C6537",
+          "days": "1234567",
+          "type": "A320",
+          "departs": "14:05",
+          "arrives": "17:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU5087",
+          "days": "123567",
+          "type": "A321",
+          "departs": "14:25",
+          "arrives": "17:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "FUK",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ftFUKPVG",
+        "fuk",
+        "9c"
+      ],
+      "flights": [
+        {
+          "airline": "9C",
+          "number": "9C6610",
+          "days": "135",
+          "type": "A320",
+          "departs": "11:55",
+          "arrives": "12:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU518",
+          "days": "146",
+          "type": "A321",
+          "departs": "13:55",
+          "arrives": "15:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU518",
+          "days": "2357",
+          "type": "A321",
+          "departs": "13:55",
+          "arrives": "14:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C6538",
+          "days": "1234567",
+          "type": "A320",
+          "departs": "18:00",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU5088",
+          "days": "123567",
+          "type": "A321",
+          "departs": "18:15",
+          "arrives": "19:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "NGO",
+      "complete": true,
+      "sources": [
+        "ftPVGNGO",
+        "ngoin",
+        "9c"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU529",
+          "days": "124567",
+          "type": "A321",
+          "departs": "09:15",
+          "arrives": "12:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C8601",
+          "days": "7",
+          "type": "A320",
+          "departs": "10:50",
+          "arrives": "14:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU719",
+          "days": "1234567",
+          "type": "A321",
+          "departs": "12:20",
+          "arrives": "16:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1389",
+          "days": "135",
+          "type": "B789",
+          "departs": "16:30",
+          "arrives": "19:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "NGO",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ftNGOPVG",
+        "ngoout",
+        "9c"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU530",
+          "days": "124567",
+          "type": "A321",
+          "departs": "13:35",
+          "arrives": "15:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C8602",
+          "days": "7",
+          "type": "A320",
+          "departs": "15:25",
+          "arrives": "17:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU720",
+          "days": "1234567",
+          "type": "A321",
+          "departs": "17:00",
+          "arrives": "19:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "HO",
+          "number": "HO1390",
+          "days": "135",
+          "type": "B789",
+          "departs": "20:55",
+          "arrives": "22:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "CTS",
+      "complete": true,
+      "sources": [
+        "ftPVGCTS",
+        "mu279",
+        "springFleet",
+        "9c"
+      ],
+      "flights": [
+        {
+          "airline": "9C",
+          "number": "9C8791",
+          "days": "2467",
+          "type": "A21N",
+          "departs": "08:20",
+          "arrives": "12:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "MU",
+          "number": "MU279",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "08:20",
+          "arrives": "12:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CTS",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ftCTSPVG",
+        "mu280",
+        "springFleet",
+        "9c"
+      ],
+      "flights": [
+        {
+          "airline": "MU",
+          "number": "MU280",
+          "days": "1234567",
+          "type": "A333",
+          "departs": "13:30",
+          "arrives": "17:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "9C",
+          "number": "9C8792",
+          "days": "2467",
+          "type": "A21N",
+          "departs": "13:50",
+          "arrives": "17:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "OKA",
+      "complete": true,
+      "sources": [
+        "ftPVGOKA",
+        "9c"
+      ],
+      "flights": [
+        {
+          "airline": "9C",
+          "number": "9C6245",
+          "days": "26",
+          "type": "A320",
+          "departs": "10:35",
+          "arrives": "14:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "OKA",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ftOKAPVG",
+        "oka",
+        "9c"
+      ],
+      "flights": [
+        {
+          "airline": "9C",
+          "number": "9C6246",
+          "days": "26",
+          "type": "A320",
+          "departs": "15:00",
+          "arrives": "16:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PVG",
+      "to": "HIJ",
+      "complete": true,
+      "sources": [
+        "ftPVGHIJ",
+        "hij",
+        "hijPDF"
+      ],
+      "flights": []
+    },
+    {
+      "from": "HIJ",
+      "to": "PVG",
+      "complete": true,
+      "sources": [
+        "ftHIJPVG",
+        "hij",
+        "hijPDF"
+      ],
+      "flights": []
+    }
+  ]
+}

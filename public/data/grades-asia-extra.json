@@ -1,0 +1,804 @@
+{
+  "AMD": {
+    "approaches": [
+      {
+        "end": "23",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VAAH AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VAAH-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BBI": {
+    "approaches": [
+      {
+        "end": "14",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VEBS AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VEBS-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BKK": {
+    "grade": "4F",
+    "approaches": [
+      {
+        "end": "01",
+        "category": "CAT II"
+      },
+      {
+        "end": "19",
+        "category": "CAT II"
+      },
+      {
+        "end": "02R",
+        "category": "CAT II"
+      },
+      {
+        "end": "20L",
+        "category": "CAT II"
+      }
+    ],
+    "noteZh": "泰国航空无线电公司公布的机场基准代码为 4F。泰国航行资料仅在这四个方向列明 II 类 ILS 进近。02L/20R 的灯光等级不作为 ILS 依据。",
+    "note": "AEROTHAI identifies the airport reference code as 4F. The Thai AIP lists CAT II ILS procedures for these four directions. Lighting classifications for 02L/20R do not establish ILS capability.",
+    "sources": [
+      {
+        "title": "AEROTHAI · VTBS runway 20R site report · p. 2",
+        "url": "https://www.aerothai.co.th/pcure57/uploads/20241126125343/document4.pdf#page=2"
+      },
+      {
+        "title": "CAAT · VTBS AD 2.19 / 2.24 · 26 Nov 2026",
+        "url": "https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTBS-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BLR": {
+    "approaches": [
+      {
+        "end": "09L",
+        "category": "CAT I"
+      },
+      {
+        "end": "27R",
+        "category": "CAT I"
+      },
+      {
+        "end": "09R",
+        "category": "CAT IIIB"
+      },
+      {
+        "end": "27L",
+        "category": "CAT IIIB"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VOBL AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VOBL-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "BOM": {
+    "approaches": [
+      {
+        "end": "09",
+        "category": "CAT I"
+      },
+      {
+        "end": "27",
+        "category": "CAT I"
+      },
+      {
+        "end": "14",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VABB AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VABB-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CCU": {
+    "approaches": [
+      {
+        "end": "01R",
+        "category": "CAT III"
+      },
+      {
+        "end": "19L",
+        "category": "CAT III"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VECC AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VECC-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CJB": {
+    "approaches": [
+      {
+        "end": "23",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VOCB AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VOCB-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "CNX": {
+    "approaches": [
+      {
+        "end": "36",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "CAAT · VTCC AD 2.19 / 2.24 · 26 Nov 2026",
+        "url": "https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTCC-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "COK": {
+    "approaches": [
+      {
+        "end": "09",
+        "category": "CAT I"
+      },
+      {
+        "end": "27",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VOCI AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VOCI-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DEL": {
+    "approaches": [
+      {
+        "end": "09",
+        "category": "CAT I"
+      },
+      {
+        "end": "27",
+        "category": "CAT I"
+      },
+      {
+        "end": "10",
+        "category": "CAT III"
+      },
+      {
+        "end": "28",
+        "category": "CAT III"
+      },
+      {
+        "end": "11L",
+        "category": "CAT III"
+      },
+      {
+        "end": "29R",
+        "category": "CAT III"
+      },
+      {
+        "end": "11R",
+        "category": "CAT III"
+      },
+      {
+        "end": "29L",
+        "category": "CAT III"
+      }
+    ],
+    "noteZh": "按印度航行资料 AD 2.19 公布的 ILS 设备类别。低能见度运行程序还列明六个 II/III 类方向。",
+    "note": "Equipment classifications follow India AIP AD 2.19. Low-visibility procedures separately identify the six CAT II/III directions.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VIDP AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VIDP-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "DMK": {
+    "approaches": [
+      {
+        "end": "03L",
+        "category": "CAT I"
+      },
+      {
+        "end": "21L",
+        "category": "CAT I"
+      },
+      {
+        "end": "21R",
+        "category": "CAT II"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "CAAT · VTBD AD 2.19 / 2.24 · 26 Nov 2026",
+        "url": "https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTBD-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "FUK": {
+    "plannedGrade": "4E",
+    "approaches": [
+      {
+        "end": "16L",
+        "category": "CAT I"
+      },
+      {
+        "end": "34R",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "机场规程列明 16L、34R 两端的 I 类 ILS。亚太区规划表仍列旧编号 16/34，4E 只作规划参考，不据此标注新跑道。",
+    "note": "The airport's published regulations list CAT I ILS for 16L and 34R. The APAC plan still uses the older 16/34 designation. Its 4E reference is not applied to the new runway.",
+    "sources": [
+      {
+        "title": "Fukuoka International Airport · Service regulations · 1 Apr 2025 · p. 2",
+        "url": "https://www.fukuoka-airport.jp/uploads/2025/03/Fukuoka_Airport_Service_Regulations.pdf#page=2"
+      },
+      {
+        "title": "ICAO APAC ANP II · AOP II-1 · October 2026 · p. 25",
+        "url": "https://www.icao.int/sites/default/files/APAC/APAC-ANP/APAC-new-eANP-Vol-II_October-2026.pdf#page=25"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "GAU": {
+    "approaches": [
+      {
+        "end": "02",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VEGT AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VEGT-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "GOI": {
+    "approaches": [
+      {
+        "end": "08",
+        "category": "CAT II"
+      },
+      {
+        "end": "26",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VOGO AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VOGO-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HDY": {
+    "approaches": [
+      {
+        "end": "26",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "CAAT · VTSS AD 2.19 / 2.24 · 26 Nov 2026",
+        "url": "https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSS-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HKT": {
+    "approaches": [
+      {
+        "end": "27",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "CAAT · VTSP AD 2.19 / 2.24 · 26 Nov 2026",
+        "url": "https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSP-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "HYD": {
+    "approaches": [
+      {
+        "end": "09L",
+        "category": "CAT I"
+      },
+      {
+        "end": "09R",
+        "category": "CAT III"
+      },
+      {
+        "end": "27L",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VOHS AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VOHS-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "IDR": {
+    "approaches": [
+      {
+        "end": "25",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VAID AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VAID-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "IXC": {
+    "approaches": [
+      {
+        "end": "11",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VICG AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VICG-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "JAI": {
+    "approaches": [
+      {
+        "end": "26",
+        "category": "CAT III"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VIJP AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VIJP-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "KBV": {
+    "approaches": [
+      {
+        "end": "32",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "CAAT · VTSG AD 2.19 / 2.24 · 26 Nov 2026",
+        "url": "https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSG-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "KUL": {
+    "approaches": [
+      {
+        "end": "14L",
+        "category": "CAT I"
+      },
+      {
+        "end": "32R",
+        "category": "CAT I"
+      },
+      {
+        "end": "14R",
+        "category": "CAT I"
+      },
+      {
+        "end": "32L",
+        "category": "CAT I"
+      },
+      {
+        "end": "15",
+        "category": "CAT I"
+      },
+      {
+        "end": "33",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "马来西亚航行资料 AD 2.19 列明六个 ILS/DME 台的设备类别。按 2026 年 11 月版，不沿用较早补编中的设备说明。",
+    "note": "Six ILS/DME facilities are listed in Malaysia AIP AD 2.19. Categories follow the November 2026 edition.",
+    "sources": [
+      {
+        "title": "CAAM · Malaysia AIP · WMKK AD 2.19 · 3 Nov 2026",
+        "url": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WMKK-en-MS.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "LKO": {
+    "approaches": [
+      {
+        "end": "27",
+        "category": "CAT IIIB"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VILK AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VILK-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MAA": {
+    "approaches": [
+      {
+        "end": "07",
+        "category": "CAT I"
+      },
+      {
+        "end": "25",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VOMM AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VOMM-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "MEL": {
+    "approaches": [
+      {
+        "end": "16",
+        "category": "CAT IIIB"
+      }
+    ],
+    "noteZh": "墨尔本 16 端 ILS-Z 程序列出 II 类及 IIIB 类标准。其余跑道端未由灯光类别反推 ILS 等级。",
+    "note": "Melbourne's ILS-Z procedure for runway 16 publishes CAT II and IIIB minima. No ILS category was inferred from lighting at other runway ends.",
+    "sources": [
+      {
+        "title": "Airservices Australia · YMML ILS-Z RWY 16 · sheet 2 · 26 Nov 2026",
+        "url": "https://www.airservicesaustralia.com/aip/current/dap/MMLII04-186_26NOV2026.pdf"
+      },
+      {
+        "title": "Airservices Australia · YMML ERSA · 26 Nov 2026 · p. 8",
+        "url": "https://www.airservicesaustralia.com/aip/current/ersa/FAC_YMML_26NOV2026.pdf#page=8"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NAG": {
+    "approaches": [
+      {
+        "end": "32",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VANP AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VANP-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "NMI": {
+    "approaches": [
+      {
+        "end": "08",
+        "category": "CAT I"
+      },
+      {
+        "end": "26",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VANM AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VANM-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "PAT": {
+    "approaches": [
+      {
+        "end": "25",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VEPT AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VEPT-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "PNQ": {
+    "approaches": [
+      {
+        "end": "28",
+        "category": "CAT II"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VAPO AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VAPO-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "RPR": {
+    "approaches": [
+      {
+        "end": "24",
+        "category": "CAT II"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VERP AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VERP-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "SIN": {
+    "grade": "4F",
+    "approaches": [
+      {
+        "end": "02L",
+        "category": "CAT II"
+      },
+      {
+        "end": "20R",
+        "category": "CAT I"
+      },
+      {
+        "end": "02C",
+        "category": "CAT I"
+      },
+      {
+        "end": "20C",
+        "category": "CAT II"
+      }
+    ],
+    "noteZh": "樟宜机场集团公布机场基准代码 4F。2026 年 10 月航行资料仅在 02L、20C 列明 II 类运行。未将民航暂不可用的 02R/20L 计入。",
+    "note": "Changi Airport Group publishes a 4F airport reference code. In the October 2026 AIP, CAT II operations are limited to 02L and 20C. The 02R/20L pair is excluded because it is unavailable for civil use in this edition.",
+    "sources": [
+      {
+        "title": "Changi Airport Group · Safety management presentation · p. 3",
+        "url": "https://www.gov.br/anac/pt-br/assuntos/seguranca-operacional/eventos-e-capacitacao/sms-brazil/2016/palestra-4-cag-implementation-of-sms-at-changi-airport.pdf#page=3"
+      },
+      {
+        "title": "CAAS · Singapore AIP · WSSS low visibility §1.3.1 · 29 Oct 2026",
+        "url": "https://aim-sg.caas.gov.sg/aim-content/uploads/aip/29-OCT-2026/AIP-1/2026-10-29-000000/pdf/SG-amdt.pdf#page=42"
+      },
+      {
+        "title": "CAAS · WSSS IAC-1 · RWY 02L",
+        "url": "https://aim-sg.caas.gov.sg/aim-content/uploads/aip/29-OCT-2026/AIP-1/2026-10-29-000000/pdf/SG-AD-2-WSSS-AD-2-WSSS-IAC-1.pdf"
+      },
+      {
+        "title": "CAAS · WSSS IAC-2 · RWY 02C",
+        "url": "https://aim-sg.caas.gov.sg/aim-content/uploads/aip/29-OCT-2026/AIP-1/2026-10-29-000000/pdf/SG-AD-2-WSSS-AD-2-WSSS-IAC-2.pdf"
+      },
+      {
+        "title": "CAAS · WSSS IAC-5 · RWY 20R",
+        "url": "https://aim-sg.caas.gov.sg/aim-content/uploads/aip/29-OCT-2026/AIP-1/2026-10-29-000000/pdf/SG-AD-2-WSSS-AD-2-WSSS-IAC-5.pdf"
+      },
+      {
+        "title": "CAAS · WSSS IAC-6 · RWY 20C",
+        "url": "https://aim-sg.caas.gov.sg/aim-content/uploads/aip/29-OCT-2026/AIP-1/2026-10-29-000000/pdf/SG-AD-2-WSSS-AD-2-WSSS-IAC-6.pdf"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "SYD": {
+    "approaches": [
+      {
+        "end": "16L",
+        "category": "SA CAT II"
+      },
+      {
+        "end": "34R",
+        "category": "SA CAT II"
+      },
+      {
+        "end": "16R",
+        "category": "CAT II"
+      },
+      {
+        "end": "34L",
+        "category": "CAT II"
+      }
+    ],
+    "noteZh": "SA 表示需特别授权。16L、34R 的 II 类程序标有 SA。16R、34L 同时列普通和特别授权 II 类程序。07/25 的图上未注明类别。",
+    "note": "SA indicates special authorisation. The CAT II procedures for 16L and 34R are marked SA. Both standard and SA CAT II procedures are listed for 16R and 34L. No category was taken from unlabelled 07/25 charts.",
+    "sources": [
+      {
+        "title": "Airservices Australia · YSSY ERSA · 26 Nov 2026 · p. 6",
+        "url": "https://www.airservicesaustralia.com/aip/current/ersa/FAC_YSSY_26NOV2026.pdf#page=6"
+      },
+      {
+        "title": "Airservices Australia · YSSY ILS 16R · 26 Nov 2026",
+        "url": "https://www.airservicesaustralia.com/aip/current/dap/SSYII20-183_26NOV2026.pdf"
+      },
+      {
+        "title": "Airservices Australia · YSSY ILS 34L · 26 Nov 2026",
+        "url": "https://www.airservicesaustralia.com/aip/current/dap/SSYII21-183_26NOV2026.pdf"
+      },
+      {
+        "title": "Airservices Australia · YSSY ILS 16L · 26 Nov 2026",
+        "url": "https://www.airservicesaustralia.com/aip/current/dap/SSYII22-183_26NOV2026.pdf"
+      },
+      {
+        "title": "Airservices Australia · YSSY ILS 34R · 26 Nov 2026",
+        "url": "https://www.airservicesaustralia.com/aip/current/dap/SSYII23-183_26NOV2026.pdf"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "TPE": {
+    "approaches": [
+      {
+        "end": "05L",
+        "category": "CAT II"
+      },
+      {
+        "end": "23R",
+        "category": "CAT II"
+      },
+      {
+        "end": "05R",
+        "category": "CAT II"
+      },
+      {
+        "end": "23L",
+        "category": "CAT II"
+      }
+    ],
+    "noteZh": "按台北飞行情报区航行资料 AD 2.19 的 ILS 设备类别。机场等级的旧规划表不作为现状认定。",
+    "note": "These are ILS facility categories from Taipei FIR AIP AD 2.19. The older regional plan does not establish current airport certification.",
+    "sources": [
+      {
+        "title": "CAA · Taipei FIR AIP · RCTP AD 2.19 · 29 Oct 2026",
+        "url": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2005-26_2026_10_29/eAIP/RC-AD%202%20RCTP%20%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9BTAIPEI-TAIWAN%20TAOYUAN%20INTL-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "TRV": {
+    "approaches": [
+      {
+        "end": "32",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VOTV AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VOTV-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  },
+  "VNS": {
+    "approaches": [
+      {
+        "end": "27",
+        "category": "CAT I"
+      }
+    ],
+    "noteZh": "仅列航行资料明确注明的 ILS 方向与类别。未列方向不表示没有进近程序。",
+    "note": "Only explicitly identified ILS runway ends and categories are included. Other approaches may exist.",
+    "sources": [
+      {
+        "title": "Airports Authority of India · VEBN AD 2.19 · eAIP 10/2026",
+        "url": "https://aim-india.aai.aero.in/eaip/eaip-v2-10-2026/eAIP/IN-AD%202.1VEBN-en-GB.html"
+      }
+    ],
+    "verified": "2026-12-18"
+  }
+}

@@ -1,0 +1,2803 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "syd-rar": {
+      "title": "FlyTeam · Sydney–Rarotonga · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/syd_rar/flight_schedule"
+    },
+    "rar-syd": {
+      "title": "FlightStats · JQ112 · 18 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/JQ/112?date=18&flightId=1425658610&month=12&year=2026"
+    },
+    "akl-rar": {
+      "title": "FlyTeam · Auckland–Rarotonga · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/akl_rar/flight_schedule"
+    },
+    "rar-akl": {
+      "title": "FlightStats · JQ114 · 16 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/JQ/114?date=16&flightId=1425327615&month=12&year=2026"
+    },
+    "jq112": {
+      "title": "Flight.info · JQ112 dated operating leg",
+      "url": "https://www.flight.info/JQ112"
+    },
+    "jq113": {
+      "title": "Flight.info · JQ113 dated operating leg",
+      "url": "https://www.flight.info/JQ113"
+    },
+    "jq114": {
+      "title": "Flight.info · JQ114 dated operating leg",
+      "url": "https://www.flight.info/JQ114"
+    },
+    "jq115": {
+      "title": "Flight.info · JQ115 dated operating leg",
+      "url": "https://www.flight.info/JQ115"
+    },
+    "jq-dom": {
+      "title": "Jetstar · Domestic sale and international-terminal procedures",
+      "url": "https://www.jetstar.com/au/en/help/airports-and-terminals"
+    },
+    "qf-apw": {
+      "title": "Qantas · Sydney to Apia via Auckland",
+      "url": "https://www.qantas.com/en-au/where-we-fly/international-flight-routes"
+    },
+    "jq33": {
+      "title": "FlightStats · JQ33 · Cairns to Bali",
+      "url": "https://www.flightstats.com/v2/flight-tracker/JQ/33"
+    },
+    "jq34": {
+      "title": "FlightStats · JQ34 · 15 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/JQ/34?date=15&flightId=1424985173&month=12&year=2026"
+    },
+    "jq108": {
+      "title": "FlightStats · JQ108 · 17 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/JQ/108?date=17&flightId=1425488751&month=12&year=2026"
+    },
+    "jq111": {
+      "title": "FlightStats · JQ111 · 17 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/JQ/111?date=17&flightId=1425488742&month=12&year=2026"
+    },
+    "apw-syd": {
+      "title": "FlyTeam · Apia–Sydney · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/apw_syd"
+    },
+    "qf145": {
+      "title": "Flight.info · QF145 dated operating legs",
+      "url": "https://www.flight.info/QF145"
+    },
+    "qf144": {
+      "title": "Flight.info · QF144 dated operating legs",
+      "url": "https://www.flight.info/QF144"
+    },
+    "qf201": {
+      "title": "Flight.info · QF201 dated operating legs",
+      "url": "https://www.flight.info/QF201"
+    },
+    "qf202": {
+      "title": "Flight.info · QF202 dated operating legs",
+      "url": "https://www.flight.info/QF202"
+    },
+    "od193": {
+      "title": "Flight.info · OD193 dated operating legs",
+      "url": "https://www.flight.info/OD193"
+    },
+    "od192": {
+      "title": "Flight.info · OD192 dated operating legs",
+      "url": "https://www.flight.info/OD192"
+    },
+    "kul-per": {
+      "title": "FlyTeam · KUL-PER · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/kul_per/flight_schedule"
+    },
+    "per-kul": {
+      "title": "FlyTeam · PER-KUL · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/per_kul/flight_schedule"
+    },
+    "cns-dps": {
+      "title": "FlyTeam · CNS-DPS · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/cns_dps/flight_schedule"
+    },
+    "dps-cns": {
+      "title": "FlyTeam · DPS-CNS · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/dps_cns/flight_schedule"
+    },
+    "adl-dps": {
+      "title": "FlyTeam · ADL-DPS · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/adl_dps/flight_schedule"
+    },
+    "dps-adl": {
+      "title": "FlyTeam · DPS-ADL · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/dps_adl/flight_schedule/2026/12"
+    },
+    "syd-apw": {
+      "title": "FlyTeam · SYD-APW · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/syd_apw/flight_schedule"
+    },
+    "gov": {
+      "title": "Australia · Northern Winter 2026–27 international airline approvals",
+      "url": "https://www.infrastructure.gov.au/sites/default/files/documents/nw26-27-tt-summary.pdf"
+    },
+    "ay": {
+      "title": "Finnair · Helsinki–Melbourne via Bangkok",
+      "url": "https://www.finnair.com/en/frequently-asked-questions/melbourne-route/is-the-flight-between-helsinki-and-melbourne-direct--4438882"
+    },
+    "ay-local": {
+      "title": "Finnair · Melbourne–Bangkok tickets",
+      "url": "https://www.finnair.com/au-en/flights/city-to-city/mel/bkk/flights-from-Melbourne-to-Bangkok"
+    },
+    "ay145": {
+      "title": "FlightStats · AY145 · 14 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/AY/145?date=14&flightId=1424952044&month=12&year=2026"
+    },
+    "ay146": {
+      "title": "FlightStats · AY146 · 15 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/AY/146?date=15&flightId=1425133396&month=12&year=2026"
+    },
+    "ek-out": {
+      "title": "Emirates · Dubai–Christchurch tickets",
+      "url": "https://www.emirates.com/ae/english/destinations/dxb/chc/flights-from-dubai-to-christchurch/"
+    },
+    "ek-in": {
+      "title": "Emirates · Christchurch–Dubai tickets",
+      "url": "https://www.emirates.com/nz/english/destinations/chc/dxb/flights-from-christchurch-to-dubai/"
+    },
+    "ek-local": {
+      "title": "Emirates · Christchurch–Sydney tickets",
+      "url": "https://www.emirates.com/nz/english/destinations/chc/syd/flights-from-christchurch-to-sydney/"
+    },
+    "ek412": {
+      "title": "FlightStats · EK412 · 15 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/EK/412?date=15&flightId=1425148614&month=12&year=2026"
+    },
+    "ek413": {
+      "title": "FlightStats · EK413 · 17 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/EK/413?date=17&flightId=1425471551&month=12&year=2026"
+    },
+    "qr-mel": {
+      "title": "Qatar Airways · Australia schedules",
+      "url": "https://www.qatarairways.com/en-au/offers/fly-from-australia.html"
+    },
+    "qr-akl": {
+      "title": "Qatar Airways · New Zealand tickets and local flights",
+      "url": "https://www.qatarairways.com/tradeportal/en-au/fly-to-new-zealand.html"
+    },
+    "qr-cbr": {
+      "title": "Qatar Airways · Canberra through flights",
+      "url": "https://www.qatarairways.com/tradeportal/en-au/fly-daily-from-canberra.html"
+    },
+    "qr904": {
+      "title": "FlightStats · QR904 · 14 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/QR/904?date=14&flightId=1424820578&month=12&year=2026"
+    },
+    "qr988": {
+      "title": "FlightStats · QR988 · 14 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-details/QR/988?date=14&flightId=1424820623&month=12&year=2026"
+    },
+    "jq-mcy": {
+      "title": "Jetstar · Sunshine Coast–Bali–Singapore",
+      "url": "https://www.jetstar.com/au/en/newsroom/jetstar-takes-off-for-the-first-time-from-the-sunshine-coast-to-bali-and-singapore-with-sale-fares-from-209"
+    },
+    "jq-ntl": {
+      "title": "Jetstar · Newcastle–Bali–Singapore",
+      "url": "https://www.jetstar.com/au/en/newsroom/jetstar-adds-24000-extra-low-fares-seats-a-year-between-newcastle-and-bali-and-a-connection-to-singapore-for-the-hunter"
+    },
+    "jq-local": {
+      "title": "Airpaz · Singapore–Bali sales by Jetstar",
+      "url": "https://www.airpaz.com/en/airlines/JQ-Jetstar-Airways/airport-city/singapore-changi-airport-sin-bali-denpasar-id"
+    },
+    "od-local": {
+      "title": "Airpaz · Denpasar–Australia services sold by Batik Air Malaysia",
+      "url": "https://www.airpaz.com/en/airlines/OD-Batik-Air-Malaysia/city-country/bali-denpasar-id-australia-au"
+    },
+    "od-au": {
+      "title": "Airpaz · Kuala Lumpur–Australia through fares",
+      "url": "https://www.airpaz.com/en/airlines/OD-Batik-Air-Malaysia/airport-country/kuala-lumpur-international-airport-kul-australia-au"
+    },
+    "mel-kul": {
+      "title": "FlightStats · Batik Air Malaysia 178 · 14 Dec 2026",
+      "url": "https://www.flightstats.com/v2/flight-tracker/MXD/178?date=14&flightId=1424999004&month=12&year=2026"
+    },
+    "mel-hel": {
+      "title": "FlyTeam · MEL-HEL · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/mel_hel/flight_schedule/2026/12"
+    },
+    "dxb-chc": {
+      "title": "FlyTeam · DXB-CHC · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/dxb_chc/flight_schedule/2026/12"
+    },
+    "doh-akl": {
+      "title": "FlyTeam · DOH-AKL · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/doh_akl/flight_schedule/2026/12"
+    },
+    "akl-doh": {
+      "title": "FlyTeam · AKL-DOH · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/akl_doh/flight_schedule/2026/12"
+    },
+    "kul-mel": {
+      "title": "FlyTeam · KUL-MEL · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/kul_mel/flight_schedule/2026/12"
+    },
+    "syd-kul": {
+      "title": "FlyTeam · SYD-KUL · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/syd_kul/flight_schedule/2026/12"
+    },
+    "kul-syd": {
+      "title": "FlyTeam · KUL-SYD · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/kul_syd/flight_schedule"
+    },
+    "kul-bne": {
+      "title": "FlyTeam · KUL-BNE · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/kul_bne/flight_schedule"
+    },
+    "bne-kul": {
+      "title": "FlyTeam · BNE-KUL · Dec 2026",
+      "url": "https://flyteam.jp/en/airline_route/bne_kul/flight_schedule"
+    },
+    "qr989": {
+      "title": "Flight.info · QR989 · Operating legs",
+      "url": "https://www.flight.info/QR989"
+    },
+    "jq86": {
+      "title": "Flight.info · JQ86 · Operating legs",
+      "url": "https://www.flight.info/JQ86"
+    },
+    "jq87": {
+      "title": "Flight.info · JQ87 · Operating legs",
+      "url": "https://www.flight.info/JQ87"
+    },
+    "jq88": {
+      "title": "Flight.info · JQ88 · Operating legs",
+      "url": "https://www.flight.info/JQ88"
+    },
+    "jq89": {
+      "title": "Flight.info · JQ89 · Operating legs",
+      "url": "https://www.flight.info/JQ89"
+    },
+    "od171": {
+      "title": "Flight.info · OD171 · Operating legs",
+      "url": "https://www.flight.info/OD171"
+    },
+    "od172": {
+      "title": "Flight.info · OD172 · Operating legs",
+      "url": "https://www.flight.info/OD172"
+    },
+    "od177": {
+      "title": "Flight.info · OD177 · Operating legs",
+      "url": "https://www.flight.info/OD177"
+    },
+    "od178": {
+      "title": "Flight.info · OD178 · Operating legs",
+      "url": "https://www.flight.info/OD178"
+    },
+    "od157": {
+      "title": "Flight.info · OD157 · Operating legs",
+      "url": "https://www.flight.info/OD157"
+    },
+    "od158": {
+      "title": "Flight.info · OD158 · Operating legs",
+      "url": "https://www.flight.info/OD158"
+    }
+  },
+  "routes": [
+    {
+      "from": "ADL",
+      "to": "DPS",
+      "complete": false,
+      "sources": [
+        "jq-dom",
+        "jq108",
+        "adl-dps",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ108",
+          "days": "246",
+          "type": "A21N",
+          "departs": "18:50",
+          "arrives": "00:30",
+          "arrivalDay": 1,
+          "sources": [
+            "jq-dom",
+            "jq108",
+            "adl-dps",
+            "gov"
+          ],
+          "via": [
+            "PER"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "ADL",
+      "to": "PER",
+      "complete": false,
+      "sources": [
+        "jq-dom",
+        "jq108",
+        "adl-dps",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ108",
+          "days": "246",
+          "type": "A21N",
+          "departs": "18:50",
+          "arrives": "19:30",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-dom",
+            "jq108",
+            "adl-dps",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "APW",
+      "complete": false,
+      "sources": [
+        "qf-apw",
+        "qf145",
+        "syd-apw",
+        "gov",
+        "qf201"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF145",
+          "days": "247",
+          "type": "B738",
+          "departs": "19:10",
+          "arrives": "23:00",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf145",
+            "syd-apw",
+            "gov"
+          ]
+        },
+        {
+          "airline": "QF",
+          "number": "QF201",
+          "days": "6",
+          "type": "B738",
+          "departs": "19:50",
+          "arrives": "23:40",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf201",
+            "syd-apw",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "DOH",
+      "complete": true,
+      "sources": [
+        "qr-mel",
+        "qr-akl",
+        "akl-doh",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "QR",
+          "number": "QR905",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "13:15",
+          "arrives": "23:25",
+          "arrivalDay": 0,
+          "sources": [
+            "qr-mel",
+            "qr-akl",
+            "akl-doh",
+            "gov"
+          ],
+          "via": [
+            "MEL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "MEL",
+      "complete": false,
+      "sources": [
+        "qr-mel",
+        "qr-akl",
+        "akl-doh",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "QR",
+          "number": "QR905",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "13:15",
+          "arrives": "15:10",
+          "arrivalDay": 0,
+          "sources": [
+            "qr-mel",
+            "qr-akl",
+            "akl-doh",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "RAR",
+      "complete": false,
+      "sources": [
+        "jq115",
+        "akl-rar",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ115",
+          "days": "1",
+          "type": "A320",
+          "departs": "09:35",
+          "arrives": "14:30",
+          "arrivalDay": -1,
+          "sources": [
+            "jq115",
+            "akl-rar",
+            "gov"
+          ]
+        },
+        {
+          "airline": "JQ",
+          "number": "JQ115",
+          "days": "46",
+          "type": "A320",
+          "departs": "15:10",
+          "arrives": "20:05",
+          "arrivalDay": -1,
+          "sources": [
+            "jq115",
+            "akl-rar",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "SYD",
+      "complete": false,
+      "sources": [
+        "qf-apw",
+        "qf144",
+        "apw-syd",
+        "gov",
+        "qf202"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF202",
+          "days": "7",
+          "type": "B738",
+          "departs": "12:15",
+          "arrives": "13:55",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf202",
+            "apw-syd",
+            "gov"
+          ]
+        },
+        {
+          "airline": "QF",
+          "number": "QF144",
+          "days": "135",
+          "type": "B738",
+          "departs": "13:15",
+          "arrives": "14:50",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf144",
+            "apw-syd",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "APW",
+      "to": "AKL",
+      "complete": false,
+      "sources": [
+        "qf-apw",
+        "qf144",
+        "apw-syd",
+        "gov",
+        "qf202"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF144",
+          "days": "135",
+          "type": "B738",
+          "departs": "06:50",
+          "arrives": "11:05",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf144",
+            "apw-syd",
+            "gov"
+          ]
+        },
+        {
+          "airline": "QF",
+          "number": "QF202",
+          "days": "7",
+          "type": "B738",
+          "departs": "06:50",
+          "arrives": "11:05",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf202",
+            "apw-syd",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "APW",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "qf-apw",
+        "qf144",
+        "apw-syd",
+        "gov",
+        "qf202"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF144",
+          "days": "135",
+          "type": "B738",
+          "departs": "06:50",
+          "arrives": "14:50",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf144",
+            "apw-syd",
+            "gov"
+          ],
+          "via": [
+            "AKL"
+          ]
+        },
+        {
+          "airline": "QF",
+          "number": "QF202",
+          "days": "7",
+          "type": "B738",
+          "departs": "06:50",
+          "arrives": "13:55",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf202",
+            "apw-syd",
+            "gov"
+          ],
+          "via": [
+            "AKL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "BKK",
+      "to": "HEL",
+      "complete": false,
+      "sources": [
+        "ay",
+        "ay-local",
+        "ay146",
+        "mel-hel",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "AY",
+          "number": "AY146",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "22:25",
+          "arrives": "06:00",
+          "arrivalDay": 1,
+          "sources": [
+            "ay",
+            "ay-local",
+            "ay146",
+            "mel-hel",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "BKK",
+      "to": "MEL",
+      "complete": false,
+      "sources": [
+        "ay",
+        "ay-local",
+        "ay145",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "AY",
+          "number": "AY145",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "18:25",
+          "arrives": "07:20",
+          "arrivalDay": 1,
+          "sources": [
+            "ay",
+            "ay-local",
+            "ay145",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "BNE",
+      "to": "DPS",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od158",
+        "bne-kul",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD158",
+          "days": "12346",
+          "type": "B38M",
+          "departs": "07:15",
+          "arrives": "11:30",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od158",
+            "bne-kul",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD158",
+          "days": "57",
+          "type": "B738",
+          "departs": "07:15",
+          "arrives": "11:30",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od158",
+            "bne-kul",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "BNE",
+      "to": "KUL",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od158",
+        "bne-kul",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD158",
+          "days": "1246",
+          "type": "B38M",
+          "departs": "07:15",
+          "arrives": "16:00",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od158",
+            "bne-kul",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD158",
+          "days": "3",
+          "type": "B38M",
+          "departs": "07:15",
+          "arrives": "15:55",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od158",
+            "bne-kul",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD158",
+          "days": "57",
+          "type": "B738",
+          "departs": "07:15",
+          "arrives": "15:55",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od158",
+            "bne-kul",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "CBR",
+      "to": "DOH",
+      "complete": true,
+      "sources": [
+        "qr-mel",
+        "qr-cbr",
+        "qr989",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "QR",
+          "number": "QR989",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "12:30",
+          "arrives": "22:25",
+          "arrivalDay": 0,
+          "sources": [
+            "qr-mel",
+            "qr-cbr",
+            "qr989",
+            "gov"
+          ],
+          "via": [
+            "MEL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "CHC",
+      "to": "DXB",
+      "complete": true,
+      "sources": [
+        "ek-in",
+        "ek-local",
+        "ek413",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "EK",
+          "number": "EK413",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "18:10",
+          "arrives": "05:20",
+          "arrivalDay": 1,
+          "sources": [
+            "ek-in",
+            "ek-local",
+            "ek413",
+            "gov"
+          ],
+          "via": [
+            "SYD"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "CHC",
+      "to": "SYD",
+      "complete": false,
+      "sources": [
+        "ek-in",
+        "ek-local",
+        "ek413",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "EK",
+          "number": "EK413",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "18:10",
+          "arrives": "19:40",
+          "arrivalDay": 0,
+          "sources": [
+            "ek-in",
+            "ek-local",
+            "ek413",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "CNS",
+      "to": "DPS",
+      "complete": false,
+      "sources": [
+        "jq-dom",
+        "jq33",
+        "cns-dps",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ33",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "09:45",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-dom",
+            "jq33",
+            "cns-dps",
+            "gov"
+          ],
+          "via": [
+            "MEL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "CNS",
+      "to": "MEL",
+      "complete": false,
+      "sources": [
+        "jq-dom",
+        "jq33",
+        "cns-dps",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ33",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "09:45",
+          "arrives": "14:15",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-dom",
+            "jq33",
+            "cns-dps",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DOH",
+      "to": "AKL",
+      "complete": true,
+      "sources": [
+        "qr-mel",
+        "qr-akl",
+        "qr904",
+        "doh-akl",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "QR",
+          "number": "QR904",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "01:50",
+          "arrives": "06:50",
+          "arrivalDay": 1,
+          "sources": [
+            "qr-mel",
+            "qr-akl",
+            "qr904",
+            "doh-akl",
+            "gov"
+          ],
+          "via": [
+            "MEL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DOH",
+      "to": "CBR",
+      "complete": true,
+      "sources": [
+        "qr-mel",
+        "qr-cbr",
+        "qr988",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "QR",
+          "number": "QR988",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "08:15",
+          "arrives": "08:20",
+          "arrivalDay": 1,
+          "sources": [
+            "qr-mel",
+            "qr-cbr",
+            "qr988",
+            "gov"
+          ],
+          "via": [
+            "MEL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DOH",
+      "to": "MEL",
+      "complete": false,
+      "sources": [
+        "qr-mel",
+        "qr-akl",
+        "qr904",
+        "doh-akl",
+        "gov",
+        "qr-cbr",
+        "qr988"
+      ],
+      "flights": [
+        {
+          "airline": "QR",
+          "number": "QR904",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "01:50",
+          "arrives": "23:20",
+          "arrivalDay": 0,
+          "sources": [
+            "qr-mel",
+            "qr-akl",
+            "qr904",
+            "doh-akl",
+            "gov"
+          ]
+        },
+        {
+          "airline": "QR",
+          "number": "QR988",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "08:15",
+          "arrives": "05:45",
+          "arrivalDay": 1,
+          "sources": [
+            "qr-mel",
+            "qr-cbr",
+            "qr988",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DPS",
+      "to": "ADL",
+      "complete": false,
+      "sources": [
+        "jq-dom",
+        "jq111",
+        "dps-adl",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ111",
+          "days": "24",
+          "type": "A21N",
+          "departs": "07:00",
+          "arrives": "17:05",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-dom",
+            "jq111",
+            "dps-adl",
+            "gov"
+          ],
+          "via": [
+            "PER"
+          ]
+        },
+        {
+          "airline": "JQ",
+          "number": "JQ111",
+          "days": "6",
+          "type": "A21N",
+          "departs": "07:00",
+          "arrives": "17:40",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-dom",
+            "jq111",
+            "dps-adl",
+            "gov"
+          ],
+          "via": [
+            "PER"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DPS",
+      "to": "BNE",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od157",
+        "kul-bne",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD157",
+          "days": "12357",
+          "type": "B38M",
+          "departs": "22:10",
+          "arrives": "06:00",
+          "arrivalDay": 1,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od157",
+            "kul-bne",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD157",
+          "days": "46",
+          "type": "B738",
+          "departs": "22:10",
+          "arrives": "06:00",
+          "arrivalDay": 1,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od157",
+            "kul-bne",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DPS",
+      "to": "CNS",
+      "complete": false,
+      "sources": [
+        "jq-dom",
+        "jq34",
+        "dps-cns",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ34",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "20:20",
+          "arrives": "08:30",
+          "arrivalDay": 1,
+          "sources": [
+            "jq-dom",
+            "jq34",
+            "dps-cns",
+            "gov"
+          ],
+          "via": [
+            "MEL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DPS",
+      "to": "KUL",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od178",
+        "mel-kul",
+        "gov",
+        "od172",
+        "syd-kul",
+        "od158",
+        "bne-kul",
+        "od192",
+        "per-kul"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD178",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "12:00",
+          "arrives": "15:10",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od178",
+            "mel-kul",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD192",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "12:10",
+          "arrives": "15:20",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od192",
+            "per-kul",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD172",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "12:30",
+          "arrives": "15:40",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od172",
+            "syd-kul",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD158",
+          "days": "3",
+          "type": "B38M",
+          "departs": "12:45",
+          "arrives": "15:55",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od158",
+            "bne-kul",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD158",
+          "days": "57",
+          "type": "B738",
+          "departs": "12:45",
+          "arrives": "15:55",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od158",
+            "bne-kul",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD158",
+          "days": "1246",
+          "type": "B38M",
+          "departs": "12:50",
+          "arrives": "16:00",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od158",
+            "bne-kul",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DPS",
+      "to": "MCY",
+      "complete": false,
+      "sources": [
+        "jq-mcy",
+        "jq-local",
+        "jq87",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ87",
+          "days": "357",
+          "type": "A21N",
+          "departs": "23:40",
+          "arrives": "07:20",
+          "arrivalDay": 1,
+          "sources": [
+            "jq-mcy",
+            "jq-local",
+            "jq87",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DPS",
+      "to": "MEL",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od177",
+        "kul-mel",
+        "gov",
+        "jq-dom",
+        "jq34",
+        "dps-cns"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ34",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "20:20",
+          "arrives": "04:55",
+          "arrivalDay": 1,
+          "sources": [
+            "jq-dom",
+            "jq34",
+            "dps-cns",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD177",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "20:55",
+          "arrives": "05:40",
+          "arrivalDay": 1,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od177",
+            "kul-mel",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DPS",
+      "to": "NTL",
+      "complete": false,
+      "sources": [
+        "jq-ntl",
+        "jq-local",
+        "jq89",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ89",
+          "days": "1246",
+          "type": "A21N",
+          "departs": "23:40",
+          "arrives": "08:35",
+          "arrivalDay": 1,
+          "sources": [
+            "jq-ntl",
+            "jq-local",
+            "jq89",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DPS",
+      "to": "PER",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od193",
+        "kul-per",
+        "gov",
+        "jq-dom",
+        "jq111",
+        "dps-adl"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ111",
+          "days": "246",
+          "type": "A21N",
+          "departs": "07:00",
+          "arrives": "10:25",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-dom",
+            "jq111",
+            "dps-adl",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD193",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "18:10",
+          "arrives": "21:45",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od193",
+            "kul-per",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DPS",
+      "to": "SIN",
+      "complete": false,
+      "sources": [
+        "jq-mcy",
+        "jq-local",
+        "jq86",
+        "gov",
+        "jq-ntl",
+        "jq88"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ86",
+          "days": "146",
+          "type": "A21N",
+          "departs": "14:55",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-mcy",
+            "jq-local",
+            "jq86",
+            "gov"
+          ]
+        },
+        {
+          "airline": "JQ",
+          "number": "JQ88",
+          "days": "2357",
+          "type": "A21N",
+          "departs": "14:55",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-ntl",
+            "jq-local",
+            "jq88",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DPS",
+      "to": "SYD",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od171",
+        "kul-syd",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD171",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "21:25",
+          "arrives": "06:30",
+          "arrivalDay": 1,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od171",
+            "kul-syd",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DXB",
+      "to": "CHC",
+      "complete": true,
+      "sources": [
+        "ek-out",
+        "ek-local",
+        "ek412",
+        "dxb-chc",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "EK",
+          "number": "EK412",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "10:15",
+          "arrives": "14:15",
+          "arrivalDay": 1,
+          "sources": [
+            "ek-out",
+            "ek-local",
+            "ek412",
+            "dxb-chc",
+            "gov"
+          ],
+          "via": [
+            "SYD"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "DXB",
+      "to": "SYD",
+      "complete": false,
+      "sources": [
+        "ek-out",
+        "ek-local",
+        "ek412",
+        "dxb-chc",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "EK",
+          "number": "EK412",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "10:15",
+          "arrives": "07:00",
+          "arrivalDay": 1,
+          "sources": [
+            "ek-out",
+            "ek-local",
+            "ek412",
+            "dxb-chc",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "HEL",
+      "to": "BKK",
+      "complete": false,
+      "sources": [
+        "ay",
+        "ay-local",
+        "ay145",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "AY",
+          "number": "AY145",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "00:15",
+          "arrives": "16:35",
+          "arrivalDay": 0,
+          "sources": [
+            "ay",
+            "ay-local",
+            "ay145",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "HEL",
+      "to": "MEL",
+      "complete": true,
+      "sources": [
+        "ay",
+        "ay-local",
+        "ay145",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "AY",
+          "number": "AY145",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "00:15",
+          "arrives": "07:20",
+          "arrivalDay": 1,
+          "sources": [
+            "ay",
+            "ay-local",
+            "ay145",
+            "gov"
+          ],
+          "via": [
+            "BKK"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "KUL",
+      "to": "BNE",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od157",
+        "kul-bne",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD157",
+          "days": "12357",
+          "type": "B38M",
+          "departs": "17:55",
+          "arrives": "06:00",
+          "arrivalDay": 1,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od157",
+            "kul-bne",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD157",
+          "days": "46",
+          "type": "B738",
+          "departs": "17:55",
+          "arrives": "06:00",
+          "arrivalDay": 1,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od157",
+            "kul-bne",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "KUL",
+      "to": "DPS",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od177",
+        "kul-mel",
+        "gov",
+        "od171",
+        "kul-syd",
+        "od157",
+        "kul-bne",
+        "od193",
+        "kul-per"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD193",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "14:00",
+          "arrives": "17:00",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od193",
+            "kul-per",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD177",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "16:45",
+          "arrives": "19:55",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od177",
+            "kul-mel",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD171",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "17:15",
+          "arrives": "20:25",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od171",
+            "kul-syd",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD157",
+          "days": "12357",
+          "type": "B38M",
+          "departs": "17:55",
+          "arrives": "21:05",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od157",
+            "kul-bne",
+            "gov"
+          ]
+        },
+        {
+          "airline": "OD",
+          "number": "OD157",
+          "days": "46",
+          "type": "B738",
+          "departs": "17:55",
+          "arrives": "21:05",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od157",
+            "kul-bne",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "KUL",
+      "to": "MEL",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od177",
+        "kul-mel",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD177",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "16:45",
+          "arrives": "05:40",
+          "arrivalDay": 1,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od177",
+            "kul-mel",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "KUL",
+      "to": "PER",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od193",
+        "kul-per",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD193",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "14:00",
+          "arrives": "21:45",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od193",
+            "kul-per",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "KUL",
+      "to": "SYD",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od171",
+        "kul-syd",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD171",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "17:15",
+          "arrives": "06:30",
+          "arrivalDay": 1,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od171",
+            "kul-syd",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MCY",
+      "to": "DPS",
+      "complete": false,
+      "sources": [
+        "jq-mcy",
+        "jq-local",
+        "jq86",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ86",
+          "days": "146",
+          "type": "A21N",
+          "departs": "08:55",
+          "arrives": "13:20",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-mcy",
+            "jq-local",
+            "jq86",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MCY",
+      "to": "SIN",
+      "complete": true,
+      "sources": [
+        "jq-mcy",
+        "jq-local",
+        "jq86",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ86",
+          "days": "146",
+          "type": "A21N",
+          "departs": "08:55",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-mcy",
+            "jq-local",
+            "jq86",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "AKL",
+      "complete": false,
+      "sources": [
+        "qr-mel",
+        "qr-akl",
+        "qr904",
+        "doh-akl",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "QR",
+          "number": "QR904",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "01:20",
+          "arrives": "06:50",
+          "arrivalDay": 0,
+          "sources": [
+            "qr-mel",
+            "qr-akl",
+            "qr904",
+            "doh-akl",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "BKK",
+      "complete": false,
+      "sources": [
+        "ay",
+        "ay-local",
+        "ay146",
+        "mel-hel",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "AY",
+          "number": "AY146",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "15:30",
+          "arrives": "20:40",
+          "arrivalDay": 0,
+          "sources": [
+            "ay",
+            "ay-local",
+            "ay146",
+            "mel-hel",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "CNS",
+      "complete": false,
+      "sources": [
+        "jq-dom",
+        "jq34",
+        "dps-cns",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ34",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "06:15",
+          "arrives": "08:30",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-dom",
+            "jq34",
+            "dps-cns",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "DOH",
+      "complete": false,
+      "sources": [
+        "qr-mel",
+        "qr-akl",
+        "akl-doh",
+        "gov",
+        "qr-cbr",
+        "qr989"
+      ],
+      "flights": [
+        {
+          "airline": "QR",
+          "number": "QR989",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "16:10",
+          "arrives": "22:25",
+          "arrivalDay": 0,
+          "sources": [
+            "qr-mel",
+            "qr-cbr",
+            "qr989",
+            "gov"
+          ]
+        },
+        {
+          "airline": "QR",
+          "number": "QR905",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "17:10",
+          "arrives": "23:25",
+          "arrivalDay": 0,
+          "sources": [
+            "qr-mel",
+            "qr-akl",
+            "akl-doh",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "DPS",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od178",
+        "mel-kul",
+        "gov",
+        "jq-dom",
+        "jq33",
+        "cns-dps"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD178",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "07:45",
+          "arrives": "11:00",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od178",
+            "mel-kul",
+            "gov"
+          ]
+        },
+        {
+          "airline": "JQ",
+          "number": "JQ33",
+          "days": "1234567",
+          "type": "A21N",
+          "departs": "16:00",
+          "arrives": "19:00",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-dom",
+            "jq33",
+            "cns-dps",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "HEL",
+      "complete": true,
+      "sources": [
+        "ay",
+        "ay-local",
+        "ay146",
+        "mel-hel",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "AY",
+          "number": "AY146",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "15:30",
+          "arrives": "06:00",
+          "arrivalDay": 1,
+          "sources": [
+            "ay",
+            "ay-local",
+            "ay146",
+            "mel-hel",
+            "gov"
+          ],
+          "via": [
+            "BKK"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MEL",
+      "to": "KUL",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od178",
+        "mel-kul",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD178",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "07:45",
+          "arrives": "15:10",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od178",
+            "mel-kul",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "NTL",
+      "to": "DPS",
+      "complete": false,
+      "sources": [
+        "jq-ntl",
+        "jq-local",
+        "jq88",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ88",
+          "days": "2357",
+          "type": "A21N",
+          "departs": "10:05",
+          "arrives": "13:20",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-ntl",
+            "jq-local",
+            "jq88",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "NTL",
+      "to": "SIN",
+      "complete": true,
+      "sources": [
+        "jq-ntl",
+        "jq-local",
+        "jq88",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ88",
+          "days": "2357",
+          "type": "A21N",
+          "departs": "10:05",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-ntl",
+            "jq-local",
+            "jq88",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PER",
+      "to": "ADL",
+      "complete": false,
+      "sources": [
+        "jq-dom",
+        "jq111",
+        "dps-adl",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ111",
+          "days": "24",
+          "type": "A21N",
+          "departs": "11:45",
+          "arrives": "17:05",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-dom",
+            "jq111",
+            "dps-adl",
+            "gov"
+          ]
+        },
+        {
+          "airline": "JQ",
+          "number": "JQ111",
+          "days": "6",
+          "type": "A21N",
+          "departs": "12:20",
+          "arrives": "17:40",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-dom",
+            "jq111",
+            "dps-adl",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PER",
+      "to": "DPS",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od192",
+        "per-kul",
+        "gov",
+        "jq-dom",
+        "jq108",
+        "adl-dps"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD192",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "07:25",
+          "arrives": "11:10",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od192",
+            "per-kul",
+            "gov"
+          ]
+        },
+        {
+          "airline": "JQ",
+          "number": "JQ108",
+          "days": "246",
+          "type": "A21N",
+          "departs": "20:40",
+          "arrives": "00:30",
+          "arrivalDay": 1,
+          "sources": [
+            "jq-dom",
+            "jq108",
+            "adl-dps",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PER",
+      "to": "KUL",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od192",
+        "per-kul",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD192",
+          "days": "1234567",
+          "type": "B738",
+          "departs": "07:25",
+          "arrives": "15:20",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od192",
+            "per-kul",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "RAR",
+      "to": "AKL",
+      "complete": false,
+      "sources": [
+        "jq114",
+        "rar-akl",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ114",
+          "days": "7",
+          "type": "A320",
+          "departs": "21:00",
+          "arrives": "00:20",
+          "arrivalDay": 2,
+          "sources": [
+            "jq114",
+            "rar-akl",
+            "gov"
+          ]
+        },
+        {
+          "airline": "JQ",
+          "number": "JQ114",
+          "days": "35",
+          "type": "A320",
+          "departs": "21:05",
+          "arrives": "00:25",
+          "arrivalDay": 2,
+          "sources": [
+            "jq114",
+            "rar-akl",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "RAR",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "jq112",
+        "rar-syd",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ112",
+          "days": "2357",
+          "type": "A21N",
+          "departs": "09:00",
+          "arrives": "13:10",
+          "arrivalDay": 1,
+          "sources": [
+            "jq112",
+            "rar-syd",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SIN",
+      "to": "DPS",
+      "complete": false,
+      "sources": [
+        "jq-mcy",
+        "jq-local",
+        "jq87",
+        "gov",
+        "jq-ntl",
+        "jq89"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ87",
+          "days": "357",
+          "type": "A21N",
+          "departs": "19:25",
+          "arrives": "22:15",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-mcy",
+            "jq-local",
+            "jq87",
+            "gov"
+          ]
+        },
+        {
+          "airline": "JQ",
+          "number": "JQ89",
+          "days": "1246",
+          "type": "A21N",
+          "departs": "19:25",
+          "arrives": "22:15",
+          "arrivalDay": 0,
+          "sources": [
+            "jq-ntl",
+            "jq-local",
+            "jq89",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SIN",
+      "to": "MCY",
+      "complete": true,
+      "sources": [
+        "jq-mcy",
+        "jq-local",
+        "jq87",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ87",
+          "days": "357",
+          "type": "A21N",
+          "departs": "19:25",
+          "arrives": "07:20",
+          "arrivalDay": 1,
+          "sources": [
+            "jq-mcy",
+            "jq-local",
+            "jq87",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SIN",
+      "to": "NTL",
+      "complete": true,
+      "sources": [
+        "jq-ntl",
+        "jq-local",
+        "jq89",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ89",
+          "days": "1246",
+          "type": "A21N",
+          "departs": "19:25",
+          "arrives": "08:35",
+          "arrivalDay": 1,
+          "sources": [
+            "jq-ntl",
+            "jq-local",
+            "jq89",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "AKL",
+      "complete": false,
+      "sources": [
+        "qf-apw",
+        "qf145",
+        "syd-apw",
+        "gov",
+        "qf201"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF145",
+          "days": "247",
+          "type": "B738",
+          "departs": "12:45",
+          "arrives": "18:00",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf145",
+            "syd-apw",
+            "gov"
+          ]
+        },
+        {
+          "airline": "QF",
+          "number": "QF201",
+          "days": "6",
+          "type": "B738",
+          "departs": "13:40",
+          "arrives": "18:50",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf201",
+            "syd-apw",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "APW",
+      "complete": true,
+      "sources": [
+        "qf-apw",
+        "qf145",
+        "syd-apw",
+        "gov",
+        "qf201"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF145",
+          "days": "247",
+          "type": "B738",
+          "departs": "12:45",
+          "arrives": "23:00",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf145",
+            "syd-apw",
+            "gov"
+          ],
+          "via": [
+            "AKL"
+          ]
+        },
+        {
+          "airline": "QF",
+          "number": "QF201",
+          "days": "6",
+          "type": "B738",
+          "departs": "13:40",
+          "arrives": "23:40",
+          "arrivalDay": 0,
+          "sources": [
+            "qf-apw",
+            "qf201",
+            "syd-apw",
+            "gov"
+          ],
+          "via": [
+            "AKL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "CHC",
+      "complete": false,
+      "sources": [
+        "ek-out",
+        "ek-local",
+        "ek412",
+        "dxb-chc",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "EK",
+          "number": "EK412",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "09:00",
+          "arrives": "14:15",
+          "arrivalDay": 0,
+          "sources": [
+            "ek-out",
+            "ek-local",
+            "ek412",
+            "dxb-chc",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "DPS",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od172",
+        "syd-kul",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD172",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "07:55",
+          "arrives": "11:25",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od172",
+            "syd-kul",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "DXB",
+      "complete": false,
+      "sources": [
+        "ek-in",
+        "ek-local",
+        "ek413",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "EK",
+          "number": "EK413",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "21:45",
+          "arrives": "05:20",
+          "arrivalDay": 1,
+          "sources": [
+            "ek-in",
+            "ek-local",
+            "ek413",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "KUL",
+      "complete": false,
+      "sources": [
+        "od-au",
+        "od-local",
+        "od172",
+        "syd-kul",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "OD",
+          "number": "OD172",
+          "days": "1234567",
+          "type": "B38M",
+          "departs": "07:55",
+          "arrives": "15:40",
+          "arrivalDay": 0,
+          "sources": [
+            "od-au",
+            "od-local",
+            "od172",
+            "syd-kul",
+            "gov"
+          ],
+          "via": [
+            "DPS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "RAR",
+      "complete": true,
+      "sources": [
+        "jq113",
+        "syd-rar",
+        "gov"
+      ],
+      "flights": [
+        {
+          "airline": "JQ",
+          "number": "JQ113",
+          "days": "2357",
+          "type": "A21N",
+          "departs": "21:30",
+          "arrives": "06:35",
+          "arrivalDay": 0,
+          "sources": [
+            "jq113",
+            "syd-rar",
+            "gov"
+          ]
+        }
+      ]
+    }
+  ]
+}

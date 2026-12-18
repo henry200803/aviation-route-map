@@ -1,0 +1,1131 @@
+{
+  "ABI": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 88",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=88"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "C-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "ABY": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Georgia DOT · Statewide Air Cargo Study · Table 7-4 · 2022 · p. 195",
+        "url": "https://www.dot.ga.gov/InvestSmart/Aviation/Documents/AirCargo/TechnicalReport_AirCargoStudy.pdf#page=195"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2022
+  },
+  "ACT": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 97",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=97"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "AGS": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Georgia DOT · Statewide Air Cargo Study · Table 7-4 · 2022 · p. 195",
+        "url": "https://www.dot.ga.gov/InvestSmart/Aviation/Documents/AirCargo/TechnicalReport_AirCargoStudy.pdf#page=195"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-III",
+    "referenceYear": 2022
+  },
+  "AMA": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 88",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=88"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "ANC": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Alaska DOT&PF · ANC Airport Layout Plan · Existing runway data · 2025 · p. 2",
+        "url": "https://dot.alaska.gov/stwdav/documents/ALP/AnchorageAirportALP.pdf#page=2"
+      }
+    ],
+    "runwayCodes": [
+      {
+        "ends": "07R",
+        "system": "FAA RDC",
+        "reference": "D-VI-1200",
+        "referenceYear": 2025
+      },
+      {
+        "ends": "25L",
+        "system": "FAA RDC",
+        "reference": "D-VI-VIS",
+        "referenceYear": 2025
+      },
+      {
+        "ends": "07L",
+        "system": "FAA RDC",
+        "reference": "D-V-1200",
+        "referenceYear": 2025
+      },
+      {
+        "ends": "25R",
+        "system": "FAA RDC",
+        "reference": "D-V-VIS",
+        "referenceYear": 2025
+      },
+      {
+        "ends": "15",
+        "system": "FAA RDC",
+        "reference": "D-V-4000",
+        "referenceYear": 2025
+      },
+      {
+        "ends": "33",
+        "system": "FAA RDC",
+        "reference": "D-V-5000",
+        "referenceYear": 2025
+      }
+    ]
+  },
+  "ATL": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Georgia DOT · Statewide Air Cargo Study · Table 7-4 · 2022 · p. 195",
+        "url": "https://www.dot.ga.gov/InvestSmart/Aviation/Documents/AirCargo/TechnicalReport_AirCargoStudy.pdf#page=195"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2022
+  },
+  "AUS": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 88",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=88"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "BNA": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "MNAA · Master Plan Update · §1.1.1 · 2014 · p. 6",
+        "url": "https://flynashville.com/wp-content/uploads/2020/02/BNA-MPU-INVENTORY-OF-EXISTING-FACILITIES-AND-CONDITIONS.pdf#page=6"
+      },
+      {
+        "title": "MNAA · Airport Layout Plan · Runway Data Table · 2021 · p. 1",
+        "url": "https://flynashville.com/wp-content/uploads/2022/11/PL-SH001-DATA.pdf#page=1"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2014,
+    "runwayCodes": [
+      {
+        "ends": "02L",
+        "system": "FAA RDC",
+        "reference": "D-V-1200",
+        "referenceYear": 2021
+      },
+      {
+        "ends": "20R",
+        "system": "FAA RDC",
+        "reference": "D-V-4000",
+        "referenceYear": 2021
+      },
+      {
+        "ends": "02C",
+        "system": "FAA RDC",
+        "reference": "D-IV-2400",
+        "referenceYear": 2021
+      },
+      {
+        "ends": "20C",
+        "system": "FAA RDC",
+        "reference": "D-IV-5000",
+        "referenceYear": 2021
+      },
+      {
+        "ends": "02R",
+        "system": "FAA RDC",
+        "reference": "D-V-1200",
+        "referenceYear": 2021
+      },
+      {
+        "ends": "20L",
+        "system": "FAA RDC",
+        "reference": "D-IV-2400",
+        "referenceYear": 2021
+      },
+      {
+        "ends": "13",
+        "system": "FAA RDC",
+        "reference": "D-V-5000",
+        "referenceYear": 2021
+      },
+      {
+        "ends": "31",
+        "system": "FAA RDC",
+        "reference": "D-V-4000",
+        "referenceYear": 2021
+      }
+    ],
+    "noteZh": "2014 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2014. The aircraft supported today may differ."
+  },
+  "BOS": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Massport · BOS runway safety project · Airport Layout Plan review · 2021 · p. 186",
+        "url": "https://www.massport.com/sites/default/files/2023-10/9-27-enf_compiled_final_083021.pdf#page=186"
+      },
+      {
+        "title": "Massport · Environmental data report · Project mitigation · 2025 · p. 18",
+        "url": "https://www.massport.com/sites/default/files/2025-10/10_Project-Mitigation.pdf#page=18"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2021,
+    "runwayCodes": [
+      {
+        "ends": "09/27",
+        "system": "FAA RDC",
+        "reference": "D-V",
+        "referenceYear": 2025
+      }
+    ]
+  },
+  "BPT": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 88",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=88"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "C-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "BQK": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Georgia DOT · Statewide Air Cargo Study · Table 7-4 · 2022 · p. 195",
+        "url": "https://www.dot.ga.gov/InvestSmart/Aviation/Documents/AirCargo/TechnicalReport_AirCargoStudy.pdf#page=195"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2022
+  },
+  "BQN": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Aspen/Pitkin County · Regulatory research · Appendix A-3 · 2014 · p. 137",
+        "url": "https://www.aspenairport.com/wp-content/uploads/2020/09/ASE-Future-Air-Service-Planning-Study-Phase-II-Final-Report-Updated-7_7_14_0-1.pdf#page=137"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2014,
+    "noteZh": "2014 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2014. The aircraft supported today may differ."
+  },
+  "BRO": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 89",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=89"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "BWI": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Maryland DOT · Maryland Aviation System Plan · Table 3-4 · 2023 · p. 104",
+        "url": "https://marylandregionalaviation.aero/wp-content/uploads/2023/04/2023-MASP-Technical-Report.pdf#page=104"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2023
+  },
+  "CLL": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 89",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=89"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "CLT": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "CLT · Capacity EA · Ch. 1, p. 16 · single-lane restriction south of Concourse C · 2022",
+        "url": "https://www.airportprojects.net/clt-capacity-ea/wp-content/uploads/sites/38/2022/03/Final-EA-Chapter-1-Purpose-and-Need.pdf#page=16"
+      },
+      {
+        "title": "CLT · Appendix B · Fleet mix · 2021 · Table 2-3",
+        "url": "https://www.airportprojects.net/clt-capacity-ea/wp-content/uploads/sites/38/2021/10/Appendix-B-Purpose-and-Need-and-Alternatives-RDEA.pdf#page=174"
+      }
+    ],
+    "capabilityGroup": "V",
+    "capabilityYear": 2022,
+    "noteZh": "2022 年报告显示，ADG V 飞机在 C 廊以南滑行时须按单通道运行。第四跑道的建设标准未计入现状。",
+    "note": "The 2022 assessment requires single-lane use by ADG V aircraft south of Concourse C. The proposed fourth runway is excluded."
+  },
+  "CRP": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 90",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=90"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "CSG": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Georgia DOT · Statewide Air Cargo Study · Table 7-4 · 2022 · p. 195",
+        "url": "https://www.dot.ga.gov/InvestSmart/Aviation/Documents/AirCargo/TechnicalReport_AirCargoStudy.pdf#page=195"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "C-III",
+    "referenceYear": 2022
+  },
+  "CVG": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Aspen/Pitkin County · Regulatory research · Appendix A-3 · 2014 · p. 137",
+        "url": "https://www.aspenairport.com/wp-content/uploads/2020/09/ASE-Future-Air-Service-Planning-Study-Phase-II-Final-Report-Updated-7_7_14_0-1.pdf#page=137"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2014,
+    "noteZh": "2014 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2014. The aircraft supported today may differ."
+  },
+  "DAL": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 90",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=90"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "DCA": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "MWAA · 2025A Official Statement · Primary runway 01/19 only · p. 153 · 2025",
+        "url": "https://www.mwaa.com/sites/mwaa.com/files/2025-06/2025A%20AVI%20Final%20Official%20Statement.pdf#page=153"
+      }
+    ],
+    "capabilityGroup": "IV",
+    "capabilityYear": 2025,
+    "noteZh": "2025 年资料中的 ADG IV 仅适用于主跑道 01/19，其他两条跑道主要供较小飞机使用。",
+    "note": "The 2025 ADG IV figure applies only to the primary runway 01/19. The two other runways mainly serve smaller aircraft."
+  },
+  "DEN": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Aspen/Pitkin County · Regulatory research · Appendix A-3 · 2014 · p. 137",
+        "url": "https://www.aspenairport.com/wp-content/uploads/2020/09/ASE-Future-Air-Service-Planning-Study-Phase-II-Final-Report-Updated-7_7_14_0-1.pdf#page=137"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2014,
+    "noteZh": "2014 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2014. The aircraft supported today may differ."
+  },
+  "DFW": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 90",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=90"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "DTW": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Aspen/Pitkin County · Regulatory research · Appendix A-3 · 2014 · p. 137",
+        "url": "https://www.aspenairport.com/wp-content/uploads/2020/09/ASE-Future-Air-Service-Planning-Study-Phase-II-Final-Report-Updated-7_7_14_0-1.pdf#page=137"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2014,
+    "noteZh": "2014 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2014. The aircraft supported today may differ."
+  },
+  "EKO": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Nevada DOT · Nevada Airport System Plan · Table 5-1 · 2004 · p. 175",
+        "url": "https://epubs.nsla.nv.gov/statepubs/epubs/31428003030067.pdf#page=175"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "C-III",
+    "referenceYear": 2004,
+    "noteZh": "2004 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2004. The aircraft supported today may differ."
+  },
+  "ELP": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 91",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=91"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "EWR": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "NJDOT · State Airport System Plan · Appendix C, table 3 · 2022 · p. 284",
+        "url": "https://www.nj.gov/transportation/freight/aviation/documents/SASP_FinalTechnicalReport.pdf#page=284"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2022
+  },
+  "FLL": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Broward County · Airport Layout Plan · Existing runway data · 2017 · p. 2",
+        "url": "https://cragenda.broward.org/docs/2017/CCCM/20170606_541/24632_ALP%20Update%20May%202017.pdf#page=2"
+      }
+    ],
+    "runwayCodes": [
+      {
+        "ends": "10L/28R",
+        "system": "FAA RDC",
+        "reference": "D-V-4000",
+        "referenceYear": 2017
+      },
+      {
+        "ends": "10R/28L",
+        "system": "FAA RDC",
+        "reference": "D-V-4000",
+        "referenceYear": 2017
+      }
+    ]
+  },
+  "GGG": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 93",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=93"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "GRK": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 91",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=91"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "HGR": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Maryland DOT · Maryland Aviation System Plan · Table 3-4 · 2023 · p. 104",
+        "url": "https://marylandregionalaviation.aero/wp-content/uploads/2023/04/2023-MASP-Technical-Report.pdf#page=104"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "C-III",
+    "referenceYear": 2023
+  },
+  "HOU": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "H-GAC · Regional Aviation System Plan · Table 4 · 2011 · p. 33",
+        "url": "https://www.h-gac.com/getmedia/c5b3a07c-4da6-4122-ae5f-d33f3516dd76/Regional%20Aviation%20System%20Plan.pdf#page=33"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "C-IV",
+    "referenceYear": 2011,
+    "noteZh": "2011 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2011. The aircraft supported today may differ."
+  },
+  "HRL": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 92",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=92"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "IAD": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "MWAA · Dulles RFI · FAA-approved routes and operating procedures apply · 2025",
+        "url": "https://www.mwaa.com/iad-rfi"
+      },
+      {
+        "title": "MWAA · 2025A Official Statement · p. 156",
+        "url": "https://www.mwaa.com/sites/mwaa.com/files/2025-06/2025A%20AVI%20Final%20Official%20Statement.pdf#page=156"
+      },
+      {
+        "title": "US DOT · RFI · 2025-12-05",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-05/pdf/2025-22010.pdf"
+      }
+    ],
+    "capabilityGroup": "VI",
+    "capabilityYear": 2025,
+    "noteZh": "2025 年资料显示机场可保障 ADG VI 飞机，须遵循 FAA 批准的特定运行程序和滑行路线。",
+    "note": "In 2025, MWAA reported ADG VI capability subject to FAA-approved operating procedures and taxi routes."
+  },
+  "IAH": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "H-GAC · Regional Aviation System Plan · Table 4 · 2011 · p. 33",
+        "url": "https://www.h-gac.com/getmedia/c5b3a07c-4da6-4122-ae5f-d33f3516dd76/Regional%20Aviation%20System%20Plan.pdf#page=33"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2011,
+    "noteZh": "2011 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2011. The aircraft supported today may differ."
+  },
+  "JFK": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Aspen/Pitkin County · Regulatory research · Appendix A-3 · 2014 · p. 137",
+        "url": "https://www.aspenairport.com/wp-content/uploads/2020/09/ASE-Future-Air-Service-Planning-Study-Phase-II-Final-Report-Updated-7_7_14_0-1.pdf#page=137"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2014,
+    "noteZh": "2014 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2014. The aircraft supported today may differ."
+  },
+  "LAS": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Nevada DOT · Nevada Airport System Plan · Table 5-1 · 2004 · p. 175",
+        "url": "https://epubs.nsla.nv.gov/statepubs/epubs/31428003030067.pdf#page=175"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2004,
+    "noteZh": "2004 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2004. The aircraft supported today may differ."
+  },
+  "LBB": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 93",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=93"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "LGA": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Port Authority · East Side EA · Terminals C and D, limited stands only · 2017",
+        "url": "https://corpinfo.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/EA-Delta%20Reconfig_LGA_May2017-with-FONSI-ROD.pdf#page=45"
+      }
+    ],
+    "capabilityGroup": "IV",
+    "capabilityYear": 2017,
+    "noteZh": "ADG IV 仅指 2017 年报告中旧 C、D 航站区的少数机位。改建后的能力需另行核实。",
+    "note": "ADG IV applies to a few stands at the former Terminals C and D in 2017. Post-redevelopment capability is unverified."
+  },
+  "LRD": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 93",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=93"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "MAF": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 94",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=94"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "MCN": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Georgia DOT · Statewide Air Cargo Study · Table 7-4 · 2022 · p. 196",
+        "url": "https://www.dot.ga.gov/InvestSmart/Aviation/Documents/AirCargo/TechnicalReport_AirCargoStudy.pdf#page=196"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-III",
+    "referenceYear": 2022
+  },
+  "MCO": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "FASP · Orlando International Airport · Existing facilities · 2010 · p. 2",
+        "url": "https://www.cfaspp.com/FASP/AirportPDFs/orlando_intl_%28mar2010%29.pdf#page=2"
+      }
+    ],
+    "system": "FAA ADG",
+    "reference": "VI",
+    "referenceYear": 2010,
+    "noteZh": "2010 年资料仅列设计组 VI，未公布完整的 FAA ARC。",
+    "note": "The 2010 source gives design group VI only, without a complete FAA ARC."
+  },
+  "MFE": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 94",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=94"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "MIA": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Miami-Dade Aviation Department · Airport Layout Plans Set Narrative Report · 2015 · p. 24",
+        "url": "https://www.miami-airport.com/library/pdfdoc/HB_915/MIA%20ALP%20Narrative_Final.pdf#page=24"
+      },
+      {
+        "title": "Miami-Dade Aviation Department · Airport Layout Plans Set Narrative Report · 2015 · p. 25",
+        "url": "https://www.miami-airport.com/library/pdfdoc/HB_915/MIA%20ALP%20Narrative_Final.pdf#page=25"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-VI",
+    "referenceYear": 2015,
+    "runwayCodes": [
+      {
+        "ends": "08L",
+        "system": "FAA RDC",
+        "reference": "D-V-5000",
+        "referenceYear": 2015
+      },
+      {
+        "ends": "26R",
+        "system": "FAA RDC",
+        "reference": "D-V-4000",
+        "referenceYear": 2015
+      },
+      {
+        "ends": "08R",
+        "system": "FAA RDC",
+        "reference": "D-V-2400",
+        "referenceYear": 2015
+      },
+      {
+        "ends": "26L",
+        "system": "FAA RDC",
+        "reference": "D-V-4000",
+        "referenceYear": 2015
+      },
+      {
+        "ends": "09",
+        "system": "FAA RDC",
+        "reference": "D-V-2400",
+        "referenceYear": 2015
+      },
+      {
+        "ends": "27",
+        "system": "FAA RDC",
+        "reference": "D-V-2400",
+        "referenceYear": 2015
+      },
+      {
+        "ends": "12",
+        "system": "FAA RDC",
+        "reference": "D-V-4000",
+        "referenceYear": 2015
+      },
+      {
+        "ends": "30",
+        "system": "FAA RDC",
+        "reference": "D-V-4000",
+        "referenceYear": 2015
+      }
+    ],
+    "noteZh": "2015 年规划的机场级 ARC 与各跑道端设计标准不同。A380 在 08R/26L 和 09/27 运行有限制。",
+    "note": "The 2015 airport ARC differs from individual runway design codes. A380 operations on 08R/26L and 09/27 are subject to restrictions."
+  },
+  "MSP": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Metropolitan Airports Commission · MSP 2040 LTP · §3.3.1, Table 3-35 · 2023 · p. 32",
+        "url": "https://www.mspairport.com/sites/default/files/2023-10/2040%20LTP%20Document_Ch-3_Facility%20Requirements_FINAL.pdf#page=32"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2023,
+    "runwayCodes": [
+      {
+        "ends": "04/22",
+        "system": "FAA RDC",
+        "reference": "D-V",
+        "referenceYear": 2023
+      },
+      {
+        "ends": "12L/30R",
+        "system": "FAA RDC",
+        "reference": "D-V",
+        "referenceYear": 2023
+      },
+      {
+        "ends": "12R/30L",
+        "system": "FAA RDC",
+        "reference": "D-V",
+        "referenceYear": 2023
+      },
+      {
+        "ends": "17/35",
+        "system": "FAA RDC",
+        "reference": "D-V",
+        "referenceYear": 2023
+      }
+    ]
+  },
+  "ORD": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Aspen/Pitkin County · Regulatory research · Appendix A-3 · 2014 · p. 137",
+        "url": "https://www.aspenairport.com/wp-content/uploads/2020/09/ASE-Future-Air-Service-Planning-Study-Phase-II-Final-Report-Updated-7_7_14_0-1.pdf#page=137"
+      },
+      {
+        "title": "Chicago Department of Aviation · 09C/27C · Q7 · 2020 · p. 2",
+        "url": "https://www.flychicago.com/SiteCollectionDocuments/Community/Noise/OHare/FAQNewRunway9C-27CFINAL9.9.20.pdf#page=2"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2014,
+    "runwayCodes": [
+      {
+        "ends": "09C/27C",
+        "system": "FAA ADG",
+        "reference": "VI",
+        "referenceYear": 2020
+      }
+    ],
+    "noteZh": "2014 年资料中的机场级代码早于 09C/27C 跑道。2020 年该跑道单独公布为 ADG VI。",
+    "note": "The 2014 airport code predates runway 09C/27C. In 2020 the city separately identified this runway as ADG VI."
+  },
+  "PHL": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "City of Philadelphia · §2.1.1 · Airfield · p. 99 · 2025",
+        "url": "https://www.phl.org/drupalbin/media/airportrevenuerefundingbondsseries2025a-bweb_compressed_0.pdf#page=99"
+      }
+    ],
+    "capabilityGroup": "VI",
+    "capabilityYear": 2025,
+    "noteZh": "费城市 2025 年报告确认机场可保障 ADG VI 飞机，未逐条确认所有跑道及机位。",
+    "note": "The 2025 city report confirms ADG VI capability for the airfield. Individual runways and stands are not specified."
+  },
+  "PHX": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "FAA · Phoenix Sky Harbor · Record of Decision · 2006 · p. 20",
+        "url": "https://www.faa.gov/sites/faa.gov/files/airports/environmental/environmental_documents/phx/rod_phoenix.pdf#page=20"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2006,
+    "noteZh": "2006 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2006. The aircraft supported today may differ."
+  },
+  "RNO": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Nevada DOT · Nevada Airport System Plan · Table 5-1 · 2004 · p. 176",
+        "url": "https://epubs.nsla.nv.gov/statepubs/epubs/31428003030067.pdf#page=176"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2004,
+    "noteZh": "2004 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2004. The aircraft supported today may differ."
+  },
+  "SAT": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 96",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=96"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "SAV": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Georgia DOT · Statewide Air Cargo Study · Table 7-4 · 2022 · p. 195",
+        "url": "https://www.dot.ga.gov/InvestSmart/Aviation/Documents/AirCargo/TechnicalReport_AirCargoStudy.pdf#page=195"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2022
+  },
+  "SBY": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Maryland DOT · Maryland Aviation System Plan · Table 3-4 · 2023 · p. 104",
+        "url": "https://marylandregionalaviation.aero/wp-content/uploads/2023/04/2023-MASP-Technical-Report.pdf#page=104"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "C-III",
+    "referenceYear": 2023
+  },
+  "SEA": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Aspen/Pitkin County · Regulatory research · Appendix A-3 · 2014 · p. 137",
+        "url": "https://www.aspenairport.com/wp-content/uploads/2020/09/ASE-Future-Air-Service-Planning-Study-Phase-II-Final-Report-Updated-7_7_14_0-1.pdf#page=137"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2014,
+    "noteZh": "2014 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2014. The aircraft supported today may differ."
+  },
+  "SJT": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 96",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=96"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "C-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "SLC": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Salt Lake City · Facility requirements · §3.2.1.2 · 2020 · p. 20",
+        "url": "https://slcairport.com/assets/pdfDocuments/Master-Plan/Facility-Requirements-June-3-2020.pdf#page=20"
+      }
+    ],
+    "runwayCodes": [
+      {
+        "ends": "16R/34L",
+        "system": "FAA RDC",
+        "reference": "D-V",
+        "referenceYear": 2020
+      },
+      {
+        "ends": "16L/34R",
+        "system": "FAA RDC",
+        "reference": "D-V",
+        "referenceYear": 2020
+      },
+      {
+        "ends": "17/35",
+        "system": "FAA RDC",
+        "reference": "D-IV",
+        "referenceYear": 2020
+      },
+      {
+        "ends": "14/32",
+        "system": "FAA RDC",
+        "reference": "B-II",
+        "referenceYear": 2020
+      }
+    ]
+  },
+  "SPS": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 97",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=97"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-VI",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "TOL": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Aspen/Pitkin County · Regulatory research · Appendix A-3 · 2014 · p. 137",
+        "url": "https://www.aspenairport.com/wp-content/uploads/2020/09/ASE-Future-Air-Service-Planning-Study-Phase-II-Final-Report-Updated-7_7_14_0-1.pdf#page=137"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-V",
+    "referenceYear": 2014,
+    "noteZh": "2014 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2014. The aircraft supported today may differ."
+  },
+  "TPA": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "Tampa International · Master Plan Update · Table 2.2-2 · 2024 · p. 30",
+        "url": "https://www.tampaairport.com/sites/default/files/2025-04/Volume%201%20Chapters%201-4.pdf#page=30"
+      }
+    ],
+    "runwayCodes": [
+      {
+        "ends": "01L",
+        "system": "FAA RDC",
+        "reference": "D-V-1200",
+        "referenceYear": 2024
+      },
+      {
+        "ends": "19R",
+        "system": "FAA RDC",
+        "reference": "D-V-2400",
+        "referenceYear": 2024
+      },
+      {
+        "ends": "01R",
+        "system": "FAA RDC",
+        "reference": "D-V-4000",
+        "referenceYear": 2024
+      },
+      {
+        "ends": "19L",
+        "system": "FAA RDC",
+        "reference": "D-V-1200",
+        "referenceYear": 2024
+      },
+      {
+        "ends": "10",
+        "system": "FAA RDC",
+        "reference": "D-IV-5000",
+        "referenceYear": 2024
+      },
+      {
+        "ends": "28",
+        "system": "FAA RDC",
+        "reference": "D-IV-5000",
+        "referenceYear": 2024
+      }
+    ]
+  },
+  "TTN": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "NJDOT · State Airport System Plan · Appendix C, table 3 · 2022 · p. 284",
+        "url": "https://www.nj.gov/transportation/freight/aviation/documents/SASP_FinalTechnicalReport.pdf#page=284"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "C-III",
+    "referenceYear": 2022
+  },
+  "TXK": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 97",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=97"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "TYR": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 97",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=97"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "C-III",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  },
+  "VCT": {
+    "verified": "2026-12-18",
+    "sources": [
+      {
+        "title": "TxDOT · Texas Airport System Plan · Current Design Standard · 2010 · p. 97",
+        "url": "https://ftp.txdot.gov/pub/txdot-info/avn/tasp_2010.pdf#page=97"
+      }
+    ],
+    "system": "FAA ARC",
+    "reference": "D-IV",
+    "referenceYear": 2010,
+    "noteZh": "2010 年设计资料，仅供历史参考。当前可保障机型可能已变更。",
+    "note": "Historical design record from 2010. The aircraft supported today may differ."
+  }
+}

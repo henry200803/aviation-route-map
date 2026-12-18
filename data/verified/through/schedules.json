@@ -1,0 +1,2078 @@
+{
+  "week": "2026-12-14",
+  "sources": {
+    "av-ca866": {
+      "title": "Aviability · CA866 · HAV–NAS–MAD–PEK",
+      "url": "https://aviability.com/en/flight/ca866-air-china"
+    },
+    "ba-syd": {
+      "title": "British Airways · Sydney via Singapore",
+      "url": "https://www.britishairways.com/content/flights/australia/sydney"
+    },
+    "br-897": {
+      "title": "Consulate-General of China in São Paulo · CA897/8",
+      "url": "https://stpaul.mofcom.gov.cn/xxfb/art/2026/art_ddeda92a23ee4a2eb5398eeafd975f95.html"
+    },
+    "ca-br": {
+      "title": "Air China · PEK–MAD–GRU",
+      "url": "https://ru.airchina.com/ES/GB/info/news/?FOCUS_CATEGORY_ID=1120&FOCUS_NEWS_ITEM_ID=20261102ALL&NEWS_CATEGORY=SpainSite"
+    },
+    "ca-cu": {
+      "title": "Embassy of China in Cuba · CA866",
+      "url": "https://cu.china-embassy.gov.cn/sgtz/202609/t20260910_12019547.htm"
+    },
+    "ca-jnb": {
+      "title": "Air China · PEK–SZX–JNB",
+      "url": "https://static.airchina.com.cn/upload/file/content/1548830825643.pdf#page=5"
+    },
+    "cz-add": {
+      "title": "China Southern · CAN–CSX–ADD",
+      "url": "https://www.csairgroup.cn/cn/xwzx55/nhxw6/2026101215452645363/0/index.html"
+    },
+    "cz-mex": {
+      "title": "Shenzhen Transport Bureau · MEX–TIJ–SZX",
+      "url": "https://jtys.sz.gov.cn/zwgk/jtzx/cxtx/content/post_11289234.html"
+    },
+    "cz-nbo": {
+      "title": "China Southern · CAN–CSX–NBO",
+      "url": "https://www.csair.com/mcms/mcms/HK/zh/2024/20240429_20/index_hk_cn.html?country=hk&lang=zh"
+    },
+    "fi-CA868": {
+      "title": "Flight.info · CA868",
+      "url": "https://www.flight.info/CA868"
+    },
+    "fr-CA867": {
+      "title": "Flightradar24 · CA867",
+      "url": "https://www.flightradar24.com/data/flights/ca867"
+    },
+    "fr-CA907": {
+      "title": "Flightradar24 · CA907",
+      "url": "https://www.flightradar24.com/data/flights/ca907"
+    },
+    "fr-CA908": {
+      "title": "Flightradar24 · CA908",
+      "url": "https://www.flightradar24.com/data/flights/ca908"
+    },
+    "fr-CZ6043": {
+      "title": "Flightradar24 · CZ6043",
+      "url": "https://www.flightradar24.com/data/flights/cz6043"
+    },
+    "fr-CZ633": {
+      "title": "Flightradar24 · CZ633",
+      "url": "https://www.flightradar24.com/data/flights/cz633"
+    },
+    "fr-CZ8031": {
+      "title": "Flightradar24 · CZ8031",
+      "url": "https://www.flightradar24.com/data/flights/cz8031"
+    },
+    "fr-CZ8095": {
+      "title": "Flightradar24 · CZ8095",
+      "url": "https://www.flightradar24.com/data/flights/cz8095"
+    },
+    "fr-CZ8096": {
+      "title": "Flightradar24 · CZ8096",
+      "url": "https://www.flightradar24.com/data/flights/cz8096"
+    },
+    "fr-ET606": {
+      "title": "Flightradar24 · ET606",
+      "url": "https://www.flightradar24.com/data/flights/et606"
+    },
+    "fr-ET607": {
+      "title": "Flightradar24 · ET607",
+      "url": "https://www.flightradar24.com/data/flights/et607"
+    },
+    "fr-ET616": {
+      "title": "Flightradar24 · ET616",
+      "url": "https://www.flightradar24.com/data/flights/et616"
+    },
+    "fr-ET617": {
+      "title": "Flightradar24 · ET617",
+      "url": "https://www.flightradar24.com/data/flights/et617"
+    },
+    "fr-KQ886": {
+      "title": "Flightradar24 · KQ886",
+      "url": "https://www.flightradar24.com/data/flights/kq886"
+    },
+    "fr-KQ887": {
+      "title": "Flightradar24 · KQ887",
+      "url": "https://www.flightradar24.com/data/flights/kq887"
+    },
+    "fr-QF10": {
+      "title": "Flightradar24 · QF10",
+      "url": "https://www.flightradar24.com/data/flights/qf10"
+    },
+    "fr-QF219": {
+      "title": "Flightradar24 · QF219",
+      "url": "https://www.flightradar24.com/data/flights/qf219"
+    },
+    "fr-QF255": {
+      "title": "Flightradar24 · QF255",
+      "url": "https://www.flightradar24.com/data/flights/qf255"
+    },
+    "fr-QF3": {
+      "title": "Flightradar24 · QF3",
+      "url": "https://www.flightradar24.com/data/flights/qf3"
+    },
+    "fr-QF34": {
+      "title": "Flightradar24 · QF34",
+      "url": "https://www.flightradar24.com/data/flights/qf34"
+    },
+    "fr-QF4": {
+      "title": "Flightradar24 · QF4",
+      "url": "https://www.flightradar24.com/data/flights/qf4"
+    },
+    "fs-ca865": {
+      "title": "Cirium FlightStats · CA865 · 2026-12-16",
+      "url": "https://www.flightstats.com/v2/flight-tracker/CA/865?date=16&flightId=1425301637&month=12&year=2026"
+    },
+    "fs-ca898": {
+      "title": "Cirium FlightStats · CA898 · 2026-12-14",
+      "url": "https://www.flightstats.com/v2/flight-tracker/CA/898?date=14&flightId=1424957044&month=12&year=2026"
+    },
+    "fs-cz8032": {
+      "title": "Cirium FlightStats · CZ8032 · 2026-12-18",
+      "url": "https://www.flightstats.com/v2/flight-tracker/CZ/8032?date=18&flightId=1425632407&month=12&year=2026"
+    },
+    "fs-kq886": {
+      "title": "Cirium FlightStats · KQ886 · 2026-12-16",
+      "url": "https://www.flightstats.com/v2/flight-tracker/KQ/886?date=16&flightId=1425330346&month=12&year=2026"
+    },
+    "ft-BA15": {
+      "title": "FlyTeam · BA15 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/BA15"
+    },
+    "ft-CA865": {
+      "title": "FlyTeam · CA865 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/CA865"
+    },
+    "ft-CA866": {
+      "title": "FlyTeam · CA866 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/CA866"
+    },
+    "ft-CA867": {
+      "title": "FlyTeam · CA867 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/CA867"
+    },
+    "ft-CA868": {
+      "title": "FlyTeam · CA868 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/CA868"
+    },
+    "ft-CA897": {
+      "title": "FlyTeam · CA897 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/CA897"
+    },
+    "ft-CA898": {
+      "title": "FlyTeam · CA898 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/CA898"
+    },
+    "ft-CZ6043": {
+      "title": "FlyTeam · CZ6043 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/CZ6043"
+    },
+    "ft-CZ6044": {
+      "title": "FlyTeam · CZ6044 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/CZ6044"
+    },
+    "ft-CZ8031": {
+      "title": "FlyTeam · CZ8031 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/CZ8031"
+    },
+    "ft-CZ8032": {
+      "title": "FlyTeam · CZ8032 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/CZ8032"
+    },
+    "ft-HU7925": {
+      "title": "FlyTeam · HU7925 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/HU7925"
+    },
+    "ft-HU7926": {
+      "title": "FlyTeam · HU7926 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/HU7926"
+    },
+    "ft-KQ886": {
+      "title": "FlyTeam · KQ886 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/KQ886"
+    },
+    "ft-KQ887": {
+      "title": "FlyTeam · KQ887 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/KQ887"
+    },
+    "ft-QF10": {
+      "title": "FlyTeam · QF10 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/QF10"
+    },
+    "ft-QF2": {
+      "title": "FlyTeam · QF2 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/QF2"
+    },
+    "ft-QF219": {
+      "title": "FlyTeam · QF219 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/QF219"
+    },
+    "ft-QF34": {
+      "title": "FlyTeam · QF34 · 2026-12",
+      "url": "https://flyteam.jp/en/flightnumber/QF34"
+    },
+    "hav-time": {
+      "title": "Cuba · UTC−4 in December 2026",
+      "url": "https://www.timeanddate.com/news/time/cuba-keeps-dst-until-nov-2027.html"
+    },
+    "hu-tij": {
+      "title": "Hainan Airlines · TIJ",
+      "url": "https://www.hnair.com/dachenghaihang/zzfw/gdqjczzlccx/mxg_4569/dhn/202512/t20251209_81818.html"
+    },
+    "hu-winter": {
+      "title": "Hainan Airlines · Winter 2026/27",
+      "url": "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=MX&LANGUAGE=TW&PAGE=FLIN&SITE=CBHZCBHZ"
+    },
+    "qantas": {
+      "title": "Qantas · International routes & direction-specific service",
+      "url": "https://www.qantas.com/en-gb/where-we-fly/international-flight-routes"
+    },
+    "qf-through": {
+      "title": "Qantas · Booking through flights",
+      "url": "https://agencyconnect.qantas.com/en-cn/policies/book-and-service/through-flight-information"
+    },
+    "route-ADDCAN": {
+      "title": "FlyTeam · ADD → CAN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/add_can/flight_schedule"
+    },
+    "route-ADDCSX": {
+      "title": "FlyTeam · ADD → CSX · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/add_csx/flight_schedule"
+    },
+    "route-AKLJFK": {
+      "title": "FlyTeam · AKL → JFK · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/akl_jfk/flight_schedule"
+    },
+    "route-BKKNBO": {
+      "title": "FlyTeam · BKK → NBO · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/bkk_nbo/flight_schedule"
+    },
+    "route-CANADD": {
+      "title": "FlyTeam · CAN → ADD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/can_add/flight_schedule"
+    },
+    "route-CANCSX": {
+      "title": "FlyTeam · CAN → CSX · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/can_csx/flight_schedule"
+    },
+    "route-CANNBO": {
+      "title": "FlyTeam · CAN → NBO · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/can_nbo/flight_schedule"
+    },
+    "route-CDGSYD": {
+      "title": "FlyTeam · CDG → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/cdg_syd/flight_schedule"
+    },
+    "route-CSXADD": {
+      "title": "FlyTeam · CSX → ADD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/csx_add/flight_schedule"
+    },
+    "route-CSXCAN": {
+      "title": "FlyTeam · CSX → CAN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/csx_can/flight_schedule"
+    },
+    "route-CSXNBO": {
+      "title": "FlyTeam · CSX → NBO · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/csx_nbo/flight_schedule"
+    },
+    "route-GRUMAD": {
+      "title": "FlyTeam · GRU → MAD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/gru_mad/flight_schedule"
+    },
+    "route-JFKAKL": {
+      "title": "FlyTeam · JFK → AKL · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/jfk_akl/flight_schedule"
+    },
+    "route-JFKSYD": {
+      "title": "FlyTeam · JFK → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/jfk_syd/flight_schedule"
+    },
+    "route-JNBSZX": {
+      "title": "FlyTeam · JNB → SZX · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/jnb_szx/flight_schedule"
+    },
+    "route-LHRPER": {
+      "title": "FlyTeam · LHR → PER · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/lhr_per/flight_schedule"
+    },
+    "route-LHRSIN": {
+      "title": "FlyTeam · LHR → SIN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/lhr_sin/flight_schedule"
+    },
+    "route-LHRSYD": {
+      "title": "FlyTeam · LHR → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/lhr_syd/flight_schedule"
+    },
+    "route-MADGRU": {
+      "title": "FlyTeam · MAD → GRU · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/mad_gru/flight_schedule"
+    },
+    "route-MADPEK": {
+      "title": "FlyTeam · MAD → PEK · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/mad_pek/flight_schedule"
+    },
+    "route-NBOBKK": {
+      "title": "FlyTeam · NBO → BKK · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/nbo_bkk/flight_schedule"
+    },
+    "route-NBOCAN": {
+      "title": "FlyTeam · NBO → CAN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/nbo_can/flight_schedule"
+    },
+    "route-NBOCSX": {
+      "title": "FlyTeam · NBO → CSX · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/nbo_csx/flight_schedule"
+    },
+    "route-PEKMAD": {
+      "title": "FlyTeam · PEK → MAD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pek_mad/flight_schedule"
+    },
+    "route-PEKSZX": {
+      "title": "FlyTeam · PEK → SZX · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pek_szx/flight_schedule"
+    },
+    "route-PEKTIJ": {
+      "title": "FlyTeam · PEK → TIJ · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/pek_tij/flight_schedule"
+    },
+    "route-SINLHR": {
+      "title": "FlyTeam · SIN → LHR · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/sin_lhr/flight_schedule"
+    },
+    "route-SINSYD": {
+      "title": "FlyTeam · SIN → SYD · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/sin_syd/flight_schedule"
+    },
+    "route-SYDCDG": {
+      "title": "FlyTeam · SYD → CDG · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_cdg/flight_schedule"
+    },
+    "route-SYDJFK": {
+      "title": "FlyTeam · SYD → JFK · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_jfk/flight_schedule"
+    },
+    "route-SYDLHR": {
+      "title": "FlyTeam · SYD → LHR · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_lhr/flight_schedule"
+    },
+    "route-SYDSIN": {
+      "title": "FlyTeam · SYD → SIN · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/syd_sin/flight_schedule"
+    },
+    "route-SZXJNB": {
+      "title": "FlyTeam · SZX → JNB · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/szx_jnb/flight_schedule"
+    },
+    "route-SZXPEK": {
+      "title": "FlyTeam · SZX → PEK · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/szx_pek/flight_schedule"
+    },
+    "route-TIJPEK": {
+      "title": "FlyTeam · TIJ → PEK · 2026-12",
+      "url": "https://flyteam.jp/en/airline_route/tij_pek/flight_schedule"
+    }
+  },
+  "routes": [
+    {
+      "from": "ADD",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "cz-add",
+        "route-ADDCAN",
+        "fr-CZ8096",
+        "fr-ET606",
+        "fr-ET616"
+      ],
+      "flights": [
+        {
+          "airline": "ET",
+          "number": "ET606",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "00:05",
+          "arrives": "15:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "ET",
+          "number": "ET616",
+          "days": "13",
+          "type": "B77L",
+          "departs": "15:30",
+          "arrives": "06:25",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "ET",
+          "number": "ET616",
+          "days": "5",
+          "type": "B77W",
+          "departs": "15:30",
+          "arrives": "06:25",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8096",
+          "days": "15",
+          "type": "B789",
+          "departs": "23:00",
+          "arrives": "19:05",
+          "arrivalDay": 1,
+          "via": [
+            "CSX"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "ADD",
+      "to": "CSX",
+      "complete": true,
+      "sources": [
+        "cz-add",
+        "route-ADDCSX",
+        "fr-CZ8096"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ8096",
+          "days": "15",
+          "type": "B789",
+          "departs": "23:00",
+          "arrives": "15:35",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "JFK",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "route-AKLJFK",
+        "fr-QF3"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF3",
+          "days": "1356",
+          "type": "B789",
+          "departs": "16:55",
+          "arrives": "14:35",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "NZ",
+          "number": "NZ2",
+          "days": "146",
+          "type": "B789",
+          "departs": "19:15",
+          "arrives": "17:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "AKL",
+      "to": "SYD",
+      "complete": false,
+      "sources": [
+        "qantas",
+        "route-JFKSYD",
+        "fr-QF4"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF4",
+          "days": "1357",
+          "type": "B789",
+          "departs": "06:40",
+          "arrives": "08:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "BKK",
+      "to": "CAN",
+      "complete": false,
+      "sources": [
+        "ft-KQ886",
+        "fr-KQ886"
+      ],
+      "flights": [
+        {
+          "airline": "KQ",
+          "number": "KQ886",
+          "days": "246",
+          "type": "B788",
+          "departs": "14:40",
+          "arrives": "18:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "BKK",
+      "to": "NBO",
+      "complete": true,
+      "sources": [
+        "route-BKKNBO",
+        "fr-KQ887"
+      ],
+      "flights": [
+        {
+          "airline": "KQ",
+          "number": "KQ887",
+          "days": "357",
+          "type": "B788",
+          "departs": "01:00",
+          "arrives": "06:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "ADD",
+      "complete": true,
+      "sources": [
+        "cz-add",
+        "route-CANADD",
+        "fr-CZ8095",
+        "fr-ET607",
+        "fr-ET617"
+      ],
+      "flights": [
+        {
+          "airline": "ET",
+          "number": "ET607",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "00:10",
+          "arrives": "05:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "ET",
+          "number": "ET617",
+          "days": "24",
+          "type": "B77L",
+          "departs": "09:10",
+          "arrives": "14:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "ET",
+          "number": "ET617",
+          "days": "6",
+          "type": "B77W",
+          "departs": "09:10",
+          "arrives": "14:55",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8095",
+          "days": "15",
+          "type": "B789",
+          "departs": "08:30",
+          "arrives": "20:00",
+          "arrivalDay": 0,
+          "via": [
+            "CSX"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "BKK",
+      "complete": false,
+      "sources": [
+        "ft-KQ887",
+        "fr-KQ887"
+      ],
+      "flights": [
+        {
+          "airline": "KQ",
+          "number": "KQ887",
+          "days": "246",
+          "type": "B788",
+          "departs": "21:40",
+          "arrives": "23:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "CSX",
+      "complete": false,
+      "sources": [
+        "route-CANCSX",
+        "fr-CZ8095",
+        "fr-CZ6043"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ8095",
+          "days": "15",
+          "type": "B789",
+          "departs": "08:30",
+          "arrives": "09:50",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ6043",
+          "days": "26",
+          "type": "B789",
+          "departs": "21:00",
+          "arrives": "22:20",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CAN",
+      "to": "NBO",
+      "complete": true,
+      "sources": [
+        "cz-nbo",
+        "route-CANNBO",
+        "fr-CZ633",
+        "ft-CZ6043",
+        "fr-KQ887"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ633",
+          "days": "15",
+          "type": "B789",
+          "departs": "00:55",
+          "arrives": "07:05",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ6043",
+          "days": "26",
+          "type": "B789",
+          "departs": "21:00",
+          "arrives": "07:30",
+          "arrivalDay": 1,
+          "via": [
+            "CSX"
+          ]
+        },
+        {
+          "airline": "KQ",
+          "number": "KQ887",
+          "days": "246",
+          "type": "B788",
+          "departs": "21:40",
+          "arrives": "06:05",
+          "arrivalDay": 1,
+          "via": [
+            "BKK"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "CDG",
+      "to": "PER",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "ft-QF34",
+        "fr-QF34"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF34",
+          "days": "246",
+          "type": "B789",
+          "departs": "10:20",
+          "arrives": "10:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "CDG",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "route-CDGSYD",
+        "ft-QF34",
+        "fr-QF34"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF34",
+          "days": "246",
+          "type": "B789",
+          "departs": "10:20",
+          "arrives": "18:40",
+          "arrivalDay": 1,
+          "via": [
+            "PER"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "CSX",
+      "to": "ADD",
+      "complete": true,
+      "sources": [
+        "cz-add",
+        "route-CSXADD",
+        "fr-CZ8095"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ8095",
+          "days": "15",
+          "type": "B789",
+          "departs": "12:20",
+          "arrives": "20:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CSX",
+      "to": "CAN",
+      "complete": false,
+      "sources": [
+        "route-CSXCAN",
+        "fr-CZ8096",
+        "ft-CZ6044"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ6044",
+          "days": "14",
+          "type": "B789",
+          "departs": "09:50",
+          "arrives": "11:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8096",
+          "days": "26",
+          "type": "B789",
+          "departs": "17:35",
+          "arrives": "19:05",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "CSX",
+      "to": "NBO",
+      "complete": true,
+      "sources": [
+        "cz-nbo",
+        "route-CSXNBO",
+        "fr-CZ6043"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ6043",
+          "days": "37",
+          "type": "B789",
+          "departs": "00:50",
+          "arrives": "07:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "GRU",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "ca-br",
+        "br-897",
+        "ft-CA898",
+        "route-GRUMAD",
+        "fs-ca898"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA898",
+          "days": "125",
+          "type": "B789",
+          "departs": "08:30",
+          "arrives": "18:45",
+          "arrivalDay": 1,
+          "via": [
+            "MAD"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA898",
+          "days": "4",
+          "type": "B789",
+          "departs": "08:25",
+          "arrives": "18:45",
+          "arrivalDay": 1,
+          "via": [
+            "MAD"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "HAV",
+      "to": "MAD",
+      "complete": false,
+      "sources": [
+        "ft-CA866",
+        "av-ca866",
+        "hav-time"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA866",
+          "days": "36",
+          "type": "B789",
+          "departs": "23:55",
+          "arrives": "15:30",
+          "arrivalDay": 1,
+          "via": [
+            "NAS"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "HAV",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "ca-cu",
+        "ft-CA866",
+        "av-ca866",
+        "hav-time"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA866",
+          "days": "36",
+          "type": "B789",
+          "departs": "23:55",
+          "arrives": "11:40",
+          "arrivalDay": 2,
+          "via": [
+            "NAS",
+            "MAD"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "JFK",
+      "to": "AKL",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "route-JFKAKL",
+        "fr-QF4"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF4",
+          "days": "1356",
+          "type": "B789",
+          "departs": "17:15",
+          "arrives": "04:55",
+          "arrivalDay": 2
+        },
+        {
+          "airline": "NZ",
+          "number": "NZ1",
+          "days": "146",
+          "type": "B789",
+          "departs": "19:25",
+          "arrives": "07:30",
+          "arrivalDay": 2
+        }
+      ]
+    },
+    {
+      "from": "JFK",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "route-JFKSYD",
+        "fr-QF4"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF4",
+          "days": "1356",
+          "type": "B789",
+          "departs": "17:15",
+          "arrives": "08:15",
+          "arrivalDay": 2,
+          "via": [
+            "AKL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "JNB",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "ca-jnb",
+        "ft-CA868",
+        "fi-CA868"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA868",
+          "days": "135",
+          "type": "A359",
+          "departs": "10:10",
+          "arrives": "11:25",
+          "arrivalDay": 1,
+          "via": [
+            "SZX"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA868",
+          "days": "46",
+          "type": "A359",
+          "departs": "10:20",
+          "arrives": "11:25",
+          "arrivalDay": 1,
+          "via": [
+            "SZX"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "JNB",
+      "to": "SZX",
+      "complete": true,
+      "sources": [
+        "ca-jnb",
+        "route-JNBSZX",
+        "fi-CA868"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA868",
+          "days": "135",
+          "type": "A359",
+          "departs": "10:10",
+          "arrives": "05:25",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CA",
+          "number": "CA868",
+          "days": "46",
+          "type": "A359",
+          "departs": "10:20",
+          "arrives": "05:25",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "LHR",
+      "to": "MEL",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "ft-QF10",
+        "route-LHRPER"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF10",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "11:30",
+          "arrives": "20:30",
+          "arrivalDay": 1,
+          "via": [
+            "PER"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "LHR",
+      "to": "PER",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "route-LHRPER",
+        "ft-QF10"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF10",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "11:30",
+          "arrives": "12:15",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "LHR",
+      "to": "SIN",
+      "complete": true,
+      "sources": [
+        "route-LHRSIN",
+        "qantas",
+        "ba-syd",
+        "ft-QF2"
+      ],
+      "flights": [
+        {
+          "airline": "SQ",
+          "number": "SQ305",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "09:10",
+          "arrives": "06:15",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "SQ",
+          "number": "SQ317",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "10:40",
+          "arrives": "07:50",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "BA",
+          "number": "BA11",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "18:45",
+          "arrives": "16:05",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "QF",
+          "number": "QF2",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "20:10",
+          "arrives": "17:40",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "SQ",
+          "number": "SQ319",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "20:35",
+          "arrives": "17:45",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "BA",
+          "number": "BA15",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "21:00",
+          "arrives": "18:25",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "SQ",
+          "number": "SQ321",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "21:45",
+          "arrives": "19:00",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "LHR",
+      "to": "SYD",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "qf-through",
+        "ba-syd",
+        "route-LHRSYD",
+        "route-LHRSIN",
+        "route-SINSYD"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF2",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "20:10",
+          "arrives": "06:35",
+          "arrivalDay": 2,
+          "via": [
+            "SIN"
+          ]
+        },
+        {
+          "airline": "BA",
+          "number": "BA15",
+          "days": "123456",
+          "type": "B77W",
+          "departs": "21:00",
+          "arrives": "06:40",
+          "arrivalDay": 2,
+          "via": [
+            "SIN"
+          ]
+        },
+        {
+          "airline": "BA",
+          "number": "BA15",
+          "days": "7",
+          "type": "B77W",
+          "departs": "21:00",
+          "arrives": "06:55",
+          "arrivalDay": 2,
+          "via": [
+            "SIN"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MAD",
+      "to": "HAV",
+      "complete": false,
+      "sources": [
+        "ft-CA865",
+        "fs-ca865",
+        "hav-time"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA865",
+          "days": "36",
+          "type": "B789",
+          "departs": "14:10",
+          "arrives": "19:15",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "MAD",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "route-MADPEK",
+        "fr-CA908",
+        "fs-ca898",
+        "av-ca866"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA898",
+          "days": "2356",
+          "type": "B789",
+          "departs": "00:40",
+          "arrives": "18:45",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA908",
+          "days": "124567",
+          "type": "B789",
+          "departs": "12:20",
+          "arrives": "06:20",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CA",
+          "number": "CA866",
+          "days": "47",
+          "type": "B789",
+          "departs": "17:30",
+          "arrives": "11:40",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "MEX",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "hu-winter",
+        "ft-HU7926",
+        "route-TIJPEK"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU7926",
+          "days": "13456",
+          "type": "B789",
+          "departs": "04:55",
+          "arrives": "13:00",
+          "arrivalDay": 1,
+          "via": [
+            "TIJ"
+          ]
+        },
+        {
+          "airline": "HU",
+          "number": "HU7926",
+          "days": "27",
+          "type": "B789",
+          "departs": "04:55",
+          "arrives": "12:55",
+          "arrivalDay": 1,
+          "via": [
+            "TIJ"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "MEX",
+      "to": "SZX",
+      "complete": true,
+      "sources": [
+        "cz-mex",
+        "ft-CZ8032",
+        "fs-cz8032"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ8032",
+          "days": "37",
+          "type": "A359",
+          "departs": "00:40",
+          "arrives": "11:55",
+          "arrivalDay": 1,
+          "via": [
+            "TIJ"
+          ]
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8032",
+          "days": "5",
+          "type": "A359",
+          "departs": "01:45",
+          "arrives": "12:50",
+          "arrivalDay": 1,
+          "via": [
+            "TIJ"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "NBO",
+      "to": "BKK",
+      "complete": true,
+      "sources": [
+        "route-NBOBKK",
+        "fs-kq886"
+      ],
+      "flights": [
+        {
+          "airline": "KQ",
+          "number": "KQ886",
+          "days": "135",
+          "type": "B788",
+          "departs": "23:59",
+          "arrives": "13:30",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "NBO",
+      "to": "CAN",
+      "complete": true,
+      "sources": [
+        "cz-nbo",
+        "route-NBOCAN",
+        "ft-CZ6044",
+        "fs-kq886",
+        "fr-KQ886"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ634",
+          "days": "15",
+          "type": "B789",
+          "departs": "13:35",
+          "arrives": "05:00",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ6044",
+          "days": "37",
+          "type": "B789",
+          "departs": "16:30",
+          "arrives": "11:20",
+          "arrivalDay": 1,
+          "via": [
+            "CSX"
+          ]
+        },
+        {
+          "airline": "KQ",
+          "number": "KQ886",
+          "days": "135",
+          "type": "B788",
+          "departs": "23:59",
+          "arrives": "18:35",
+          "arrivalDay": 1,
+          "via": [
+            "BKK"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "NBO",
+      "to": "CSX",
+      "complete": true,
+      "sources": [
+        "cz-nbo",
+        "route-NBOCSX",
+        "ft-CZ6044"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ6044",
+          "days": "37",
+          "type": "B789",
+          "departs": "16:30",
+          "arrives": "07:40",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "GRU",
+      "complete": true,
+      "sources": [
+        "ca-br",
+        "br-897",
+        "ft-CA897",
+        "route-PEKMAD",
+        "route-MADGRU"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA897",
+          "days": "1",
+          "type": "B789",
+          "departs": "14:55",
+          "arrives": "05:30",
+          "arrivalDay": 1,
+          "via": [
+            "MAD"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA897",
+          "days": "3",
+          "type": "B789",
+          "departs": "15:00",
+          "arrives": "05:25",
+          "arrivalDay": 1,
+          "via": [
+            "MAD"
+          ]
+        },
+        {
+          "airline": "CA",
+          "number": "CA897",
+          "days": "47",
+          "type": "B789",
+          "departs": "15:00",
+          "arrives": "05:30",
+          "arrivalDay": 1,
+          "via": [
+            "MAD"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "HAV",
+      "complete": true,
+      "sources": [
+        "ft-CA865",
+        "fs-ca865",
+        "hav-time"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA865",
+          "days": "36",
+          "type": "B789",
+          "departs": "07:00",
+          "arrives": "19:15",
+          "arrivalDay": 0,
+          "via": [
+            "MAD"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "JNB",
+      "complete": true,
+      "sources": [
+        "ca-jnb",
+        "ft-CA867",
+        "fr-CA867"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA867",
+          "days": "23457",
+          "type": "A359",
+          "departs": "18:30",
+          "arrives": "07:40",
+          "arrivalDay": 1,
+          "via": [
+            "SZX"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "MAD",
+      "complete": true,
+      "sources": [
+        "route-PEKMAD",
+        "fr-CA907",
+        "fs-ca865",
+        "ft-CA897"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA907",
+          "days": "124567",
+          "type": "B789",
+          "departs": "01:55",
+          "arrives": "07:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA865",
+          "days": "36",
+          "type": "B789",
+          "departs": "07:00",
+          "arrives": "12:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA897",
+          "days": "1",
+          "type": "B789",
+          "departs": "14:55",
+          "arrives": "20:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CA",
+          "number": "CA897",
+          "days": "347",
+          "type": "B789",
+          "departs": "15:00",
+          "arrives": "20:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "MEX",
+      "complete": true,
+      "sources": [
+        "hu-winter",
+        "ft-HU7925",
+        "route-PEKTIJ"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU7925",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "21:35",
+          "arrives": "01:30",
+          "arrivalDay": 1,
+          "via": [
+            "TIJ"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "SZX",
+      "complete": false,
+      "sources": [
+        "route-PEKSZX",
+        "fr-CA867"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA867",
+          "days": "23457",
+          "type": "A359",
+          "departs": "18:30",
+          "arrives": "22:00",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PEK",
+      "to": "TIJ",
+      "complete": true,
+      "sources": [
+        "hu-winter",
+        "hu-tij",
+        "route-PEKTIJ"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU7925",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "21:35",
+          "arrives": "17:55",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PER",
+      "to": "LHR",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "ft-QF219",
+        "route-SINLHR"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF219",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "16:15",
+          "arrives": "05:30",
+          "arrivalDay": 1,
+          "via": [
+            "SIN"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "PER",
+      "to": "MEL",
+      "complete": false,
+      "sources": [
+        "qantas",
+        "ft-QF10",
+        "fr-QF10"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF10",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "14:00",
+          "arrives": "20:30",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PER",
+      "to": "SIN",
+      "complete": false,
+      "sources": [
+        "qantas",
+        "ft-QF219",
+        "fr-QF219"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF219",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "16:15",
+          "arrives": "21:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "PER",
+      "to": "SYD",
+      "complete": false,
+      "sources": [
+        "qantas",
+        "ft-QF34",
+        "fr-QF34"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF34",
+          "days": "357",
+          "type": "B789",
+          "departs": "11:35",
+          "arrives": "18:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SIN",
+      "to": "LHR",
+      "complete": true,
+      "sources": [
+        "route-SINLHR",
+        "qantas",
+        "ba-syd",
+        "ft-QF219"
+      ],
+      "flights": [
+        {
+          "airline": "SQ",
+          "number": "SQ306",
+          "days": "1234567",
+          "type": "A359",
+          "departs": "01:10",
+          "arrives": "07:40",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "SQ",
+          "number": "SQ308",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "09:00",
+          "arrives": "15:20",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "SQ",
+          "number": "SQ318",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "12:45",
+          "arrives": "19:10",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "BA",
+          "number": "BA16",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "23:05",
+          "arrives": "05:25",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "QF",
+          "number": "QF219",
+          "days": "1234567",
+          "type": "B789",
+          "departs": "23:10",
+          "arrives": "05:30",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "BA",
+          "number": "BA12",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "23:15",
+          "arrives": "05:45",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "SQ",
+          "number": "SQ322",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "23:25",
+          "arrives": "05:55",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "QF",
+          "number": "QF1",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "23:35",
+          "arrives": "06:15",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SIN",
+      "to": "SYD",
+      "complete": false,
+      "sources": [
+        "qantas",
+        "ba-syd",
+        "route-SINSYD",
+        "ft-QF2",
+        "ft-BA15"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF2",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "19:40",
+          "arrives": "06:35",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "BA",
+          "number": "BA15",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "20:05",
+          "arrives": "06:40",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "AKL",
+      "complete": false,
+      "sources": [
+        "qantas",
+        "route-SYDJFK",
+        "fr-QF3"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF3",
+          "days": "1356",
+          "type": "B789",
+          "departs": "09:45",
+          "arrives": "14:50",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "CDG",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "route-SYDCDG",
+        "fr-QF255"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF255",
+          "days": "135",
+          "type": "B789",
+          "departs": "16:10",
+          "arrives": "06:50",
+          "arrivalDay": 1,
+          "via": [
+            "SIN"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "JFK",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "route-SYDJFK",
+        "fr-QF3"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF3",
+          "days": "1356",
+          "type": "B789",
+          "departs": "09:45",
+          "arrives": "14:35",
+          "arrivalDay": 0,
+          "via": [
+            "AKL"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "LHR",
+      "complete": true,
+      "sources": [
+        "qantas",
+        "qf-through",
+        "ba-syd",
+        "route-SYDLHR",
+        "route-SYDSIN",
+        "route-SINLHR"
+      ],
+      "flights": [
+        {
+          "airline": "BA",
+          "number": "BA16",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "16:20",
+          "arrives": "05:25",
+          "arrivalDay": 1,
+          "via": [
+            "SIN"
+          ]
+        },
+        {
+          "airline": "QF",
+          "number": "QF1",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "16:30",
+          "arrives": "06:15",
+          "arrivalDay": 1,
+          "via": [
+            "SIN"
+          ]
+        }
+      ]
+    },
+    {
+      "from": "SYD",
+      "to": "SIN",
+      "complete": false,
+      "sources": [
+        "qantas",
+        "ba-syd",
+        "route-SYDSIN",
+        "fr-QF255"
+      ],
+      "flights": [
+        {
+          "airline": "QF",
+          "number": "QF255",
+          "days": "135",
+          "type": "B789",
+          "departs": "16:10",
+          "arrives": "21:30",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "BA",
+          "number": "BA16",
+          "days": "1234567",
+          "type": "B77W",
+          "departs": "16:20",
+          "arrives": "21:25",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "QF",
+          "number": "QF1",
+          "days": "1234567",
+          "type": "A388",
+          "departs": "16:30",
+          "arrives": "21:35",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SZX",
+      "to": "JNB",
+      "complete": true,
+      "sources": [
+        "ca-jnb",
+        "route-SZXJNB",
+        "fr-CA867"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA867",
+          "days": "13456",
+          "type": "A359",
+          "departs": "00:10",
+          "arrives": "07:40",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "SZX",
+      "to": "MEX",
+      "complete": true,
+      "sources": [
+        "cz-mex",
+        "ft-CZ8031",
+        "fr-CZ8031"
+      ],
+      "flights": [
+        {
+          "airline": "CZ",
+          "number": "CZ8031",
+          "days": "26",
+          "type": "A359",
+          "departs": "21:30",
+          "arrives": "23:00",
+          "arrivalDay": 0
+        },
+        {
+          "airline": "CZ",
+          "number": "CZ8031",
+          "days": "4",
+          "type": "A359",
+          "departs": "22:30",
+          "arrives": "00:05",
+          "arrivalDay": 1
+        }
+      ]
+    },
+    {
+      "from": "SZX",
+      "to": "PEK",
+      "complete": false,
+      "sources": [
+        "route-SZXPEK",
+        "fi-CA868"
+      ],
+      "flights": [
+        {
+          "airline": "CA",
+          "number": "CA868",
+          "days": "24567",
+          "type": "A359",
+          "departs": "08:25",
+          "arrives": "11:25",
+          "arrivalDay": 0
+        }
+      ]
+    },
+    {
+      "from": "TIJ",
+      "to": "PEK",
+      "complete": true,
+      "sources": [
+        "hu-winter",
+        "hu-tij",
+        "route-TIJPEK"
+      ],
+      "flights": [
+        {
+          "airline": "HU",
+          "number": "HU7926",
+          "days": "13456",
+          "type": "B789",
+          "departs": "08:05",
+          "arrives": "13:00",
+          "arrivalDay": 1
+        },
+        {
+          "airline": "HU",
+          "number": "HU7926",
+          "days": "27",
+          "type": "B789",
+          "departs": "08:05",
+          "arrives": "12:55",
+          "arrivalDay": 1
+        }
+      ]
+    }
+  ]
+}
